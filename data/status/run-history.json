@@ -1,7 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T19:02:51.502Z",
+  "updated_at": "2026-11-29T10:04:49.155Z",
   "runs": [
+    {
+      "run_id": "e605f545-9a82-4ebf-9f8e-4963e6d28579",
+      "completed_at": "2026-11-29T10:04:49.150Z",
+      "outcome": "partial",
+      "partial": true,
+      "duration_ms": 278306,
+      "item_count": 0,
+      "quarantined_item_count": 0,
+      "metadata": {
+        "source": "local",
+        "monitor_errors": 0,
+        "monitor_failures": [],
+        "pending_notifications": 0
+      }
+    },
     {
       "run_id": "98f3736c-9a82-4190-a8d2-cf3b9c19ae71",
       "completed_at": "2026-11-28T19:02:51.498Z",
@@ -1889,23 +1904,6 @@
       "partial": true,
       "duration_ms": 2950112,
       "item_count": 1,
-      "quarantined_item_count": 0,
-      "metadata": {
-        "source": "local",
-        "monitor_errors": 1,
-        "monitor_failures": [
-          "Google Pixel Watch 4: Saiu com código 1: Aviso: termo \"pixel watch 4\" em https://www.olx.com.br/brasil falhou — Cloudflare bloqueando após 15s"
-        ],
-        "pending_notifications": 3
-      }
-    },
-    {
-      "run_id": "5509380f-c9c3-40c8-97e6-3ffe24dce7a2",
-      "completed_at": "2026-10-04T19:38:30.235Z",
-      "outcome": "failed",
-      "partial": true,
-      "duration_ms": 2304536,
-      "item_count": 0,
       "quarantined_item_count": 0,
       "metadata": {
         "source": "local",
