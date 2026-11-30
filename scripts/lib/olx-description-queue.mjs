@@ -67,6 +67,7 @@ export function compareDescriptionCandidates(a, b, displayMaxPrice = 8000) {
     || Number(a.retry_kind === 'missing_configuration') - Number(b.retry_kind === 'missing_configuration')
     || Number(Boolean(a.last_detail_attempt_at)) - Number(Boolean(b.last_detail_attempt_at))
     || evidenceScore(b.card,b.last_evidence) - evidenceScore(a.card,a.last_evidence)
+    || (b.last_observed_at ?? '').slice(0, 10).localeCompare((a.last_observed_at ?? '').slice(0, 10))
     || Number(a.card.price_brl) - Number(b.card.price_brl)
     || (Date.parse(a.last_detail_attempt_at ?? a.first_observed_at) || 0) - (Date.parse(b.last_detail_attempt_at ?? b.first_observed_at) || 0);
 }
@@ -82,9 +83,10 @@ export async function createDescriptionQueue(file, round, { perTerm = 2, perRoun
   const old = await readJsonValidated(file).catch(() => null);
   const now = Date.now();
   const gone = new Set((old?.cache ?? []).filter(entry => isGoneOlxDetail(entry.item)).map(entry => entry.key));
+  const inBudget = card => card.price_brl <= displayMaxPrice;
   const state = {
     schema_version: 1, selection_policy_version: 3, round,
-    queue: (old?.queue ?? []).filter(entry => !gone.has(entry.key) && candidateAllowed(entry.card)
+    queue: (old?.queue ?? []).filter(entry => inBudget(entry.card) && !gone.has(entry.key) && candidateAllowed(entry.card)
       && (parked(entry) || now - Date.parse(entry.last_observed_at) < 7 * 86400_000)),
     cache: (old?.cache ?? []).filter(entry => now - Date.parse(entry.checked_at) < 72 * 3600_000),
     metrics: old?.round === round ? old.metrics : { extra_details: 0, total_details: 0, detail_ms: 0, recovered_validated: 0, cache_hits: 0, by_term: {} },
@@ -124,8 +126,8 @@ export async function createDescriptionQueue(file, round, { perTerm = 2, perRoun
   const trimmedAtStart = trimUnreadFamilies().size;
   if (trimmedAtStart) {
     state.metrics.unread_family_candidates_trimmed = (state.metrics.unread_family_candidates_trimmed ?? 0) + trimmedAtStart;
-    await save();
   }
+  if (state.queue.length !== (old?.queue ?? []).length) await save();
   const totalLimit = Number(process.env.OLX_DETAIL_MAX ?? 12);
   const newReserved = Math.min(3, Math.ceil(totalLimit / 4));
   const ready = entry => !parked(entry) && (!entry.next_retry_at || Date.parse(entry.next_retry_at) <= Date.now());
@@ -158,6 +160,12 @@ export async function createDescriptionQueue(file, round, { perTerm = 2, perRoun
       for (const card of cards) {
         if (!candidateAllowed(card) || unavailable(card)) continue;
         const key = cardKey(card), existing = state.queue.find(x => x.key === key);
+        if (!inBudget(card)) {
+          if (existing) state.queue = state.queue.filter(entry => entry !== existing);
+          state.cache = state.cache.filter(entry => entry.key !== key);
+          results.delete(key);
+          continue;
+        }
         if (gone.has(key)) state.cache = state.cache.filter(entry => entry.key !== key || !isGoneOlxDetail(entry.item));
         if (existing) {
           if (fingerprint(existing.card) !== fingerprint(card)) {
@@ -187,14 +195,12 @@ export async function createDescriptionQueue(file, round, { perTerm = 2, perRoun
       return [...cards].sort((a,b) => compareDescriptionCandidates(entryFor(a),entryFor(b),displayMaxPrice));
     },
     async reserveDetail(term, discovery, card, { finishRound = false, allowReallocation = finishRound } = {}) {
-      if (card && (!candidateAllowed(card) || unavailable(card))) return false;
+      if (card && (!inBudget(card) || !candidateAllowed(card) || unavailable(card))) return false;
       let waiting = card && state.queue.find(entry => entry.key === cardKey(card));
       if (waiting && fingerprint(waiting.card) !== fingerprint(card)) {
         waiting.card = card; clearAttempt(waiting);
       }
       if (waiting && !ready(waiting)) return false;
-      if (card?.price_brl > displayMaxPrice && state.queue.some(entry => entry.card.price_brl <= displayMaxPrice
-        && ready(entry) && !results.has(entry.key))) return false;
       const retry = Boolean(waiting?.last_detail_attempt_at);
       if (retry && !finishRound && (state.metrics.retry_details ?? 0) >= totalLimit - newReserved) return false;
       if ((state.metrics.total_details ?? 0) >= totalLimit) return false;

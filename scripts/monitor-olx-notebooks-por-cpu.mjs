@@ -122,7 +122,8 @@ async function main() {
       && now.getTime() - Date.parse(savedProgress.started_at) < RESUME_MAX_AGE_MS
       && Array.isArray(savedProgress.collected) && Array.isArray(savedProgress.successful_terms)
       && Array.isArray(savedProgress.scheduled_terms) && savedProgress.scheduled_terms.every(t => configuredSearches.includes(t))
-      && savedProgress.baseline_snapshot && savedProgress.quality_version === OLX_QUALITY_VERSION) {
+      && savedProgress.baseline_snapshot && savedProgress.quality_version === OLX_QUALITY_VERSION
+      && savedProgress.price_tracking_from_listing === true) {
     resumedProgress = savedProgress;
     cpuTerms = savedProgress.scheduled_terms;
     // Uma rodada parcial já finalizada pode ter sido notificada. Comparar com
@@ -142,10 +143,17 @@ async function main() {
   }
   if (descriptionsOnly) { cpuTerms = []; resumedProgress = null; runTimestamp = now.toISOString(); }
   descriptionQueue = await createDescriptionQueue(path.join(automationRoot, 'description-candidates.json'), runTimestamp);
+  if (!resumedProgress && !listingOnly) {
+    // Use the existing weekly search before other terms can spend its detail allocation.
+    const helios = 'family:helios-neo-16';
+    if (cpuTerms.includes(helios)) {
+      cpuTerms = [helios, ...cpuTerms.filter(term => term !== helios)];
+    }
+  }
   if(!cpuTerms.length && !(descriptionsOnly && descriptionQueue.summary().queued_candidates)){
     await saveDeferredNotebookRun(previousSnapshot,now,'Consultas adiadas pela frequência adaptativa.');return;
   }
-  console.log(`Plano OLX: ${cpuTerms.length}/${configuredCpuTerms.length} termos nesta rodada; CPUs prioritárias primeiro.`);
+  console.log(`Plano OLX: ${cpuTerms.length}/${configuredCpuTerms.length} termos nesta rodada.`);
 
   console.log(`Execução: ${runTimestamp}`);
   console.log(`Snapshot anterior: ${previousSnapshotPath ?? "(nenhum)"}`);
@@ -232,7 +240,7 @@ async function collectOlxTerms({ runDate, runTimestamp, previousSnapshot, transp
   const queryYield = { ...(resumedProgress?.query_yield ?? {}) };
   let blockedUntil = null;
   const persistProgress = async (inProgress) => writeJsonAtomic(progressFile, {
-    schema_version: 1, quality_version: OLX_QUALITY_VERSION, configuration: configuredSearches.join(','),
+    schema_version: 1, quality_version: OLX_QUALITY_VERSION, price_tracking_from_listing: true, configuration: configuredSearches.join(','),
     started_at: runTimestamp, updated_at: new Date().toISOString(), state: inProgress ? 'collecting' : failedTerms.length ? 'partial' : 'completed',
     scheduled_terms: cpuTerms, successful_terms: successfulTerms, collected,
     pending_terms: cpuTerms.filter(term => !successfulTerms.includes(term)),
@@ -268,6 +276,7 @@ async function collectOlxTerms({ runDate, runTimestamp, previousSnapshot, transp
         deferred_coverage: failedTerms.filter(failure => failure.kind === 'deferred').map(failure => failure.term),
         unattempted_terms: unattemptedTerms,
         description_discovery: descriptionQueue.summary(),
+        price_tracking_from_listing: true,
         query_yield: queryYield,
         family_experiment: inProgress || listingOnly ? previousSnapshot?.run?.family_experiment
           : recordFamilyExperiment(previousSnapshot?.run?.family_experiment, queryYield, runTimestamp,
@@ -515,7 +524,7 @@ async function drainDescriptionQueue(openDetail, searchedTerms) {
   return items;
 }
 
-async function processCpuCards(cards, cpuTerm, maxCards, previousSnapshot, openDetail) {
+async function processCpuCards(cards, cpuTerm, maxCards, previousSnapshot, openDetail, queue = descriptionQueue) {
   const familySearch = cpuTerm.startsWith('family:');
   const observedAt = new Date().toISOString();
   const specificCpu = OLX_FAMILY_SEARCHES.find(spec => spec.id === cpuTerm)?.cpu;
@@ -524,34 +533,42 @@ async function processCpuCards(cards, cpuTerm, maxCards, previousSnapshot, openD
     && !hasExplicitOtherNotebookCpu(`${card.title}\n${card.text ?? ''}`) && !notebookExclusionReason(`${card.title}\n${card.text ?? ''}`)
     && (extractNotebookRamText(`${card.title}\n${card.text ?? ''}`) ?? NOTEBOOK_MIN_RAM_GB) >= NOTEBOOK_MIN_RAM_GB)
     .map(card => [cardKey(card), { ...card, cpu_term: cpuTerm }])).values()]
-    .filter(card => !descriptionQueue.unavailable(card)
+    .filter(card => !queue.unavailable(card)
       && (!specificCpu || cardCpuState(`${card.title}\n${card.text ?? ''}`, specificCpu) !== 'other'));
   const matches = eligible.filter(card => !familySearch && cardCpuState(`${card.title}\n${card.text ?? ''}`, cpuTerm) === 'match')
     .filter(card => card.price_brl >= PRICE_MIN_BRL && card.price_brl <= PRICE_CHANGE_MAX_BRL)
     .sort((a, b) => a.price_brl - b.price_brl);
+  const expensive = eligible.filter(card => card.price_brl > PRICE_MAX_BRL);
+  const knownTracking = new Set((previousSnapshot?.items ?? []).filter(item => item.price_tracking).map(cardKey));
+  const matchingIds = new Set(matches.map(cardKey));
+  const tracking = expensive.filter(card => card.price_brl <= PRICE_CHANGE_MAX_BRL
+    && (matchingIds.has(cardKey(card)) || knownTracking.has(cardKey(card))));
+  const offers = matches.filter(card => card.price_brl <= PRICE_MAX_BRL);
   const unknown = eligible.filter(card => (familySearch ? !hasExplicitOtherNotebookCpu(`${card.title}\n${card.text ?? ''}`) : cardCpuState(`${card.title}\n${card.text ?? ''}`, cpuTerm) === 'unknown')
     && card.price_brl >= PRICE_MIN_BRL && card.price_brl <= PRICE_MAX_BRL);
-  const reusableDetail = card => descriptionQueue.result(card) ?? (!forceOpenDetails
-    ? descriptionQueue.cached(card) ?? (descriptionQueue.needsRecheck(card) ? null : getReusablePreviousEnrichedItem(previousSnapshot, card))
+  const reusableDetail = card => queue.result(card) ?? (!forceOpenDetails
+    ? queue.cached(card) ?? (queue.needsRecheck(card) ? null : getReusablePreviousEnrichedItem(previousSnapshot, card))
     : null);
   const reusableFamily = new Map();
   if (familySearch && !listingOnly) for (const card of unknown) {
     const saved = reusableDetail(card);
     if (saved && ['validated', 'rejected'].includes(saved.validation?.state)) {
       reusableFamily.set(cardKey(card), saved);
-      if (!descriptionQueue.result(card)) await descriptionQueue.useCached(card, saved);
+      if (!queue.result(card)) await queue.useCached(card, saved);
     }
   }
   const toQueue = unknown.filter(card => !reusableFamily.has(cardKey(card)));
-  const trimmed = listingOnly ? new Set() : await descriptionQueue.enqueue(toQueue, cpuTerm);
-  const waiting = listingOnly ? [] : descriptionQueue.pending(cpuTerm);
+  const trimmed = listingOnly ? new Set() : await queue.enqueue([...toQueue, ...expensive], cpuTerm);
+  const waiting = listingOnly ? [] : queue.pending(cpuTerm);
   // Reserve at most two of the existing item slots; no additional scrolling.
   const reserveSlots = Math.min(2, waiting.length, maxCards);
-  const observed = listingOnly ? [] : unknown.filter(card => !reusableFamily.has(cardKey(card)) && descriptionQueue.observation(card) !== null);
-  const toProcess = descriptionQueue.prioritize([...matches.slice(0, maxCards - reserveSlots), ...waiting, ...matches.slice(maxCards - reserveSlots)]);
+  const observed = listingOnly ? [] : unknown.filter(card => !reusableFamily.has(cardKey(card)) && queue.observation(card) !== null);
+  const toProcess = queue.prioritize([...offers.slice(0, maxCards - reserveSlots), ...waiting, ...offers.slice(maxCards - reserveSlots)]);
   // Keep observations visible without consuming the detail slots of new candidates.
   toProcess.push(...observed, ...unknown.filter(card => reusableFamily.has(cardKey(card))));
-  const items = [], seen = new Set();
+  const items = tracking.map(card => ({ ...listingCardToItem(card), price_tracking: true,
+    notes: null, validation: { version: OLX_QUALITY_VERSION, state: 'price_tracking', description_checked: false } }));
+  const seen = new Set();
   items.excluded_from_detail_queue = toQueue.map(cardKey).filter(key => trimmed.has(key));
   items.eligible_candidate_ids = [...new Set([...matches, ...unknown]
     .filter(card => card.price_brl <= PRICE_MAX_BRL).map(cardKey))];
@@ -562,7 +579,7 @@ async function processCpuCards(cards, cpuTerm, maxCards, previousSnapshot, openD
   items.details_pending = 0;
   items.details_pending_offers = 0;
   items.details_pending_tracking = 0;
-  items.tracking_candidates = matches.filter(card => card.price_brl > PRICE_MAX_BRL).length;
+  items.tracking_candidates = tracking.length;
   items.pending_detail_keys = { offers:[], tracking:[] };
   let observedCount = 0;
   for (const card of toProcess) {
@@ -571,7 +588,7 @@ async function processCpuCards(cards, cpuTerm, maxCards, previousSnapshot, openD
     seen.add(key);
     const listingItem = listingCardToItem(card);
     if (listingOnly) { items.push(listingItem); continue; }
-    const observation = reusableFamily.has(key) ? null : descriptionQueue.observation(card);
+    const observation = reusableFamily.has(key) ? null : queue.observation(card);
     if (observation !== null) {
       const previous = previousSnapshot?.items.find(item => (item.id ?? item.url) === (listingItem.id ?? listingItem.url)
         && item.validation?.state === 'pending' && item.title === listingItem.title && item.price_brl === listingItem.price_brl);
@@ -584,38 +601,34 @@ async function processCpuCards(cards, cpuTerm, maxCards, previousSnapshot, openD
     if (reusable) {
       // Preserve the CPU confirmed in the description, not the discovery query.
       items.push({ ...revalidateSavedOlxItem(reusable), search_terms: [...new Set([...(reusable.search_terms ?? []), cpuTerm])] });
-      if (!reusableFamily.has(key) && !descriptionQueue.result(card)) await descriptionQueue.useCached(card, reusable);
+      if (!reusableFamily.has(key) && !queue.result(card)) await queue.useCached(card, reusable);
       continue;
     }
     const inRange = card.price_brl >= PRICE_MIN_BRL && card.price_brl <= PRICE_MAX_BRL;
     if (!(card.description_discovery || forceOpenDetails || needsDetailEnrichment(listingItem) || inRange)) {
       items.push(listingItem); continue;
     }
-    if (items.length - observedCount >= maxCards || !await descriptionQueue.reserveDetail(cpuTerm, Boolean(card.description_discovery), card)) {
-      await descriptionQueue.enqueue([{ ...card, description_discovery: Boolean(card.description_discovery) }], cpuTerm);
+    if (items.length - tracking.length - observedCount >= maxCards || !await queue.reserveDetail(cpuTerm, Boolean(card.description_discovery), card)) {
+      await queue.enqueue([{ ...card, description_discovery: Boolean(card.description_discovery) }], cpuTerm);
       items.details_pending++;
-      if (card.price_brl <= PRICE_MAX_BRL) {
-        items.details_pending_offers++; items.pending_detail_keys.offers.push(key);
-      } else {
-        items.details_pending_tracking++; items.pending_detail_keys.tracking.push(key);
-      }
+      items.details_pending_offers++; items.pending_detail_keys.offers.push(key);
       items.push(pendingOlxItem(listingItem, 'Ficha aguardando leitura dentro dos limites da rodada'));
       continue;
     }
     const started = Date.now();
     try {
       const item = await openDetail(card);
-      await descriptionQueue.remember(card, item, Date.now() - started);
+      await queue.remember(card, item, Date.now() - started);
       items.push(item);
     } catch (error) {
       if (['challenge', 'authentication', 'rate_limited'].includes(classifyMonitorError(error).kind)) throw error;
       const item = pendingOlxItem(listingItem, sanitizeErrorMessage(error.message));
-      await descriptionQueue.remember(card, item, Date.now() - started);
+      await queue.remember(card, item, Date.now() - started);
       items.push(item);
       console.warn(`  Anúncio pendente: ${card.url} (${sanitizeErrorMessage(error.message)})`);
     }
   }
-  const metrics = descriptionQueue.summary();
+  const metrics = queue.summary();
   items.incomplete_reasons = [
     ...(items.listing_incomplete ? [`Listagem incompleta: limite de ${maxCards} cards ou próxima página pendente`] : []),
     ...(items.details_pending ? [`${items.details_pending} ficha(s) aguardando leitura dentro dos limites da rodada`] : []),
@@ -795,6 +808,7 @@ function listingCardToItem(card) {
     search_terms: [card.cpu_term],
     description_discovery: Boolean(card.description_discovery),
     price_brl: card.price_brl,
+    price_tracking: false,
     ...olxSpecs(listingText),
     location: card.location ?? null,
     condition: null,
@@ -1154,6 +1168,11 @@ function buildReport({ runDate, snapshot, previousSnapshot, priceMin, priceMax }
   const lines = [];
   recordRunFindings(snapshot, { newItems, priceChanges, activeItems: inRange, pendingItems: pending });
   snapshot.run.price_coverage = buildOlxPriceCoverage(snapshot);
+  const discovery = snapshot.run.description_discovery;
+  if (discovery) {
+    const readKeys = new Set(Object.values(discovery.detail_yield ?? {}).flatMap(row => row.read_keys ?? []));
+    discovery.new_offers_from_reads = newItems.filter(item => readKeys.has(String(item.id ?? cardKey(item)))).length;
+  }
   lines.push(`# Monitor OLX notebooks por CPU — ${runDate}`);
   lines.push("");
   lines.push("## Resumo executivo");
@@ -1171,7 +1190,7 @@ function buildReport({ runDate, snapshot, previousSnapshot, priceMin, priceMax }
   if (snapshot.run?.description_discovery) {
     const d = snapshot.run.description_discovery;
     lines.push(`- Consultas adicionais de descrição: **${d.extra_details}/${d.per_round_limit}**; tempo: **${Math.round(d.detail_ms / 1000)} s**; ofertas válidas recuperadas: **${d.recovered_validated}**.`);
-    lines.push(`- Total de detalhes reservados: **${d.total_details ?? 0}/${d.total_detail_limit ?? 12}**.`);
+    lines.push(`- Total de detalhes reservados: **${d.total_details ?? 0}/${d.total_detail_limit ?? 12}**. Novas ofertas validadas nessas leituras: **${d.new_offers_from_reads}**.`);
     if (d.reallocated_details) lines.push(`- Vaga adicional redistribuída entre famílias ao final: **${d.reallocated_details}** (dentro do orçamento existente).`);
     lines.push(`- Candidatos aguardando descrição: **${d.queued_candidates}**. Validação da fila completa: **${d.validation_complete ? 'sim' : 'não'}**.`);
     if (d.unread_family_candidates_trimmed) lines.push(`- Fichas antigas retiradas pelo limite por família: **${d.unread_family_candidates_trimmed}**.`);
@@ -1313,7 +1332,7 @@ function mergeWithPreviousSnapshot({ runDate, now, collected, previousSnapshot, 
   });
 }
 
-export { mergeWithPreviousSnapshot, getReusablePreviousEnrichedItem, needsDetailEnrichment, buildReport };
+export { mergeWithPreviousSnapshot, getReusablePreviousEnrichedItem, needsDetailEnrichment, buildReport, processCpuCards };
 
 function hasExcludedKeyword(text) {
   return Boolean(notebookExclusionReason(text));

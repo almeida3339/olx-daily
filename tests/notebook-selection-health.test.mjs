@@ -107,9 +107,9 @@ test('description selection prioritizes affordable configuration evidence before
   const {file}=await fixture(t),q=await createDescriptionQueue(file,'rank');
   const weak=card('154000001','Notebook Avell',4500), strong=card('154000002','Notebook i9 13980hx 32GB RAM RTX 4060',7800), costly=card('154000003','Notebook i9 13980hx 64GB RAM RTX 4080',9500);
   await q.enqueue([costly,weak,strong],'family:avell-a65');
-  assert.deepEqual(q.pending().map(c=>c.title),[strong.title,weak.title,costly.title]);
+  assert.deepEqual(q.pending().map(c=>c.title),[strong.title,weak.title]);
   assert.deepEqual(q.prioritize([costly,weak,strong]).map(c=>c.title),[strong.title,weak.title,costly.title]);
-  assert.equal(q.summary().above_display_price,1);
+  assert.equal(q.summary().above_display_price,0);
 });
 
 test('complete but uninformative descriptions wait for a listing change; transient failures remain retryable',()=>{
@@ -156,7 +156,7 @@ test('listing configuration changes reset retries and invalidate cached uncertai
   assert.equal(saved.queue[0].detail_attempts,0); assert.equal(saved.queue[0].retry_kind,undefined);
 });
 
-test('priority uses existing access caps and does not spend requests on expensive items first',async t=>{
+test('details stay within the price and access caps even when a slot remains',async t=>{
   const {file}=await fixture(t),calls=[];
   const q=await createDescriptionQueue(file,'budget',{perTerm:2,perRound:2,reserveAccess:async access=>calls.push(access)});
   const cheap=card('154000005','Notebook 13980hx 32GB RAM',7000), costly=card('154000006','Notebook 13980hx 32GB RAM',9000);
@@ -165,8 +165,9 @@ test('priority uses existing access caps and does not spend requests on expensiv
   assert.equal(calls.length,0);
   assert.equal(await q.reserveDetail('family:avell-a65',true,cheap),true);
   await q.remember(cheap,{validation:{state:'validated'}});
-  assert.equal(await q.reserveDetail('family:avell-a65',true,costly),true);
-  assert.equal(await q.reserveDetail('13980hx',true,card('154000007','Notebook 13980hx 32GB RAM')),false);
+  assert.equal(await q.reserveDetail('family:avell-a65',true,costly),false);
+  assert.equal(await q.reserveDetail('13980hx',true,card('154000007','Notebook 13980hx 32GB RAM')),true);
+  assert.equal(await q.reserveDetail('13980hx',true,card('154000009','Notebook 13980hx 32GB RAM')),false);
   assert.equal(calls.length,2);assert.equal(q.summary().extra_details,2);assert.equal(q.summary().per_round_limit,2);
 });
 

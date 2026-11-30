@@ -13,6 +13,7 @@ export function buildOlxPriceCoverage(snapshot, { offerMax = 8000, trackingMax =
   const failures = run.failed_terms ?? run.failed_coverage ?? [];
   const offers = scope(minPrice,offerMax), tracking = scope(offerMax,trackingMax);
   tracking.min_price_exclusive = true;
+  const listingTracking = run.price_tracking_from_listing === true;
   const items = snapshot.items ?? [], started = Date.parse(run.started_at ?? '');
   const recent = item => Number.isFinite(started) && Date.parse(item.validation?.checked_at ?? '') >= started;
   const keyOf = item => String(item.id ?? item.url?.split('?')[0].match(/\d+$/)?.[0] ?? item.url?.split('?')[0]);
@@ -55,13 +56,22 @@ export function buildOlxPriceCoverage(snapshot, { offerMax = 8000, trackingMax =
     part.incomplete = part.incomplete_terms.length;
     part.status = run.in_progress ? 'in_progress' : part.incomplete || part.pending_candidates || part.queued_candidates ? 'partial' : 'complete';
   }
+  if (listingTracking) {
+    offers.waiting_for_configuration = queue?.waiting_for_configuration ?? 0;
+    tracking.listing_items = items.filter(item => item.status === 'active' && item.price_tracking
+      && number(item.price_brl) > offerMax && number(item.price_brl) <= trackingMax).length;
+    tracking.pending_candidates = 0;
+    tracking.status = run.in_progress ? 'in_progress' : tracking.incomplete ? 'partial' : 'complete';
+  }
   return {schema_version:1,offers,tracking};
 }
 
 export function olxPriceCoverageLines(value) {
   const {offers,tracking} = value;
   return [
-    `Ofertas até R$ ${offers.max_price_brl.toLocaleString('pt-BR')}: ${offers.completed}/${offers.scheduled} consultas concluídas; ${offers.pending_candidates} candidatos pendentes; ${offers.pending_details} fichas adiadas nesta rodada${offers.excluded_from_detail_queue ? `; ${offers.excluded_from_detail_queue} fora da fila pelo limite das famílias` : ''}`,
-    `Acompanhamento acima de R$ ${offers.max_price_brl.toLocaleString('pt-BR')} até R$ ${tracking.max_price_brl.toLocaleString('pt-BR')}: ${tracking.pending_details} fichas adiadas nesta rodada; ${tracking.pending_candidates} candidatos pendentes`,
+    `Ofertas até R$ ${offers.max_price_brl.toLocaleString('pt-BR')}: ${offers.completed}/${offers.scheduled} consultas concluídas; ${offers.pending_candidates} candidatos pendentes; ${offers.pending_details} fichas adiadas nesta rodada${offers.waiting_for_configuration ? `; ${offers.waiting_for_configuration} aguardando mudança na listagem` : ''}${offers.excluded_from_detail_queue ? `; ${offers.excluded_from_detail_queue} fora da fila pelo limite das famílias` : ''}`,
+    tracking.listing_items == null
+      ? `Acompanhamento acima de R$ ${offers.max_price_brl.toLocaleString('pt-BR')} até R$ ${tracking.max_price_brl.toLocaleString('pt-BR')}: ${tracking.pending_details} fichas adiadas nesta rodada; ${tracking.pending_candidates} candidatos pendentes`
+      : `Acompanhando preço na listagem (acima de R$ ${offers.max_price_brl.toLocaleString('pt-BR')} até R$ ${tracking.max_price_brl.toLocaleString('pt-BR')}): ${tracking.listing_items} anúncio(s)`,
   ];
 }

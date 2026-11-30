@@ -137,6 +137,10 @@ async function main() {
   const currentOled = await currentSnapshotReport(OLED_MONITORES_DIR, 3000);
   const {snapshot:olxSnapshot} = await readLatestValidSnapshot(OLX_DIR);
   if (olxSnapshot?.run?.query_yield) olx.priceCoverage = buildOlxPriceCoverage(olxSnapshot);
+  olx.trackedPrices = (olxSnapshot?.items ?? []).filter(item => item.status === 'active' && item.price_tracking)
+    .sort((a, b) => a.price_brl - b.price_brl).slice(0, MAX)
+    .map(item => ({ title: item.title, price: formatBrlPrice(item.price_brl), url: item.url,
+      observationLabel: notebookAvailability(item).label }));
   olx.currentReport = await currentSnapshotReport(OLX_DIR, 8000);
   olx.familyExperiment = olxSnapshot?.run?.family_experiment ?? {};
   if (currentOled) oledMonitores.currentReport = currentOled;
@@ -1007,13 +1011,15 @@ function renderSection(title, sub, reports, dpath, stampInfo) {
     <div class="ci">${knownItems.map(item => renderRow(item, false, showSpecs)).join('\n')}</div></details>` : '';
   const pendingHtml = reports.pendingReport
     ? `<details class="current-pending"><summary>Pendências atuais · ${reports.pendingReport.pendingCount}</summary>${renderCard(reports.pendingReport, dpath, showSpecs)}</details>` : '';
+  const trackingHtml = reports.trackedPrices?.length ? `<details class="known-offers"><summary>Acompanhando preço pela listagem</summary>
+    <div class="ci">${reports.trackedPrices.map(item => renderRow(item, false, false)).join('\n')}</div></details>` : '';
   // Data/hora do último achado desta busca, dentro do card (verde se < 24h).
   const stamp = stampInfo && stampInfo.label
     ? `<time class="sd${stampInfo.fresh ? " fresh" : ""}"${Number.isFinite(stampInfo.ts) ? ` datetime="${e(new Date(stampInfo.ts).toISOString())}"` : ""}>${e(stampInfo.label)}</time>`
     : "";
   return `<div class="sec">
   <div class="sh"><div class="shr"><h2>${e(title)}</h2>${stamp}</div><small>${e(sub)}${reports.length ? ` &nbsp;·&nbsp; últimos ${reports.length} com novidades` : ''}</small></div>
-  <div class="sb">${reports.priceCoverage ? olxPriceCoverageLines(reports.priceCoverage).map(line => `<p class="hint">${e(line)}</p>`).join('') : ''}${reports.familyExperiment ? renderFamilyExperiment(reports.familyExperiment) : ''}${body}${knownHtml}${pendingHtml}${historyHtml}</div>
+  <div class="sb">${reports.priceCoverage ? olxPriceCoverageLines(reports.priceCoverage).map(line => `<p class="hint">${e(line)}</p>`).join('') : ''}${reports.familyExperiment ? renderFamilyExperiment(reports.familyExperiment) : ''}${body}${knownHtml}${trackingHtml}${pendingHtml}${historyHtml}</div>
 </div>`;
 }
 

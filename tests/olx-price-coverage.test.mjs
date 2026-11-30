@@ -4,6 +4,8 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import os from 'node:os';
 import {createDescriptionQueue} from '../scripts/lib/olx-description-queue.mjs';
+import {processCpuCards, mergeWithPreviousSnapshot, buildReport} from '../scripts/monitor-olx-notebooks-por-cpu.mjs';
+import {isValidatedOlxItem, validateOlxNotebook} from '../scripts/lib/olx-notebook-quality.mjs';
 import {buildOlxPriceCoverage,olxPriceCoverageLines} from '../scripts/lib/olx-price-coverage.mjs';
 import {buildCollectionSummary,collectionSummaryLine,roundSummaryLine} from '../scripts/lib/collection-summary.mjs';
 
@@ -97,6 +99,44 @@ test('offer coverage distinguishes candidates screened out from those still in t
   assert.equal(offers.excluded_from_detail_queue, 1);
   snapshot.items.push({ id: key, validation: { state: 'validated', checked_at: '2026-11-25T09:31:00Z' } });
   assert.equal(buildOlxPriceCoverage(snapshot).offers.status, 'complete');
+});
+
+test('a listing above budget leaves the detail queue, preserves price history and is read when the price drops', async t => {
+  const cpu = '13980hx';
+  const expensive = card('155000080', cpu, 9000);
+  const previousQueued = { ...expensive, price_brl: 7900 };
+  const q = await queueFixture(t, { cards: [previousQueued], metrics: { extra_details: 0, total_details: 0, by_term: {} } });
+  const reads = [];
+  const read = async product => {
+    reads.push(product.price_brl);
+    return validateOlxNotebook({ ...product, id: '155000080', price_tracking: false }, {
+      url: product.url, title: product.title, description: product.title, structured_price: product.price_brl,
+    });
+  };
+  const build = (collected, previousSnapshot) => mergeWithPreviousSnapshot({
+    now: new Date(), collected, previousSnapshot, successfulTerms: [cpu], scheduledTerms: [cpu],
+    run: { price_tracking_from_listing: true, description_discovery: q.summary() },
+  });
+  const tracking = await processCpuCards([expensive], cpu, 12, null, read, q);
+  assert.deepEqual(reads, []);
+  assert.equal(tracking.details_pending, 0);
+  assert.equal(q.summary().queued_candidates, 0);
+  const first = build(tracking, null);
+  assert.equal(first.items[0].price_tracking, true);
+  assert.equal(isValidatedOlxItem(first.items[0]), false);
+  assert.equal(buildOlxPriceCoverage(first).tracking.listing_items, 1);
+  assert.match(olxPriceCoverageLines(buildOlxPriceCoverage(first))[1], /Acompanhando preço na listagem/);
+
+  const drop = await processCpuCards([{ ...expensive, price_brl: 8000 }], cpu, 12, first, read, q);
+  const second = build(drop, first);
+  assert.deepEqual(reads, [8000]);
+  assert.equal(second.items[0].price_tracking, false);
+  assert.equal(isValidatedOlxItem(second.items[0]), true);
+  assert.deepEqual(second.items[0].price_history.map(x => x.price_brl), [9000, 8000]);
+  buildReport({ runDate: '2026-11-30', snapshot: second, previousSnapshot: first, priceMin: 2000, priceMax: 8000 });
+  assert.equal(second.run.findings.new_items.length, 1);
+  assert.equal(second.run.description_discovery.new_offers_from_reads, 1);
+  assert.equal(second.run.price_coverage.tracking.listing_items, 0);
 });
 
 function snapshotFixture(){
