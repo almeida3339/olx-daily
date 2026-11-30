@@ -1,7 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T10:03:50.020Z",
+  "updated_at": "2026-11-30T11:01:25.662Z",
   "runs": [
+    {
+      "run_id": "5d7ccfaf-ccfa-46d2-9d82-4fe896c14080",
+      "completed_at": "2026-11-30T11:01:25.661Z",
+      "outcome": "partial",
+      "partial": true,
+      "duration_ms": 10345,
+      "item_count": 0,
+      "quarantined_item_count": 0,
+      "metadata": {
+        "source": "ci",
+        "monitor_errors": 0,
+        "monitor_failures": [],
+        "pending_notifications": 0
+      }
+    },
     {
       "run_id": "ce4b1858-7f30-4ea8-bc75-5e790d585980",
       "completed_at": "2026-11-30T10:03:50.007Z",
@@ -1892,24 +1907,6 @@
           "Monitores OLED: Saiu com código 1: Aviso: termo \"aw2725df\" em https://www.olx.com.br/brasil falhou — page.goto: net::ERR_ABORTED at https://www.olx.com.br/brasil?[redacted]\nCall log:\n\u001b[2m  - navigating to \"https://www.olx.com.br/brasil?[redacted]\", waiting until \"domcontentloaded\"\u001b[22m\n\n  Aviso: termo \"mpg 491cqp\" em https://www.olx.com.br/brasil falhou — page.goto: net::ERR_ABORTED at https://www.olx.com.br/brasil?[redacted]\nCall log:\n\u001b[2m  - navigating to \"https://www.olx.com.br/brasil?[redacted]\", waiting until \"domcontentloaded\"\u001b[22m"
         ],
         "pending_notifications": 4
-      }
-    },
-    {
-      "run_id": "ba4d28cc-7534-4573-9386-0c1ec86f5261",
-      "completed_at": "2026-10-05T19:47:22.093Z",
-      "outcome": "failed",
-      "partial": true,
-      "duration_ms": 2835088,
-      "item_count": 1,
-      "quarantined_item_count": 0,
-      "metadata": {
-        "source": "local",
-        "monitor_errors": 2,
-        "monitor_failures": [
-          "OLX: Saiu com código 1: Aviso: pulei anúncio por falha (não consegui ler o corpo do anúncio): https://es.olx.com.br/norte-do-espirito-santo/informatica/notebooks/notebook-gamer-avell-storm-460-i9-14900hx-rtx-4060-16gb-ram-240hz-1510666124\n  Aviso: termo \"7845hx\" falhou (timeout CDP em Page.navigate) — pulando para o próximo.\n  Aviso: termo \"8840hx\" falhou (timeout CDP em Page.navigate) — pulando para o próximo.\n  Aviso: termo \"aimax390\" falhou (timeout CDP em Page.navigate) — pulando para o próximo.\n  Aviso: termo \"14700hx\" falhou (timeout CDP em Page.navigate) — pulando para o próximo.\n  Aviso: termo \"hx470\" falhou (timeout CDP em Page.navigate) — pulando para o próximo.\n  Aviso: termo \"12900hx\" falhou (timeout CDP em Page.navigate) — pulando para o próximo.\n  Aviso: termo \"12800hx\" falhou (timeout CDP em Page.navigate) — pulando para o próximo.\nColeta OLX parcial: 7 falha(s). Dados coletados e anúncios dos termos sem cobertura foram preservados.\nMonitor OLX falhou com exit code 1.\r\nNo C:…",
-          "Google Pixel Watch 4: Saiu com código 1: Aviso: termo \"pixel watch 4\" em https://www.olx.com.br/brasil falhou — Cloudflare bloqueando após 15s"
-        ],
-        "pending_notifications": 3
       }
     }
   ]
