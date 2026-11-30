@@ -1,27 +1,28 @@
 {
   "schema_version": 1,
-  "run_id": "2026-11-29T19-02-34-155Z",
-  "committed_at": "2026-11-29T19:02:34.260Z",
-  "snapshot": "runs/2026-11-29T19-02-34-155Z/snapshot.json",
-  "report": "runs/2026-11-29T19-02-34-155Z/report.md",
+  "run_id": "2026-11-30T10-03-02-459Z",
+  "committed_at": "2026-11-30T10:03:02.609Z",
+  "snapshot": "runs/2026-11-30T10-03-02-459Z/snapshot.json",
+  "report": "runs/2026-11-30T10-03-02-459Z/report.md",
   "quarantine": null,
   "summary": {
     "schema_version": 1,
-    "collected_at": "2026-11-29T19:02:34.155Z",
+    "collected_at": "2026-11-30T10:03:02.459Z",
     "execution": "success",
     "issues": [
       "5 ficha(s) aguardando leitura dentro dos limites da rodada",
       "Listagem incompleta: limite de 60 cards ou próxima página pendente; 8 ficha(s) aguardando leitura dentro dos limites da rodada",
-      "1 ficha(s) aguardando leitura dentro dos limites da rodada"
+      "1 ficha(s) aguardando leitura dentro dos limites da rodada",
+      "Listagem incompleta: limite de 60 cards ou próxima página pendente"
     ],
     "coverage": {
       "status": "partial",
-      "scheduled": 5,
-      "completed": 2,
-      "incomplete": 3,
+      "scheduled": 8,
+      "completed": 4,
+      "incomplete": 4,
       "deferred": 0,
-      "pending_descriptions": 51,
-      "pending_candidates": 33,
+      "pending_descriptions": 52,
+      "pending_candidates": 34,
       "pending_details": 0,
       "heuristic_stops": [],
       "heuristic_reasons": {},
@@ -35,23 +36,29 @@
             "13980hx",
             "14900hx",
             "13900hx",
-            "family:avell-a65"
+            "285hx",
+            "275hx",
+            "7945hx",
+            "7945hx3d"
           ],
           "completed_terms": [
             "14700hx",
             "13980hx",
             "13900hx",
-            "family:avell-a65"
+            "285hx",
+            "7945hx",
+            "7945hx3d"
           ],
           "incomplete_terms": [
-            "14900hx"
+            "14900hx",
+            "275hx"
           ],
           "pending_details": 0,
-          "queued_candidates": 28,
-          "pending_candidates": 33,
-          "scheduled": 5,
-          "completed": 4,
-          "incomplete": 1,
+          "queued_candidates": 29,
+          "pending_candidates": 34,
+          "scheduled": 8,
+          "completed": 6,
+          "incomplete": 2,
           "status": "partial"
         },
         "tracking": {
@@ -83,26 +90,26 @@
       "new_items": [],
       "price_changes": [],
       "active_count": 2,
-      "pending_count": 33,
+      "pending_count": 34,
       "new_count": 0,
       "price_count": 0
     }
   },
   "checksums": {
-    "snapshot_sha256": "4d04834bb0a542efeee196cfa1cf6eaebb750e7494cd7f50ab0661b67f276c0d",
-    "report_sha256": "d381be12ee34f5cd19da199a0908f6c86da10ee898c12fff9ad77b243c543f0b"
+    "snapshot_sha256": "2042a4cb8a455bcfe1c6f00524408bb784beb9d66f486c4dcd691182fa72fb81",
+    "report_sha256": "8b4e6a9a167db109590ec687665ec1a6049f71ac79f89d305a7e33491048f9d9"
   },
   "metadata": {
     "source": "olx-notebooks",
     "transport": "cdp",
-    "collection_started_at": "2026-11-29T19:00:18.257Z",
-    "collected_count": 29,
-    "failed_term_count": 3,
-    "successful_term_count": 2,
+    "collection_started_at": "2026-11-30T10:00:20.152Z",
+    "collected_count": 26,
+    "failed_term_count": 4,
+    "successful_term_count": 4,
     "in_progress": false,
     "validated_count": 1,
     "pending_count": 23,
-    "rejected_count": 5,
+    "rejected_count": 2,
     "quarantined_item_count": 0
   }
 }

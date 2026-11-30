@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T19:00:10.876Z",
+  "generated_at": "2026-11-30T10:00:10.493Z",
   "source": "local",
   "delivery": {
     "email": "skipped",
@@ -44,14 +44,15 @@
       {
         "source": "olx",
         "status": "partial",
-        "completed_terms": 2,
-        "incomplete_terms": 3,
+        "completed_terms": 4,
+        "incomplete_terms": 4,
         "deferred_terms": 0,
-        "pending_candidates": 33,
+        "pending_candidates": 34,
         "reasons": [
           "5 ficha(s) aguardando leitura dentro dos limites da rodada",
           "Listagem incompleta: limite de 60 cards ou próxima página pendente; 8 ficha(s) aguardando leitura dentro dos limites da rodada",
-          "1 ficha(s) aguardando leitura dentro dos limites da rodada"
+          "1 ficha(s) aguardando leitura dentro dos limites da rodada",
+          "Listagem incompleta: limite de 60 cards ou próxima página pendente"
         ]
       },
       {
@@ -88,9 +89,9 @@
       {
         "source": "oneplus-buds-pro-3",
         "status": "deferred",
-        "completed_terms": 4,
+        "completed_terms": 3,
         "incomplete_terms": 0,
-        "deferred_terms": 2,
+        "deferred_terms": 3,
         "pending_candidates": 0,
         "reasons": [
           "Consultas adiadas pela programação; as consultas executadas foram concluídas."
@@ -110,7 +111,7 @@
       {
         "source": "oled-monitores",
         "status": "deferred",
-        "completed_terms": 3,
+        "completed_terms": 4,
         "incomplete_terms": 0,
         "deferred_terms": 10,
         "pending_candidates": 1,
@@ -126,7 +127,8 @@
         "reasons": [
           "5 ficha(s) aguardando leitura dentro dos limites da rodada",
           "Listagem incompleta: limite de 60 cards ou próxima página pendente; 8 ficha(s) aguardando leitura dentro dos limites da rodada",
-          "1 ficha(s) aguardando leitura dentro dos limites da rodada"
+          "1 ficha(s) aguardando leitura dentro dos limites da rodada",
+          "Listagem incompleta: limite de 60 cards ou próxima página pendente"
         ]
       },
       {
@@ -350,13 +352,16 @@
     "705588be-aca1-4d2c-bfc6-695d5d873ec7",
     "cfdfbba6-fa94-48e3-bff2-0a9b8641e7b5",
     "ce3ada77-7fee-489e-be97-ddae1e51ab7a",
-    "01e8478a-2f1d-4d3e-bfca-da1048530fcb"
+    "01e8478a-2f1d-4d3e-bfca-da1048530fcb",
+    "16674dd3-4493-4b9e-8468-796fa76af32c",
+    "14854ac3-84ea-4b75-9968-be4b40b52798",
+    "92a919d8-09a2-44e9-be99-f0a43b611c0a"
   ],
   "round_summary": {
     "schema_version": 1,
-    "run_id": "8568c8df-1ac3-41b6-9068-e6b73ce23909",
-    "started_at": "2026-11-29T19:00:10.876Z",
-    "completed_at": "2026-11-29T19:03:27.445Z",
+    "run_id": "ce4b1858-7f30-4ea8-bc75-5e790d585980",
+    "started_at": "2026-11-30T10:00:10.493Z",
+    "completed_at": "2026-11-30T10:03:48.987Z",
     "execution": "success",
     "delivery": {
       "email": "skipped",
@@ -368,21 +373,22 @@
         "label": "OLX Notebooks",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-11-29T19:02:34.155Z",
+          "collected_at": "2026-11-30T10:03:02.459Z",
           "execution": "success",
           "issues": [
             "5 ficha(s) aguardando leitura dentro dos limites da rodada",
             "Listagem incompleta: limite de 60 cards ou próxima página pendente; 8 ficha(s) aguardando leitura dentro dos limites da rodada",
-            "1 ficha(s) aguardando leitura dentro dos limites da rodada"
+            "1 ficha(s) aguardando leitura dentro dos limites da rodada",
+            "Listagem incompleta: limite de 60 cards ou próxima página pendente"
           ],
           "coverage": {
             "status": "partial",
-            "scheduled": 5,
-            "completed": 2,
-            "incomplete": 3,
+            "scheduled": 8,
+            "completed": 4,
+            "incomplete": 4,
             "deferred": 0,
-            "pending_descriptions": 51,
-            "pending_candidates": 33,
+            "pending_descriptions": 52,
+            "pending_candidates": 34,
             "pending_details": 0,
             "heuristic_stops": [],
             "heuristic_reasons": {},
@@ -396,23 +402,29 @@
                   "13980hx",
                   "14900hx",
                   "13900hx",
-                  "family:avell-a65"
+                  "285hx",
+                  "275hx",
+                  "7945hx",
+                  "7945hx3d"
                 ],
                 "completed_terms": [
                   "14700hx",
                   "13980hx",
                   "13900hx",
-                  "family:avell-a65"
+                  "285hx",
+                  "7945hx",
+                  "7945hx3d"
                 ],
                 "incomplete_terms": [
-                  "14900hx"
+                  "14900hx",
+                  "275hx"
                 ],
                 "pending_details": 0,
-                "queued_candidates": 28,
-                "pending_candidates": 33,
-                "scheduled": 5,
-                "completed": 4,
-                "incomplete": 1,
+                "queued_candidates": 29,
+                "pending_candidates": 34,
+                "scheduled": 8,
+                "completed": 6,
+                "incomplete": 2,
                 "status": "partial"
               },
               "tracking": {
@@ -444,7 +456,7 @@
             "new_items": [],
             "price_changes": [],
             "active_count": 2,
-            "pending_count": 33,
+            "pending_count": 34,
             "new_count": 0,
             "price_count": 0
           }
@@ -455,7 +467,7 @@
         "label": "Lifefactory",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-11-29T19:02:37.795Z",
+          "collected_at": "2026-11-30T10:03:06.415Z",
           "execution": "success",
           "issues": [
             "Consultas adiadas pela programação; as consultas executadas foram concluídas."
@@ -487,7 +499,7 @@
         "label": "Tela Book3",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-11-29T19:02:40.048Z",
+          "collected_at": "2026-11-30T10:03:09.071Z",
           "execution": "success",
           "issues": [
             "Consultas adiadas pela programação; as consultas executadas foram concluídas."
@@ -519,7 +531,7 @@
         "label": "Melanger",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-11-29T19:02:58.549Z",
+          "collected_at": "2026-11-30T10:03:25.062Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -549,17 +561,17 @@
         "label": "OnePlus Buds Pro 3",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-11-29T19:03:10.095Z",
+          "collected_at": "2026-11-30T10:03:28.977Z",
           "execution": "success",
           "issues": [
             "Consultas adiadas pela programação; as consultas executadas foram concluídas."
           ],
           "coverage": {
             "status": "deferred",
-            "scheduled": 4,
-            "completed": 4,
+            "scheduled": 3,
+            "completed": 3,
             "incomplete": 0,
-            "deferred": 2,
+            "deferred": 3,
             "pending_descriptions": 0,
             "pending_candidates": 0,
             "pending_details": 0,
@@ -581,7 +593,7 @@
         "label": "Google Pixel Watch 5",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-11-29T19:03:12.226Z",
+          "collected_at": "2026-11-30T10:03:31.163Z",
           "execution": "success",
           "issues": [
             "Consultas adiadas pela programação; as consultas executadas foram concluídas."
@@ -613,15 +625,15 @@
         "label": "Monitores OLED",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-11-29T19:03:14.977Z",
+          "collected_at": "2026-11-30T10:03:34.929Z",
           "execution": "success",
           "issues": [
             "OLX: consultas adiadas. Retomada suspensa após bloqueios repetidos. Aguarda verificação manual."
           ],
           "coverage": {
             "status": "deferred",
-            "scheduled": 3,
-            "completed": 3,
+            "scheduled": 4,
+            "completed": 4,
             "incomplete": 0,
             "deferred": 10,
             "pending_descriptions": 0,
