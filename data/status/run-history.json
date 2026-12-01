@@ -1,7 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T10:59:12.252Z",
+  "updated_at": "2026-12-01T11:02:10.492Z",
   "runs": [
+    {
+      "run_id": "8cfd9340-d7a5-48b3-9a95-ad0057a0b924",
+      "completed_at": "2026-12-01T11:02:10.491Z",
+      "outcome": "partial",
+      "partial": true,
+      "duration_ms": 14970,
+      "item_count": 0,
+      "quarantined_item_count": 0,
+      "metadata": {
+        "source": "ci",
+        "monitor_errors": 0,
+        "monitor_failures": [],
+        "pending_notifications": 0
+      }
+    },
     {
       "run_id": "7e6d2941-f186-4178-b15d-ab67c0e17d22",
       "completed_at": "2026-12-01T10:59:12.249Z",
@@ -1883,25 +1898,6 @@
         "source": "ci",
         "monitor_errors": 0,
         "monitor_failures": [],
-        "pending_notifications": 5
-      }
-    },
-    {
-      "run_id": "5f887273-a625-452a-9a79-421df0844e83",
-      "completed_at": "2026-10-07T19:56:09.954Z",
-      "outcome": "failed",
-      "partial": true,
-      "duration_ms": 3363765,
-      "item_count": 1,
-      "quarantined_item_count": 0,
-      "metadata": {
-        "source": "local",
-        "monitor_errors": 3,
-        "monitor_failures": [
-          "Dockstations: Saiu com código 1: Aviso: termo \"WD22TB4\" em https://www.olx.com.br/brasil falhou — page.goto: net::ERR_ABORTED at https://www.olx.com.br/brasil?[redacted]\nCall log:\n\u001b[2m  - navigating to \"https://www.olx.com.br/brasil?[redacted]\", waiting until \"domcontentloaded\"\u001b[22m",
-          "Google Pixel Watch 4: Saiu com código 1: Aviso: termo \"pixel watch 4\" em https://www.olx.com.br/brasil falhou — Cloudflare bloqueando após 15s",
-          "Monitores OLED: Saiu com código 1: Aviso: termo \"aw2725df\" em https://www.olx.com.br/brasil falhou — page.goto: net::ERR_ABORTED at https://www.olx.com.br/brasil?[redacted]\nCall log:\n\u001b[2m  - navigating to \"https://www.olx.com.br/brasil?[redacted]\", waiting until \"domcontentloaded\"\u001b[22m\n\n  Aviso: termo \"mag 274qp\" em https://www.olx.com.br/brasil falhou — page.goto: net::ERR_ABORTED at https://www.olx.com.br/brasil?[redacted]\nCall log:\n\u001b[2m  - navigating to \"https://www.olx.com.br/brasil?[redacted]\", waiting until \"domcontentloaded\"\u001b[22m\n\n  Aviso: termo \"27gx790a\" em https://www.olx.com.br/brasil falhou — page.goto: net::ERR_ABORTED at https://www.olx.com.br/brasil?[redacted]\nCall log:\n\u001b[2m  - navigating to \"https://www.olx.com.br/brasil?[redacted]\", waiting until \"domcontentloaded\"\u001b[22m"
-        ],
         "pending_notifications": 5
       }
     }
