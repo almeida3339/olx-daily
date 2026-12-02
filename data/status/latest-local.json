@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T10:00:09.050Z",
+  "generated_at": "2026-12-02T19:00:08.138Z",
   "source": "local",
   "delivery": {
     "email": "skipped",
@@ -44,35 +44,32 @@
       {
         "source": "olx",
         "status": "partial",
-        "completed_terms": 4,
-        "incomplete_terms": 1,
+        "completed_terms": 5,
+        "incomplete_terms": 2,
         "deferred_terms": 0,
-        "pending_candidates": 35,
+        "pending_candidates": 40,
         "reasons": [
-          "Listagem incompleta: limite de 60 cards ou próxima página pendente"
+          "Listagem incompleta: limite de 60 cards ou próxima página pendente",
+          "4 ficha(s) aguardando leitura dentro dos limites da rodada; 4 candidato(s) fora da fila pelo limite da família"
         ]
       },
       {
         "source": "lifefactory",
-        "status": "deferred",
-        "completed_terms": 1,
+        "status": "success",
+        "completed_terms": 2,
         "incomplete_terms": 0,
-        "deferred_terms": 1,
+        "deferred_terms": 0,
         "pending_candidates": 0,
-        "reasons": [
-          "Consultas adiadas pela programação; as consultas executadas foram concluídas."
-        ]
+        "reasons": []
       },
       {
         "source": "tela-galaxybook3",
-        "status": "deferred",
-        "completed_terms": 1,
+        "status": "success",
+        "completed_terms": 2,
         "incomplete_terms": 0,
-        "deferred_terms": 1,
+        "deferred_terms": 0,
         "pending_candidates": 0,
-        "reasons": [
-          "Consultas adiadas pela programação; as consultas executadas foram concluídas."
-        ]
+        "reasons": []
       },
       {
         "source": "melanger",
@@ -85,14 +82,12 @@
       },
       {
         "source": "oneplus-buds-pro-3",
-        "status": "deferred",
-        "completed_terms": 3,
+        "status": "success",
+        "completed_terms": 6,
         "incomplete_terms": 0,
-        "deferred_terms": 3,
+        "deferred_terms": 0,
         "pending_candidates": 0,
-        "reasons": [
-          "Consultas adiadas pela programação; as consultas executadas foram concluídas."
-        ]
+        "reasons": []
       },
       {
         "source": "google-pixel-watch-5",
@@ -108,7 +103,7 @@
       {
         "source": "oled-monitores",
         "status": "deferred",
-        "completed_terms": 3,
+        "completed_terms": 1,
         "incomplete_terms": 0,
         "deferred_terms": 10,
         "pending_candidates": 1,
@@ -122,28 +117,8 @@
         "source": "olx",
         "status": "partial",
         "reasons": [
-          "Listagem incompleta: limite de 60 cards ou próxima página pendente"
-        ]
-      },
-      {
-        "source": "lifefactory",
-        "status": "deferred",
-        "reasons": [
-          "Consultas adiadas pela programação; as consultas executadas foram concluídas."
-        ]
-      },
-      {
-        "source": "tela-galaxybook3",
-        "status": "deferred",
-        "reasons": [
-          "Consultas adiadas pela programação; as consultas executadas foram concluídas."
-        ]
-      },
-      {
-        "source": "oneplus-buds-pro-3",
-        "status": "deferred",
-        "reasons": [
-          "Consultas adiadas pela programação; as consultas executadas foram concluídas."
+          "Listagem incompleta: limite de 60 cards ou próxima página pendente",
+          "4 ficha(s) aguardando leitura dentro dos limites da rodada; 4 candidato(s) fora da fila pelo limite da família"
         ]
       },
       {
@@ -357,13 +332,14 @@
     "baff20ac-1b1b-482a-868c-5814b2bd39a6",
     "7f68afc0-7786-4823-83b5-d8194a0537bc",
     "0b75763a-9985-41f5-babf-e9f635059cf1",
-    "a267e165-49dd-4bda-b4ab-23d175ebfc00"
+    "a267e165-49dd-4bda-b4ab-23d175ebfc00",
+    "3a73e49e-2a02-4a41-8cdd-c5a884e197fd"
   ],
   "round_summary": {
     "schema_version": 1,
-    "run_id": "9499b2e6-ef67-47dc-872c-d9665e14f987",
-    "started_at": "2026-12-02T10:00:09.050Z",
-    "completed_at": "2026-12-02T10:02:34.279Z",
+    "run_id": "a4138c83-0c32-40c6-9aee-1c1c09c454ec",
+    "started_at": "2026-12-02T19:00:08.138Z",
+    "completed_at": "2026-12-02T19:05:10.115Z",
     "execution": "success",
     "delivery": {
       "email": "skipped",
@@ -375,19 +351,20 @@
         "label": "OLX Notebooks",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-02T10:01:47.207Z",
+          "collected_at": "2026-12-02T19:03:16.795Z",
           "execution": "success",
           "issues": [
-            "Listagem incompleta: limite de 60 cards ou próxima página pendente"
+            "Listagem incompleta: limite de 60 cards ou próxima página pendente",
+            "4 ficha(s) aguardando leitura dentro dos limites da rodada; 4 candidato(s) fora da fila pelo limite da família"
           ],
           "coverage": {
             "status": "partial",
-            "scheduled": 5,
-            "completed": 4,
-            "incomplete": 1,
+            "scheduled": 7,
+            "completed": 5,
+            "incomplete": 2,
             "deferred": 0,
-            "pending_descriptions": 29,
-            "pending_candidates": 35,
+            "pending_descriptions": 34,
+            "pending_candidates": 40,
             "pending_details": 0,
             "heuristic_stops": [],
             "heuristic_reasons": {},
@@ -401,25 +378,30 @@
                   "13980hx",
                   "14900hx",
                   "13900hx",
-                  "family:dell-g16"
+                  "9955hx3d",
+                  "255hx",
+                  "family:avell-storm"
                 ],
                 "completed_terms": [
                   "14700hx",
                   "13980hx",
                   "13900hx",
-                  "family:dell-g16"
+                  "9955hx3d",
+                  "255hx"
                 ],
                 "incomplete_terms": [
-                  "14900hx"
+                  "14900hx",
+                  "family:avell-storm"
                 ],
-                "pending_details": 0,
-                "queued_candidates": 29,
-                "pending_candidates": 35,
-                "scheduled": 5,
-                "completed": 4,
-                "incomplete": 1,
+                "pending_details": 4,
+                "excluded_from_detail_queue": 4,
+                "queued_candidates": 34,
+                "pending_candidates": 40,
+                "scheduled": 7,
+                "completed": 5,
+                "incomplete": 2,
                 "status": "partial",
-                "waiting_for_configuration": 25
+                "waiting_for_configuration": 26
               },
               "tracking": {
                 "min_price_brl": 8000,
@@ -428,12 +410,12 @@
                   "14700hx",
                   "14900hx",
                   "13900hx",
-                  "family:dell-g16"
+                  "family:avell-storm"
                 ],
                 "completed_terms": [
                   "14700hx",
                   "13900hx",
-                  "family:dell-g16"
+                  "family:avell-storm"
                 ],
                 "incomplete_terms": [
                   "14900hx"
@@ -454,7 +436,7 @@
             "new_items": [],
             "price_changes": [],
             "active_count": 2,
-            "pending_count": 35,
+            "pending_count": 40,
             "new_count": 0,
             "price_count": 0
           }
@@ -465,17 +447,15 @@
         "label": "Lifefactory",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-02T10:01:49.972Z",
+          "collected_at": "2026-12-02T19:03:30.230Z",
           "execution": "success",
-          "issues": [
-            "Consultas adiadas pela programação; as consultas executadas foram concluídas."
-          ],
+          "issues": [],
           "coverage": {
-            "status": "deferred",
-            "scheduled": 1,
-            "completed": 1,
+            "status": "complete",
+            "scheduled": 2,
+            "completed": 2,
             "incomplete": 0,
-            "deferred": 1,
+            "deferred": 0,
             "pending_descriptions": 0,
             "pending_candidates": 0,
             "pending_details": 0,
@@ -497,17 +477,15 @@
         "label": "Tela Book3",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-02T10:01:52.841Z",
+          "collected_at": "2026-12-02T19:03:42.820Z",
           "execution": "success",
-          "issues": [
-            "Consultas adiadas pela programação; as consultas executadas foram concluídas."
-          ],
+          "issues": [],
           "coverage": {
-            "status": "deferred",
-            "scheduled": 1,
-            "completed": 1,
+            "status": "complete",
+            "scheduled": 2,
+            "completed": 2,
             "incomplete": 0,
-            "deferred": 1,
+            "deferred": 0,
             "pending_descriptions": 0,
             "pending_candidates": 0,
             "pending_details": 0,
@@ -529,7 +507,7 @@
         "label": "Melanger",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-02T10:02:12.497Z",
+          "collected_at": "2026-12-02T19:04:05.379Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -559,17 +537,15 @@
         "label": "OnePlus Buds Pro 3",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-02T10:02:15.984Z",
+          "collected_at": "2026-12-02T19:04:44.876Z",
           "execution": "success",
-          "issues": [
-            "Consultas adiadas pela programação; as consultas executadas foram concluídas."
-          ],
+          "issues": [],
           "coverage": {
-            "status": "deferred",
-            "scheduled": 3,
-            "completed": 3,
+            "status": "complete",
+            "scheduled": 6,
+            "completed": 6,
             "incomplete": 0,
-            "deferred": 3,
+            "deferred": 0,
             "pending_descriptions": 0,
             "pending_candidates": 0,
             "pending_details": 0,
@@ -577,11 +553,18 @@
             "heuristic_reasons": {}
           },
           "findings": {
-            "new_items": [],
+            "new_items": [
+              {
+                "id": "1557897170",
+                "title": "BUDS 3 PRO ONE PLUS ACESSORIOS LACRADO",
+                "url": "https://mg.olx.com.br/belo-horizonte-e-regiao/audio/fones-de-ouvido/buds-3-pro-one-plus-acessorios-lacrado-1557897170",
+                "price_brl": 380
+              }
+            ],
             "price_changes": [],
-            "active_count": 0,
+            "active_count": 1,
             "pending_count": 0,
-            "new_count": 0,
+            "new_count": 1,
             "price_count": 0
           }
         }
@@ -591,7 +574,7 @@
         "label": "Google Pixel Watch 5",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-02T10:02:17.916Z",
+          "collected_at": "2026-12-02T19:04:47.250Z",
           "execution": "success",
           "issues": [
             "Consultas adiadas pela programação; as consultas executadas foram concluídas."
@@ -623,15 +606,15 @@
         "label": "Monitores OLED",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-02T10:02:20.640Z",
+          "collected_at": "2026-12-02T19:04:49.910Z",
           "execution": "success",
           "issues": [
             "OLX: consultas adiadas. Retomada suspensa após bloqueios repetidos. Aguarda verificação manual."
           ],
           "coverage": {
             "status": "deferred",
-            "scheduled": 3,
-            "completed": 3,
+            "scheduled": 1,
+            "completed": 1,
             "incomplete": 0,
             "deferred": 10,
             "pending_descriptions": 0,
