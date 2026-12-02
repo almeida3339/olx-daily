@@ -1,7 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T19:03:37.289Z",
+  "updated_at": "2026-12-02T10:02:35.350Z",
   "runs": [
+    {
+      "run_id": "9499b2e6-ef67-47dc-872c-d9665e14f987",
+      "completed_at": "2026-12-02T10:02:35.325Z",
+      "outcome": "partial",
+      "partial": true,
+      "duration_ms": 146275,
+      "item_count": 0,
+      "quarantined_item_count": 0,
+      "metadata": {
+        "source": "local",
+        "monitor_errors": 0,
+        "monitor_failures": [],
+        "pending_notifications": 0
+      }
+    },
     {
       "run_id": "24288088-78f8-4f8a-960c-57869291d669",
       "completed_at": "2026-12-01T19:03:37.286Z",
@@ -1884,21 +1899,6 @@
           "Google Pixel Watch 4: Saiu com código 1: Aviso: coleta OLX falhou — Cloudflare: OLX em pausa até 2026-10-09T13:09:26.378Z; abra o perfil com --visible para recuperação manual."
         ],
         "pending_notifications": 4
-      }
-    },
-    {
-      "run_id": "ab671e9d-8aa2-4990-9c9d-6974585ffd95",
-      "completed_at": "2026-10-08T11:01:32.486Z",
-      "outcome": "success",
-      "partial": false,
-      "duration_ms": 17654,
-      "item_count": 1,
-      "quarantined_item_count": 0,
-      "metadata": {
-        "source": "ci",
-        "monitor_errors": 0,
-        "monitor_failures": [],
-        "pending_notifications": 5
       }
     }
   ]

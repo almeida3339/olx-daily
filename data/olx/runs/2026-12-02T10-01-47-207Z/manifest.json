@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-02T10-01-47-207Z",
+  "committed_at": "2026-12-02T10:01:47.308Z",
+  "snapshot": "runs/2026-12-02T10-01-47-207Z/snapshot.json",
+  "report": "runs/2026-12-02T10-01-47-207Z/report.md",
+  "quarantine": null,
+  "summary": {
+    "schema_version": 1,
+    "collected_at": "2026-12-02T10:01:47.207Z",
+    "execution": "success",
+    "issues": [
+      "Listagem incompleta: limite de 60 cards ou próxima página pendente"
+    ],
+    "coverage": {
+      "status": "partial",
+      "scheduled": 5,
+      "completed": 4,
+      "incomplete": 1,
+      "deferred": 0,
+      "pending_descriptions": 29,
+      "pending_candidates": 35,
+      "pending_details": 0,
+      "heuristic_stops": [],
+      "heuristic_reasons": {},
+      "price_scopes": {
+        "schema_version": 1,
+        "offers": {
+          "min_price_brl": 2000,
+          "max_price_brl": 8000,
+          "scheduled_terms": [
+            "14700hx",
+            "13980hx",
+            "14900hx",
+            "13900hx",
+            "family:dell-g16"
+          ],
+          "completed_terms": [
+            "14700hx",
+            "13980hx",
+            "13900hx",
+            "family:dell-g16"
+          ],
+          "incomplete_terms": [
+            "14900hx"
+          ],
+          "pending_details": 0,
+          "queued_candidates": 29,
+          "pending_candidates": 35,
+          "scheduled": 5,
+          "completed": 4,
+          "incomplete": 1,
+          "status": "partial",
+          "waiting_for_configuration": 25
+        },
+        "tracking": {
+          "min_price_brl": 8000,
+          "max_price_brl": 10000,
+          "scheduled_terms": [
+            "14700hx",
+            "14900hx",
+            "13900hx",
+            "family:dell-g16"
+          ],
+          "completed_terms": [
+            "14700hx",
+            "13900hx",
+            "family:dell-g16"
+          ],
+          "incomplete_terms": [
+            "14900hx"
+          ],
+          "pending_details": 0,
+          "min_price_exclusive": true,
+          "queued_candidates": 0,
+          "pending_candidates": 0,
+          "scheduled": 4,
+          "completed": 3,
+          "incomplete": 1,
+          "status": "partial",
+          "listing_items": 17
+        }
+      }
+    },
+    "findings": {
+      "new_items": [],
+      "price_changes": [],
+      "active_count": 2,
+      "pending_count": 35,
+      "new_count": 0,
+      "price_count": 0
+    }
+  },
+  "checksums": {
+    "snapshot_sha256": "956cecae837a14041e2ccba22dee078d9b6327e240e60f5c2cd67050685b2674",
+    "report_sha256": "d7ce7ca32e8234b8991df9f315cf02607d56cebb03880ccfdfa12438f6f185af"
+  },
+  "metadata": {
+    "source": "olx-notebooks",
+    "transport": "cdp",
+    "collection_started_at": "2026-12-02T10:00:16.896Z",
+    "collected_count": 24,
+    "failed_term_count": 1,
+    "successful_term_count": 4,
+    "in_progress": false,
+    "validated_count": 1,
+    "pending_count": 3,
+    "rejected_count": 3,
+    "quarantined_item_count": 0
+  }
+}

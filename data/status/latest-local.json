@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T19:00:09.435Z",
+  "generated_at": "2026-12-02T10:00:09.050Z",
   "source": "local",
   "delivery": {
     "email": "skipped",
@@ -44,7 +44,7 @@
       {
         "source": "olx",
         "status": "partial",
-        "completed_terms": 7,
+        "completed_terms": 4,
         "incomplete_terms": 1,
         "deferred_terms": 0,
         "pending_candidates": 35,
@@ -108,7 +108,7 @@
       {
         "source": "oled-monitores",
         "status": "deferred",
-        "completed_terms": 4,
+        "completed_terms": 3,
         "incomplete_terms": 0,
         "deferred_terms": 10,
         "pending_candidates": 1,
@@ -354,13 +354,16 @@
     "12155c4e-59ac-4e99-885e-025f8cbd4736",
     "eea47aab-ae80-4f91-9adc-424e25254c97",
     "6ef3a249-2bca-4960-9dd3-2ff7989d87c2",
-    "baff20ac-1b1b-482a-868c-5814b2bd39a6"
+    "baff20ac-1b1b-482a-868c-5814b2bd39a6",
+    "7f68afc0-7786-4823-83b5-d8194a0537bc",
+    "0b75763a-9985-41f5-babf-e9f635059cf1",
+    "a267e165-49dd-4bda-b4ab-23d175ebfc00"
   ],
   "round_summary": {
     "schema_version": 1,
-    "run_id": "24288088-78f8-4f8a-960c-57869291d669",
-    "started_at": "2026-12-01T19:00:09.435Z",
-    "completed_at": "2026-12-01T19:03:36.044Z",
+    "run_id": "9499b2e6-ef67-47dc-872c-d9665e14f987",
+    "started_at": "2026-12-02T10:00:09.050Z",
+    "completed_at": "2026-12-02T10:02:34.279Z",
     "execution": "success",
     "delivery": {
       "email": "skipped",
@@ -372,15 +375,15 @@
         "label": "OLX Notebooks",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-01T19:02:43.455Z",
+          "collected_at": "2026-12-02T10:01:47.207Z",
           "execution": "success",
           "issues": [
             "Listagem incompleta: limite de 60 cards ou próxima página pendente"
           ],
           "coverage": {
             "status": "partial",
-            "scheduled": 8,
-            "completed": 7,
+            "scheduled": 5,
+            "completed": 4,
             "incomplete": 1,
             "deferred": 0,
             "pending_descriptions": 29,
@@ -398,19 +401,13 @@
                   "13980hx",
                   "14900hx",
                   "13900hx",
-                  "290hx",
-                  "9955hx",
-                  "aimax395",
-                  "family:legion-pro-5"
+                  "family:dell-g16"
                 ],
                 "completed_terms": [
                   "14700hx",
                   "13980hx",
                   "13900hx",
-                  "290hx",
-                  "9955hx",
-                  "aimax395",
-                  "family:legion-pro-5"
+                  "family:dell-g16"
                 ],
                 "incomplete_terms": [
                   "14900hx"
@@ -418,8 +415,8 @@
                 "pending_details": 0,
                 "queued_candidates": 29,
                 "pending_candidates": 35,
-                "scheduled": 8,
-                "completed": 7,
+                "scheduled": 5,
+                "completed": 4,
                 "incomplete": 1,
                 "status": "partial",
                 "waiting_for_configuration": 25
@@ -430,11 +427,13 @@
                 "scheduled_terms": [
                   "14700hx",
                   "14900hx",
-                  "13900hx"
+                  "13900hx",
+                  "family:dell-g16"
                 ],
                 "completed_terms": [
                   "14700hx",
-                  "13900hx"
+                  "13900hx",
+                  "family:dell-g16"
                 ],
                 "incomplete_terms": [
                   "14900hx"
@@ -443,31 +442,20 @@
                 "min_price_exclusive": true,
                 "queued_candidates": 0,
                 "pending_candidates": 0,
-                "scheduled": 3,
-                "completed": 2,
+                "scheduled": 4,
+                "completed": 3,
                 "incomplete": 1,
                 "status": "partial",
-                "listing_items": 18
+                "listing_items": 17
               }
             }
           },
           "findings": {
-            "new_items": [
-              {
-                "id": "1556582862",
-                "title": "Notebook Gamer Avell ION A65i i9 RTX 4060 32GB 1TB 165Hz",
-                "url": "https://pr.olx.com.br/regiao-de-curitiba-e-paranagua/informatica/notebooks/notebook-gamer-avell-ion-a65i-i9-rtx-4060-32gb-1tb-165hz-1556582862",
-                "price_brl": 7500,
-                "price_labels": [
-                  "Atende aos filtros",
-                  "Comparáveis insuficientes"
-                ]
-              }
-            ],
+            "new_items": [],
             "price_changes": [],
             "active_count": 2,
             "pending_count": 35,
-            "new_count": 1,
+            "new_count": 0,
             "price_count": 0
           }
         }
@@ -477,7 +465,7 @@
         "label": "Lifefactory",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-01T19:02:46.943Z",
+          "collected_at": "2026-12-02T10:01:49.972Z",
           "execution": "success",
           "issues": [
             "Consultas adiadas pela programação; as consultas executadas foram concluídas."
@@ -509,7 +497,7 @@
         "label": "Tela Book3",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-01T19:02:48.893Z",
+          "collected_at": "2026-12-02T10:01:52.841Z",
           "execution": "success",
           "issues": [
             "Consultas adiadas pela programação; as consultas executadas foram concluídas."
@@ -541,7 +529,7 @@
         "label": "Melanger",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-01T19:03:13.891Z",
+          "collected_at": "2026-12-02T10:02:12.497Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -571,7 +559,7 @@
         "label": "OnePlus Buds Pro 3",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-01T19:03:17.871Z",
+          "collected_at": "2026-12-02T10:02:15.984Z",
           "execution": "success",
           "issues": [
             "Consultas adiadas pela programação; as consultas executadas foram concluídas."
@@ -603,7 +591,7 @@
         "label": "Google Pixel Watch 5",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-01T19:03:19.914Z",
+          "collected_at": "2026-12-02T10:02:17.916Z",
           "execution": "success",
           "issues": [
             "Consultas adiadas pela programação; as consultas executadas foram concluídas."
@@ -635,15 +623,15 @@
         "label": "Monitores OLED",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-01T19:03:23.723Z",
+          "collected_at": "2026-12-02T10:02:20.640Z",
           "execution": "success",
           "issues": [
             "OLX: consultas adiadas. Retomada suspensa após bloqueios repetidos. Aguarda verificação manual."
           ],
           "coverage": {
             "status": "deferred",
-            "scheduled": 4,
-            "completed": 4,
+            "scheduled": 3,
+            "completed": 3,
             "incomplete": 0,
             "deferred": 10,
             "pending_descriptions": 0,
