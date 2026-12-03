@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T10:00:08.457Z",
+  "generated_at": "2026-12-03T19:00:08.407Z",
   "source": "local",
   "delivery": {
     "email": "skipped",
@@ -44,8 +44,8 @@
       {
         "source": "olx",
         "status": "partial",
-        "completed_terms": 4,
-        "incomplete_terms": 1,
+        "completed_terms": 6,
+        "incomplete_terms": 2,
         "deferred_terms": 0,
         "pending_candidates": 37,
         "reasons": [
@@ -108,7 +108,7 @@
       {
         "source": "oled-monitores",
         "status": "deferred",
-        "completed_terms": 1,
+        "completed_terms": 0,
         "incomplete_terms": 0,
         "deferred_terms": 10,
         "pending_candidates": 1,
@@ -361,13 +361,14 @@
     "3a73e49e-2a02-4a41-8cdd-c5a884e197fd",
     "f05b4e3a-b458-4826-96bc-4329a968bf37",
     "057dc78d-f229-4807-b614-fa6b35b47427",
-    "959fc3b7-4995-4671-b928-84191fc9a48c"
+    "959fc3b7-4995-4671-b928-84191fc9a48c",
+    "a16f061e-544a-45bb-b209-de1504a74b3b"
   ],
   "round_summary": {
     "schema_version": 1,
-    "run_id": "c6dfcabd-1548-4852-bae6-4c4846107028",
-    "started_at": "2026-12-03T10:00:08.457Z",
-    "completed_at": "2026-12-03T10:03:30.198Z",
+    "run_id": "230597a5-6731-477a-b8e4-c733dde71805",
+    "started_at": "2026-12-03T19:00:08.407Z",
+    "completed_at": "2026-12-03T19:03:28.762Z",
     "execution": "success",
     "delivery": {
       "email": "skipped",
@@ -379,16 +380,16 @@
         "label": "OLX Notebooks",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-03T10:02:39.304Z",
+          "collected_at": "2026-12-03T19:02:33.967Z",
           "execution": "success",
           "issues": [
             "Listagem incompleta: limite de 60 cards ou próxima página pendente"
           ],
           "coverage": {
             "status": "partial",
-            "scheduled": 5,
-            "completed": 4,
-            "incomplete": 1,
+            "scheduled": 8,
+            "completed": 6,
+            "incomplete": 2,
             "deferred": 0,
             "pending_descriptions": 31,
             "pending_candidates": 37,
@@ -405,23 +406,29 @@
                   "13980hx",
                   "14900hx",
                   "13900hx",
-                  "family:avell-a65"
+                  "285hx",
+                  "275hx",
+                  "7945hx",
+                  "7945hx3d"
                 ],
                 "completed_terms": [
                   "14700hx",
                   "13980hx",
                   "13900hx",
-                  "family:avell-a65"
+                  "285hx",
+                  "7945hx",
+                  "7945hx3d"
                 ],
                 "incomplete_terms": [
-                  "14900hx"
+                  "14900hx",
+                  "275hx"
                 ],
                 "pending_details": 0,
                 "queued_candidates": 31,
                 "pending_candidates": 37,
-                "scheduled": 5,
-                "completed": 4,
-                "incomplete": 1,
+                "scheduled": 8,
+                "completed": 6,
+                "incomplete": 2,
                 "status": "partial",
                 "waiting_for_configuration": 27
               },
@@ -453,11 +460,22 @@
             }
           },
           "findings": {
-            "new_items": [],
+            "new_items": [
+              {
+                "id": "1558121876",
+                "title": "Notebook Avell ION A65i",
+                "url": "https://mg.olx.com.br/belo-horizonte-e-regiao/informatica/notebooks/notebook-avell-ion-a65i-1558121876",
+                "price_brl": 7390,
+                "price_labels": [
+                  "Atende aos filtros",
+                  "Comparáveis insuficientes"
+                ]
+              }
+            ],
             "price_changes": [],
-            "active_count": 2,
+            "active_count": 3,
             "pending_count": 37,
-            "new_count": 0,
+            "new_count": 1,
             "price_count": 0
           }
         }
@@ -467,7 +485,7 @@
         "label": "Lifefactory",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-03T10:02:42.088Z",
+          "collected_at": "2026-12-03T19:02:37.345Z",
           "execution": "success",
           "issues": [
             "Consultas adiadas pela programação; as consultas executadas foram concluídas."
@@ -499,7 +517,7 @@
         "label": "Tela Book3",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-03T10:02:44.099Z",
+          "collected_at": "2026-12-03T19:02:40.260Z",
           "execution": "success",
           "issues": [
             "Consultas adiadas pela programação; as consultas executadas foram concluídas."
@@ -531,7 +549,7 @@
         "label": "Melanger",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-03T10:03:04.057Z",
+          "collected_at": "2026-12-03T19:02:56.991Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -561,7 +579,7 @@
         "label": "OnePlus Buds Pro 3",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-03T10:03:18.505Z",
+          "collected_at": "2026-12-03T19:03:12.420Z",
           "execution": "success",
           "issues": [
             "Consultas adiadas pela programação; as consultas executadas foram concluídas."
@@ -593,7 +611,7 @@
         "label": "Google Pixel Watch 5",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-03T10:03:20.094Z",
+          "collected_at": "2026-12-03T19:03:15.190Z",
           "execution": "success",
           "issues": [
             "Consultas adiadas pela programação; as consultas executadas foram concluídas."
@@ -625,15 +643,15 @@
         "label": "Monitores OLED",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-03T10:03:21.588Z",
+          "collected_at": "2026-12-03T19:03:16.476Z",
           "execution": "success",
           "issues": [
             "OLX: consultas adiadas. Retomada suspensa após bloqueios repetidos. Aguarda verificação manual."
           ],
           "coverage": {
             "status": "deferred",
-            "scheduled": 1,
-            "completed": 1,
+            "scheduled": 0,
+            "completed": 0,
             "incomplete": 0,
             "deferred": 10,
             "pending_descriptions": 0,

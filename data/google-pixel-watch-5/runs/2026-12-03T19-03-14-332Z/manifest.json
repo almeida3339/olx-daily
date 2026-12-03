@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-03T19-03-14-332Z",
+  "committed_at": "2026-12-03T19:03:15.205Z",
+  "snapshot": "runs/2026-12-03T19-03-14-332Z/snapshot.json",
+  "report": "runs/2026-12-03T19-03-14-332Z/report.md",
+  "quarantine": null,
+  "summary": {
+    "schema_version": 1,
+    "collected_at": "2026-12-03T19:03:15.190Z",
+    "execution": "success",
+    "issues": [
+      "Consultas adiadas pela programação; as consultas executadas foram concluídas."
+    ],
+    "coverage": {
+      "status": "deferred",
+      "scheduled": 1,
+      "completed": 1,
+      "incomplete": 0,
+      "deferred": 1,
+      "pending_descriptions": 0,
+      "pending_candidates": 0,
+      "pending_details": 0,
+      "heuristic_stops": [],
+      "heuristic_reasons": {}
+    },
+    "findings": {
+      "new_items": [],
+      "price_changes": [],
+      "active_count": 0,
+      "pending_count": 0,
+      "new_count": 0,
+      "price_count": 0
+    }
+  },
+  "checksums": {
+    "snapshot_sha256": "84bed73231f84887b6c2223048172147131894cc3153413df6a1fc36a7e08571",
+    "report_sha256": "d6aef9e1488bcacb41283725bf73615e919b68b1eece3fa82c356822b075b646"
+  },
+  "metadata": {
+    "source": "google-pixel-watch-5",
+    "label": "Google Pixel Watch 5",
+    "collected_count": 0,
+    "quarantined_item_count": 0
+  }
+}

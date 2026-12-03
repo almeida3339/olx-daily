@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "selection_policy_version": 3,
-  "round": "2026-12-03T10:00:15.705Z",
+  "round": "2026-12-03T19:00:16.213Z",
   "queue": [
     {
       "key": "1555994495",
@@ -184,7 +184,7 @@
         "14900hx"
       ],
       "first_observed_at": "2026-11-23T19:00:50.130Z",
-      "last_observed_at": "2026-12-03T10:01:04.350Z",
+      "last_observed_at": "2026-12-03T19:01:07.290Z",
       "last_detail_attempt_at": "2026-11-23T19:00:56.102Z",
       "detail_attempts": 1,
       "last_reasons": [
@@ -474,37 +474,6 @@
       "retry_kind": "missing_configuration"
     },
     {
-      "key": "1557958361",
-      "card": {
-        "title": "Notebook gamer avell Storm",
-        "url": "https://mg.olx.com.br/belo-horizonte-e-regiao/informatica/notebooks/notebook-gamer-avell-storm-1557958361",
-        "price_brl": 4300,
-        "location": "Contagem, Nossa Senhora da Conceição",
-        "text": "",
-        "ram_gb": null,
-        "storage_gb": null,
-        "cpu_term": "family:avell-storm",
-        "description_discovery": true
-      },
-      "terms": [
-        "family:avell-storm"
-      ],
-      "first_observed_at": "2026-12-02T19:02:33.712Z",
-      "last_observed_at": "2026-12-02T19:03:16.750Z",
-      "last_detail_attempt_at": "2026-12-03T10:02:14.952Z",
-      "detail_attempts": 1,
-      "last_reasons": [
-        "Especificação não confirmada: RAM",
-        "CPU não confirmada no anúncio"
-      ],
-      "last_evidence": {
-        "cpu_confirmed": false,
-        "ram_gb": null,
-        "gpu": "RTX 3050"
-      },
-      "retry_kind": "missing_configuration"
-    },
-    {
       "key": "1546924993",
       "card": {
         "title": "VENDO NOTBOOK GAMER",
@@ -578,7 +547,7 @@
         "13900hx"
       ],
       "first_observed_at": "2026-11-30T10:01:20.509Z",
-      "last_observed_at": "2026-12-03T10:01:15.066Z",
+      "last_observed_at": "2026-12-03T19:01:17.456Z",
       "detail_attempts": 1,
       "last_detail_attempt_at": "2026-12-03T10:01:34.578Z",
       "last_reasons": [
@@ -619,6 +588,37 @@
         "cpu_confirmed": false,
         "ram_gb": 32,
         "gpu": null
+      },
+      "retry_kind": "missing_configuration"
+    },
+    {
+      "key": "1557958361",
+      "card": {
+        "title": "Notebook gamer avell Storm",
+        "url": "https://mg.olx.com.br/belo-horizonte-e-regiao/informatica/notebooks/notebook-gamer-avell-storm-1557958361",
+        "price_brl": 4300,
+        "location": "Contagem, Nossa Senhora da Conceição",
+        "text": "",
+        "ram_gb": null,
+        "storage_gb": null,
+        "cpu_term": "family:avell-storm",
+        "description_discovery": true
+      },
+      "terms": [
+        "family:avell-storm"
+      ],
+      "first_observed_at": "2026-12-02T19:02:33.712Z",
+      "last_observed_at": "2026-12-02T19:03:16.750Z",
+      "last_detail_attempt_at": "2026-12-03T10:02:14.952Z",
+      "detail_attempts": 1,
+      "last_reasons": [
+        "Especificação não confirmada: RAM",
+        "CPU não confirmada no anúncio"
+      ],
+      "last_evidence": {
+        "cpu_confirmed": false,
+        "ram_gb": null,
+        "gpu": "RTX 3050"
       },
       "retry_kind": "missing_configuration"
     },
@@ -670,7 +670,7 @@
         "family:helios-neo-16"
       ],
       "first_observed_at": "2026-11-19T10:00:21.736Z",
-      "last_observed_at": "2026-12-03T10:00:21.720Z",
+      "last_observed_at": "2026-12-03T19:00:22.460Z",
       "last_detail_attempt_at": "2026-11-19T10:00:40.504Z",
       "detail_attempts": 1,
       "last_reasons": [
@@ -2198,45 +2198,176 @@
           "Armazenamento não informado"
         ]
       }
+    },
+    {
+      "key": "1550208088",
+      "title": "Notebook Predador Helios 16  RAM RTX4070",
+      "price_brl": 7900,
+      "card_fingerprint": "[\"Notebook Predador Helios 16  RAM RTX4070\",7900,[],null,\"RTX 4070\"]",
+      "checked_at": "2026-12-03T19:00:29.571Z",
+      "item": {
+        "id": "1550208088",
+        "url": "https://sp.olx.com.br/sao-paulo-e-regiao/informatica/notebooks/notebook-predador-helios-16-ram-rtx4070-1550208088",
+        "title": "Notebook Predador Helios 16  RAM RTX4070",
+        "cpu_term": "14700hx",
+        "search_terms": [
+          "14700hx"
+        ],
+        "description_discovery": true,
+        "price_brl": 7900,
+        "price_tracking": false,
+        "ram_gb": 16,
+        "storage_gb": 512,
+        "gpu": "RTX 4070",
+        "location": null,
+        "condition": "novo",
+        "status": "active",
+        "first_seen": null,
+        "last_seen": null,
+        "notes": null,
+        "desc_checked": true,
+        "validation": {
+          "version": 2,
+          "state": "rejected",
+          "checked_at": "2026-12-03T19:00:29.568Z",
+          "reasons": [
+            "RAM abaixo do mínimo exigido",
+            "RAM abaixo do mínimo de 32 GB",
+            "CPU não confirmada no anúncio"
+          ],
+          "listing_price_brl": 7900,
+          "detail_price_brl": 7900,
+          "visible_price_brl": null,
+          "structured_price_brl": 7900,
+          "title_specs": {
+            "ram_gb": null,
+            "storage_gb": null,
+            "gpu": "RTX 4070"
+          },
+          "description_specs": {
+            "ram_gb": 16,
+            "storage_gb": 512,
+            "gpu": "RTX 4070"
+          },
+          "cpu_confirmed": false,
+          "description_checked": true,
+          "detail_diagnostic": {
+            "state": "ready",
+            "http_status": 200,
+            "document_state": "loading",
+            "description_found": true,
+            "price_found": true,
+            "structured_product_found": true,
+            "description_source": "structured",
+            "same_ad": true,
+            "body_length": 1741,
+            "wait_ms": 567,
+            "samples": 2
+          }
+        },
+        "description_evidence": "Notebook em estado de novo. Aplicado película na tela desde novo.Processador I7 14700HXMemoria RAM 16gb DDR5Armazenamento 512gb SSD nNvmePlaca de vídeo dedicada GeForce RTX 4070 8GB GDDR6Tela 16 pol 2560x 1600 240hzVendendo pq está sem uso",
+        "detail_title": "Notebook Predador Helios 16  RAM RTX4070",
+        "configuration_warnings": [],
+        "listing_observed_at": "2026-12-03T19:00:22.458Z"
+      }
+    },
+    {
+      "key": "1558121876",
+      "title": "Notebook Avell ION A65i",
+      "price_brl": 7390,
+      "card_fingerprint": "[\"Notebook Avell ION A65i\",7390,[],null,null]",
+      "checked_at": "2026-12-03T19:01:24.437Z",
+      "item": {
+        "id": "1558121876",
+        "url": "https://mg.olx.com.br/belo-horizonte-e-regiao/informatica/notebooks/notebook-avell-ion-a65i-1558121876",
+        "title": "Notebook Avell ION A65i",
+        "cpu_term": "13900hx",
+        "search_terms": [
+          "13900hx"
+        ],
+        "description_discovery": true,
+        "price_brl": 7390,
+        "price_tracking": false,
+        "ram_gb": 64,
+        "storage_gb": null,
+        "gpu": "RTX 4060",
+        "location": null,
+        "condition": "Usado - Excelente",
+        "status": "active",
+        "first_seen": null,
+        "last_seen": null,
+        "notes": null,
+        "desc_checked": true,
+        "validation": {
+          "version": 2,
+          "state": "validated",
+          "checked_at": "2026-12-03T19:01:24.432Z",
+          "reasons": [],
+          "listing_price_brl": 7390,
+          "detail_price_brl": 7390,
+          "visible_price_brl": null,
+          "structured_price_brl": 7390,
+          "title_specs": {
+            "ram_gb": null,
+            "storage_gb": null,
+            "gpu": null
+          },
+          "description_specs": {
+            "ram_gb": 64,
+            "storage_gb": null,
+            "gpu": "RTX 4060"
+          },
+          "cpu_confirmed": true,
+          "description_checked": true,
+          "detail_diagnostic": {
+            "state": "ready",
+            "http_status": 200,
+            "document_state": "interactive",
+            "description_found": true,
+            "price_found": true,
+            "structured_product_found": true,
+            "description_source": "structured",
+            "same_ad": true,
+            "body_length": 1656,
+            "wait_ms": 639,
+            "samples": 2
+          }
+        },
+        "description_evidence": "Notebook Avell ION A65i Intel Core i9 13900HX 64gb memória RAM DDR5SSD NVME 1tbVídeo RTX 4060 8gbTela 16 IPS FHD 165Hz Teclado retroiluminadoCarregador originalSOMENTE VENDA! NÃO FAÇO TROCAS!",
+        "detail_title": "Notebook Avell ION A65i",
+        "configuration_warnings": [
+          "Armazenamento não informado"
+        ],
+        "listing_observed_at": "2026-12-03T19:01:17.455Z"
+      }
     }
   ],
   "metrics": {
-    "extra_details": 6,
-    "total_details": 7,
-    "detail_ms": 7422,
+    "extra_details": 2,
+    "total_details": 2,
+    "detail_ms": 2162,
     "recovered_validated": 1,
-    "cache_hits": 0,
+    "cache_hits": 2,
     "by_term": {
-      "13900hx": 2,
-      "family:avell-storm": 4
+      "14700hx": 1,
+      "13900hx": 1
     },
     "detail_yield": {
       "14700hx": {
         "reads": 1,
         "validated_offers": 0,
         "read_keys": [
-          "1557001900"
+          "1550208088"
         ]
       },
       "13900hx": {
-        "reads": 2,
+        "reads": 1,
         "validated_offers": 1,
         "read_keys": [
-          "1556582862",
-          "1554730951"
-        ]
-      },
-      "family:avell-storm": {
-        "reads": 4,
-        "validated_offers": 0,
-        "read_keys": [
-          "1555855903",
-          "1557958361",
-          "1552310451",
-          "1557587750"
+          "1558121876"
         ]
       }
     },
-    "new_details": 7
+    "new_details": 2
   }
 }

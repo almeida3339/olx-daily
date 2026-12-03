@@ -3,21 +3,26 @@
   "quality_version": 2,
   "price_tracking_from_listing": true,
   "configuration": "9955hx3d,290hx,9955hx,285hx,275hx,aimax395,7945hx,7945hx3d,255hx,13980hx,8940hx,7940hx,13950hx,14900hx,13900hx,7845hx,8840hx,aimax390,14700hx,hx470,family:helios-neo-16,family:rog-strix-g16,family:legion-pro-5,family:dell-g16,family:avell-a65,family:avell-storm",
-  "started_at": "2026-12-03T10:00:15.705Z",
-  "updated_at": "2026-12-03T10:02:40.088Z",
+  "started_at": "2026-12-03T19:00:16.213Z",
+  "updated_at": "2026-12-03T19:02:34.919Z",
   "state": "partial",
   "scheduled_terms": [
     "14700hx",
     "13980hx",
     "14900hx",
     "13900hx",
-    "family:avell-a65"
+    "285hx",
+    "275hx",
+    "7945hx",
+    "7945hx3d"
   ],
   "successful_terms": [
     "14700hx",
     "13980hx",
     "13900hx",
-    "family:avell-a65"
+    "285hx",
+    "7945hx",
+    "7945hx3d"
   ],
   "collected": [
     {
@@ -64,25 +69,12 @@
           "gpu": "RTX 4070"
         },
         "cpu_confirmed": true,
-        "description_checked": true,
-        "detail_diagnostic": {
-          "state": "ready",
-          "http_status": 200,
-          "document_state": "interactive",
-          "description_found": true,
-          "price_found": true,
-          "structured_product_found": true,
-          "description_source": "structured",
-          "same_ad": true,
-          "body_length": 2794,
-          "wait_ms": 774,
-          "samples": 2
-        }
+        "description_checked": true
       },
       "description_evidence": "Vendo Notebook Gamer Acer Predator Helios Neo 16 (Modelo PHN16-72-74VX) em perfeito estado de conservação, com apenas 11 meses e meio de uso. Uma máquina impecável e de altíssimo desempenho, ideal para os jogos mais exigentes, edição de vídeo, renderização 3D e tarefas profissionais pesadas.?Na loja oficial, um modelo novo está saindo por cerca de R$ 13.000 ? estou vendendo por R$ 8.000 para saída rápida.?Especificações Técnicas:?Processador: Intel® Core? i7-14700HX (14ª Geração)?Placa de Vídeo: NVIDIA® GeForce® RTX 4070 (GDDR6)?Memória RAM: 16GB?Armazenamento: SSD 512GB NVMe de alta velocidade?Tela: 16 polegadas de alta definição e fluidez?Teclado: Retroiluminado RGB com teclado numérico dedicado?Sistema Operacional: Windows 11 Home original?Estado de conservação e itens inclusos:?Condição: Sem qualquer detalhe, sem riscos na tela ou na carcaça. Funcionando 100%, super bem cuidado e com a bateria perfeitamente saudável.?Tempo de uso: 11 meses e meio.?Acompanha: Carregador original e cabo de força.?Condições de venda:?Valor: R$ 8.000,00 (Pagamento via PIX à vista).?Entrega: Apenas entrega em mãos em local seguro e movimentado (como shoppings) para que você possa testar tudo com calma e verificar o excelente estado do notebook antes de fechar negócio.?Trocas: Somente venda, não tenho interesse em trocas.?Qualquer dúvida ou se quiser ver mais vídeos dele em funcionamento, é só me chamar no chat!",
       "detail_title": "Notebook Gamer Acer Predator Helios Neo 16 (i7-14700HX / RTX 4070 / 16GB / 512GB SSD)",
       "configuration_warnings": [],
-      "listing_observed_at": "2026-12-03T10:00:21.718Z"
+      "listing_observed_at": "2026-12-03T19:00:22.458Z"
     },
     {
       "id": "1522889893",
@@ -102,7 +94,7 @@
       "condition": "Usado - Excelente",
       "status": "active",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "notes": null,
       "desc_checked": true,
       "validation": {
@@ -136,7 +128,7 @@
       "configuration_warnings": [
         "Armazenamento não informado"
       ],
-      "listing_observed_at": "2026-12-03T10:00:21.718Z",
+      "listing_observed_at": "2026-12-03T19:00:22.458Z",
       "out_of_scope_at": null,
       "price_history": [
         {
@@ -144,6 +136,71 @@
           "price_brl": 7500
         }
       ]
+    },
+    {
+      "id": "1550208088",
+      "url": "https://sp.olx.com.br/sao-paulo-e-regiao/informatica/notebooks/notebook-predador-helios-16-ram-rtx4070-1550208088",
+      "title": "Notebook Predador Helios 16  RAM RTX4070",
+      "cpu_term": "14700hx",
+      "search_terms": [
+        "14700hx"
+      ],
+      "description_discovery": true,
+      "price_brl": 7900,
+      "price_tracking": false,
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "gpu": "RTX 4070",
+      "location": null,
+      "condition": "novo",
+      "status": "active",
+      "first_seen": null,
+      "last_seen": null,
+      "notes": null,
+      "desc_checked": true,
+      "validation": {
+        "version": 2,
+        "state": "rejected",
+        "checked_at": "2026-12-03T19:00:29.568Z",
+        "reasons": [
+          "RAM abaixo do mínimo exigido",
+          "RAM abaixo do mínimo de 32 GB",
+          "CPU não confirmada no anúncio"
+        ],
+        "listing_price_brl": 7900,
+        "detail_price_brl": 7900,
+        "visible_price_brl": null,
+        "structured_price_brl": 7900,
+        "title_specs": {
+          "ram_gb": null,
+          "storage_gb": null,
+          "gpu": "RTX 4070"
+        },
+        "description_specs": {
+          "ram_gb": 16,
+          "storage_gb": 512,
+          "gpu": "RTX 4070"
+        },
+        "cpu_confirmed": false,
+        "description_checked": true,
+        "detail_diagnostic": {
+          "state": "ready",
+          "http_status": 200,
+          "document_state": "loading",
+          "description_found": true,
+          "price_found": true,
+          "structured_product_found": true,
+          "description_source": "structured",
+          "same_ad": true,
+          "body_length": 1741,
+          "wait_ms": 567,
+          "samples": 2
+        }
+      },
+      "description_evidence": "Notebook em estado de novo. Aplicado película na tela desde novo.Processador I7 14700HXMemoria RAM 16gb DDR5Armazenamento 512gb SSD nNvmePlaca de vídeo dedicada GeForce RTX 4070 8GB GDDR6Tela 16 pol 2560x 1600 240hzVendendo pq está sem uso",
+      "detail_title": "Notebook Predador Helios 16  RAM RTX4070",
+      "configuration_warnings": [],
+      "listing_observed_at": "2026-12-03T19:00:22.458Z"
     },
     {
       "id": "1555407894",
@@ -171,7 +228,7 @@
         "state": "price_tracking",
         "description_checked": false
       },
-      "listing_observed_at": "2026-12-03T10:00:21.718Z"
+      "listing_observed_at": "2026-12-03T19:00:22.458Z"
     },
     {
       "id": "1553848565",
@@ -199,7 +256,7 @@
         "state": "price_tracking",
         "description_checked": false
       },
-      "listing_observed_at": "2026-12-03T10:00:21.718Z"
+      "listing_observed_at": "2026-12-03T19:00:22.458Z"
     },
     {
       "id": "1535053753",
@@ -227,7 +284,7 @@
         "state": "price_tracking",
         "description_checked": false
       },
-      "listing_observed_at": "2026-12-03T10:00:21.718Z"
+      "listing_observed_at": "2026-12-03T19:00:22.458Z"
     },
     {
       "id": "1531486303",
@@ -255,7 +312,7 @@
         "state": "price_tracking",
         "description_checked": false
       },
-      "listing_observed_at": "2026-12-03T10:00:21.718Z"
+      "listing_observed_at": "2026-12-03T19:00:22.458Z"
     },
     {
       "id": "1531477161",
@@ -283,7 +340,7 @@
         "state": "price_tracking",
         "description_checked": false
       },
-      "listing_observed_at": "2026-12-03T10:00:21.718Z"
+      "listing_observed_at": "2026-12-03T19:00:22.458Z"
     },
     {
       "id": "1554174152",
@@ -311,7 +368,7 @@
         "state": "price_tracking",
         "description_checked": false
       },
-      "listing_observed_at": "2026-12-03T10:00:21.718Z"
+      "listing_observed_at": "2026-12-03T19:00:22.458Z"
     },
     {
       "id": "1467638741",
@@ -339,7 +396,7 @@
         "state": "price_tracking",
         "description_checked": false
       },
-      "listing_observed_at": "2026-12-03T10:00:21.718Z"
+      "listing_observed_at": "2026-12-03T19:00:22.458Z"
     },
     {
       "id": "1552931873",
@@ -358,7 +415,7 @@
       "condition": null,
       "status": "active",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "notes": null,
       "desc_checked": true,
       "validation": {
@@ -389,7 +446,7 @@
       "description_evidence": "Notebook gamer Acer Predator Helios Neo 16 à venda | Core i9 | RTX 4060 | SSD 1 TBNotebook bem cuidado, em excelente estado de conservação e funcionando perfeitamente. Estou vendendo porque fiz um upgrade.Processador: Intel Core i9-14900HXPlaca de vídeo: NVIDIA GeForce RTX 4060Memória RAM: 16 GBArmazenamento: SSD de 1 TBTela: 16? IPS WUXGACor: Preto Abissal",
       "detail_title": "Notebook gamer Acer Predator Helios Neo 16 à venda | Core i9 | RTX 4060 | SSD 1 TB",
       "configuration_warnings": [],
-      "listing_observed_at": "2026-12-03T10:01:04.339Z",
+      "listing_observed_at": "2026-12-03T19:01:07.286Z",
       "out_of_scope_at": null,
       "price_history": [
         {
@@ -424,7 +481,7 @@
         "state": "price_tracking",
         "description_checked": false
       },
-      "listing_observed_at": "2026-12-03T10:01:04.339Z"
+      "listing_observed_at": "2026-12-03T19:01:07.286Z"
     },
     {
       "id": "1554930181",
@@ -452,7 +509,7 @@
         "state": "price_tracking",
         "description_checked": false
       },
-      "listing_observed_at": "2026-12-03T10:01:04.339Z"
+      "listing_observed_at": "2026-12-03T19:01:07.286Z"
     },
     {
       "id": "1554929667",
@@ -480,7 +537,7 @@
         "state": "price_tracking",
         "description_checked": false
       },
-      "listing_observed_at": "2026-12-03T10:01:04.339Z"
+      "listing_observed_at": "2026-12-03T19:01:07.286Z"
     },
     {
       "id": "1557016586",
@@ -508,7 +565,7 @@
         "state": "price_tracking",
         "description_checked": false
       },
-      "listing_observed_at": "2026-12-03T10:01:04.339Z"
+      "listing_observed_at": "2026-12-03T19:01:07.286Z"
     },
     {
       "id": "1554977982",
@@ -536,7 +593,7 @@
         "state": "price_tracking",
         "description_checked": false
       },
-      "listing_observed_at": "2026-12-03T10:01:04.339Z"
+      "listing_observed_at": "2026-12-03T19:01:07.286Z"
     },
     {
       "id": "1556588332",
@@ -564,7 +621,70 @@
         "state": "price_tracking",
         "description_checked": false
       },
-      "listing_observed_at": "2026-12-03T10:01:04.339Z"
+      "listing_observed_at": "2026-12-03T19:01:07.286Z"
+    },
+    {
+      "id": "1558121876",
+      "url": "https://mg.olx.com.br/belo-horizonte-e-regiao/informatica/notebooks/notebook-avell-ion-a65i-1558121876",
+      "title": "Notebook Avell ION A65i",
+      "cpu_term": "13900hx",
+      "search_terms": [
+        "13900hx"
+      ],
+      "description_discovery": true,
+      "price_brl": 7390,
+      "price_tracking": false,
+      "ram_gb": 64,
+      "storage_gb": null,
+      "gpu": "RTX 4060",
+      "location": null,
+      "condition": "Usado - Excelente",
+      "status": "active",
+      "first_seen": null,
+      "last_seen": null,
+      "notes": null,
+      "desc_checked": true,
+      "validation": {
+        "version": 2,
+        "state": "validated",
+        "checked_at": "2026-12-03T19:01:24.432Z",
+        "reasons": [],
+        "listing_price_brl": 7390,
+        "detail_price_brl": 7390,
+        "visible_price_brl": null,
+        "structured_price_brl": 7390,
+        "title_specs": {
+          "ram_gb": null,
+          "storage_gb": null,
+          "gpu": null
+        },
+        "description_specs": {
+          "ram_gb": 64,
+          "storage_gb": null,
+          "gpu": "RTX 4060"
+        },
+        "cpu_confirmed": true,
+        "description_checked": true,
+        "detail_diagnostic": {
+          "state": "ready",
+          "http_status": 200,
+          "document_state": "interactive",
+          "description_found": true,
+          "price_found": true,
+          "structured_product_found": true,
+          "description_source": "structured",
+          "same_ad": true,
+          "body_length": 1656,
+          "wait_ms": 639,
+          "samples": 2
+        }
+      },
+      "description_evidence": "Notebook Avell ION A65i Intel Core i9 13900HX 64gb memória RAM DDR5SSD NVME 1tbVídeo RTX 4060 8gbTela 16 IPS FHD 165Hz Teclado retroiluminadoCarregador originalSOMENTE VENDA! NÃO FAÇO TROCAS!",
+      "detail_title": "Notebook Avell ION A65i",
+      "configuration_warnings": [
+        "Armazenamento não informado"
+      ],
+      "listing_observed_at": "2026-12-03T19:01:17.455Z"
     },
     {
       "id": "1556582862",
@@ -607,25 +727,12 @@
           "gpu": "RTX 4060"
         },
         "cpu_confirmed": true,
-        "description_checked": true,
-        "detail_diagnostic": {
-          "state": "ready",
-          "http_status": 200,
-          "document_state": "interactive",
-          "description_found": true,
-          "price_found": true,
-          "structured_product_found": true,
-          "description_source": "structured",
-          "same_ad": true,
-          "body_length": 2112,
-          "wait_ms": 628,
-          "samples": 2
-        }
+        "description_checked": true
       },
       "description_evidence": "Vendo notebook gamer Avell ION A65i, comprado em novembro/2025. Está em bom estado de conservação. Estou vendendo porque quase não uso.Vem com 32 GB de RAM e SSD de 1 TB, configuração acima da versão padrão do modelo.Configuração:? Processador Intel Core i9-13900HX (24 núcleos, até 5,4 GHz)? Placa de vídeo NVIDIA GeForce RTX 4060 8GB GDDR6? 32 GB de RAM DDR5 5600 MHz (2x16 GB, dual channel)? SSD NVMe de 1 TB? Tela de 16\" QHD+ (2560x1600), 165 Hz, 500 nits, 100% sRGB? Windows 11 Pro? Cor pretaRoda jogos pesados e programas profissionais como renderização 3D, edição de vídeo em 4K, AutoCAD e modelagem.Acompanha carregador original.",
       "detail_title": "Notebook Gamer Avell ION A65i i9 RTX 4060 32GB 1TB 165Hz",
       "configuration_warnings": [],
-      "listing_observed_at": "2026-12-03T10:01:15.065Z"
+      "listing_observed_at": "2026-12-03T19:01:17.455Z"
     },
     {
       "id": "1554730951",
@@ -637,15 +744,14 @@
       ],
       "description_discovery": true,
       "price_brl": 8000,
-      "price_tracking": false,
       "ram_gb": 48,
       "storage_gb": 1024,
       "gpu": null,
       "location": null,
       "condition": "Usado - Excelente",
       "status": "active",
-      "first_seen": null,
-      "last_seen": null,
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-03",
       "notes": null,
       "desc_checked": true,
       "validation": {
@@ -671,25 +777,28 @@
           "gpu": null
         },
         "cpu_confirmed": false,
-        "description_checked": true,
-        "detail_diagnostic": {
-          "state": "ready",
-          "http_status": 200,
-          "document_state": "interactive",
-          "description_found": true,
-          "price_found": true,
-          "structured_product_found": true,
-          "description_source": "structured",
-          "same_ad": true,
-          "body_length": 1579,
-          "wait_ms": 633,
-          "samples": 2
-        }
+        "description_checked": true
       },
       "description_evidence": "onfigurações:Modelo: Dell Alienware m16 R1Processador: Intel Core i9-13900HXPlaca de vídeo: NVIDIA GeForce RTX 4060Memória RAM: 48 GB DDR5 5600 MHzArmazenamento: 2 SSDs NVMe de 1 TB cada (2 TB total)Tela: 16 polegadas IPSSistema: Windows*Esse já é o menor valor*",
       "detail_title": "66821030",
       "configuration_warnings": [],
-      "listing_observed_at": "2026-12-03T10:01:15.065Z"
+      "listing_observed_at": "2026-12-03T19:01:17.455Z",
+      "out_of_scope_at": null,
+      "price_history": [
+        {
+          "at": "2026-11-30T10:03:02.459Z",
+          "price_brl": 8000
+        },
+        {
+          "at": "2026-12-02T19:03:16.795Z",
+          "price_brl": 7000
+        },
+        {
+          "at": "2026-12-03T10:02:39.304Z",
+          "price_brl": 8000
+        }
+      ],
+      "price_tracking": false
     },
     {
       "id": "1555874630",
@@ -717,7 +826,7 @@
         "state": "price_tracking",
         "description_checked": false
       },
-      "listing_observed_at": "2026-12-03T10:01:15.065Z"
+      "listing_observed_at": "2026-12-03T19:01:17.455Z"
     },
     {
       "id": "1554456867",
@@ -745,7 +854,7 @@
         "state": "price_tracking",
         "description_checked": false
       },
-      "listing_observed_at": "2026-12-03T10:01:15.065Z"
+      "listing_observed_at": "2026-12-03T19:01:17.455Z"
     },
     {
       "id": "1557486346",
@@ -773,278 +882,16 @@
         "state": "price_tracking",
         "description_checked": false
       },
-      "listing_observed_at": "2026-12-03T10:01:15.065Z"
-    },
-    {
-      "id": "1555855903",
-      "url": "https://mg.olx.com.br/belo-horizonte-e-regiao/informatica/notebooks/notebook-gamer-avell-storm-550-i7-rtx-5050-16gb-512gb-preto-1555855903",
-      "title": "Notebook Gamer Avell Storm 550 I7 + Rtx 5050 +16gb + 512gb Preto",
-      "cpu_term": "family:avell-storm",
-      "search_terms": [
-        "family:avell-storm"
-      ],
-      "description_discovery": true,
-      "price_brl": 7500,
-      "price_tracking": false,
-      "ram_gb": 16,
-      "storage_gb": null,
-      "gpu": "RTX 5050",
-      "location": null,
-      "condition": "Usado - Excelente",
-      "status": "active",
-      "first_seen": null,
-      "last_seen": null,
-      "notes": null,
-      "desc_checked": true,
-      "validation": {
-        "version": 2,
-        "state": "rejected",
-        "checked_at": "2026-12-03T10:02:03.006Z",
-        "reasons": [
-          "RAM abaixo do mínimo exigido",
-          "RAM abaixo do mínimo de 32 GB",
-          "CPU não confirmada no anúncio"
-        ],
-        "listing_price_brl": 7500,
-        "detail_price_brl": 7500,
-        "visible_price_brl": null,
-        "structured_price_brl": 7500,
-        "title_specs": {
-          "ram_gb": null,
-          "storage_gb": null,
-          "gpu": "RTX 5050"
-        },
-        "description_specs": {
-          "ram_gb": 16,
-          "storage_gb": null,
-          "gpu": "RTX 5050"
-        },
-        "cpu_confirmed": false,
-        "description_checked": true,
-        "detail_diagnostic": {
-          "state": "ready",
-          "http_status": 200,
-          "document_state": "interactive",
-          "description_found": true,
-          "price_found": true,
-          "structured_product_found": true,
-          "description_source": "structured",
-          "same_ad": true,
-          "body_length": 1925,
-          "wait_ms": 581,
-          "samples": 2
-        }
-      },
-      "description_evidence": "Notebook em excelente estado, menos de 5 dias de uso em horas.- Possui nota fiscal original em meu nome - Possui caixa original - Funciona 100%- Nunca apresentou defeitos - Touchpad ainda com o plástico de fábrica pois sempre usei mouse - Basta comprar e usar Configurações - I7 14650HX (14º Gen)- RTX 5050- 16GB RAM DDR5- SSD NVME 512GB (possui mais um slot extra para expansão)- Tela QHD (2K) 180Hz 16 polegadas - Teclado RGB - Fonte original de 210W",
-      "detail_title": "Notebook Gamer Avell Storm 550 I7 + Rtx 5050 +16gb + 512gb Preto",
-      "configuration_warnings": [
-        "Armazenamento não informado"
-      ]
-    },
-    {
-      "id": "1557958361",
-      "url": "https://mg.olx.com.br/belo-horizonte-e-regiao/informatica/notebooks/notebook-gamer-avell-storm-1557958361",
-      "title": "Notebook gamer avell Storm",
-      "cpu_term": "family:avell-storm",
-      "search_terms": [
-        "family:avell-storm"
-      ],
-      "description_discovery": true,
-      "price_brl": 4300,
-      "price_tracking": false,
-      "ram_gb": null,
-      "storage_gb": null,
-      "gpu": "RTX 3050",
-      "location": null,
-      "condition": "Usado - Excelente",
-      "status": "active",
-      "first_seen": null,
-      "last_seen": null,
-      "notes": null,
-      "desc_checked": true,
-      "validation": {
-        "version": 2,
-        "state": "pending",
-        "checked_at": "2026-12-03T10:02:14.950Z",
-        "reasons": [
-          "Especificação não confirmada: RAM",
-          "CPU não confirmada no anúncio"
-        ],
-        "listing_price_brl": 4300,
-        "detail_price_brl": 4300,
-        "visible_price_brl": null,
-        "structured_price_brl": 4300,
-        "title_specs": {
-          "ram_gb": null,
-          "storage_gb": null,
-          "gpu": null
-        },
-        "description_specs": {
-          "ram_gb": null,
-          "storage_gb": null,
-          "gpu": "RTX 3050"
-        },
-        "cpu_confirmed": false,
-        "description_checked": true,
-        "detail_diagnostic": {
-          "state": "ready",
-          "http_status": 200,
-          "document_state": "interactive",
-          "description_found": true,
-          "price_found": true,
-          "structured_product_found": true,
-          "description_source": "structured",
-          "same_ad": true,
-          "body_length": 1220,
-          "wait_ms": 544,
-          "samples": 2
-        }
-      },
-      "description_evidence": "Intel core I7 13ª geraçãoNvidia Rtx 3050 de 6gbSsd nvme 512gb16gb de ramTela full HD de 165hzBaita máquina, roda tudo, no precinho para sair rápido!",
-      "detail_title": "Notebook gamer avell Storm",
-      "configuration_warnings": [
-        "Armazenamento não informado"
-      ]
-    },
-    {
-      "id": "1552310451",
-      "url": "https://rs.olx.com.br/regioes-de-porto-alegre-torres-e-santa-cruz-do-sul/informatica/notebooks/notebook-avell-storm-450-1552310451",
-      "title": "Notebook Avell storm 450",
-      "cpu_term": "family:avell-storm",
-      "search_terms": [
-        "family:avell-storm"
-      ],
-      "description_discovery": true,
-      "price_brl": 4700,
-      "price_tracking": false,
-      "ram_gb": 16,
-      "storage_gb": null,
-      "gpu": "RTX 4050",
-      "location": null,
-      "condition": "Usado - Excelente",
-      "status": "active",
-      "first_seen": null,
-      "last_seen": null,
-      "notes": null,
-      "desc_checked": true,
-      "validation": {
-        "version": 2,
-        "state": "rejected",
-        "checked_at": "2026-12-03T10:02:27.083Z",
-        "reasons": [
-          "RAM abaixo do mínimo exigido",
-          "RAM abaixo do mínimo de 32 GB",
-          "CPU não confirmada no anúncio"
-        ],
-        "listing_price_brl": 4700,
-        "detail_price_brl": 4700,
-        "visible_price_brl": null,
-        "structured_price_brl": 4700,
-        "title_specs": {
-          "ram_gb": null,
-          "storage_gb": null,
-          "gpu": null
-        },
-        "description_specs": {
-          "ram_gb": 16,
-          "storage_gb": null,
-          "gpu": "RTX 4050"
-        },
-        "cpu_confirmed": false,
-        "description_checked": true,
-        "detail_diagnostic": {
-          "state": "ready",
-          "http_status": 200,
-          "document_state": "interactive",
-          "description_found": true,
-          "price_found": true,
-          "structured_product_found": true,
-          "description_source": "structured",
-          "same_ad": true,
-          "body_length": 1452,
-          "wait_ms": 631,
-          "samples": 2
-        }
-      },
-      "description_evidence": "Vendo notebook Avell storm 450, está em excelente estado na garantia e com nota, usei por menos de um ano, consta com uma rtx 4050, Ryzen 5 7640hs e 16gb ram 5700mhz ddr5",
-      "detail_title": "Notebook Avell storm 450",
-      "configuration_warnings": [
-        "Armazenamento não informado"
-      ]
-    },
-    {
-      "id": "1557587750",
-      "url": "https://pa.olx.com.br/regiao-de-belem/informatica/notebooks/notebook-gamer-avell-storm-two-1557587750",
-      "title": "NOTEBOOK GAMER AVELL STORM TWO",
-      "cpu_term": "family:avell-storm",
-      "search_terms": [
-        "family:avell-storm"
-      ],
-      "description_discovery": true,
-      "price_brl": 5199,
-      "price_tracking": false,
-      "ram_gb": 16,
-      "storage_gb": null,
-      "gpu": "RTX 3060",
-      "location": null,
-      "condition": "Usado - Bom",
-      "status": "active",
-      "first_seen": null,
-      "last_seen": null,
-      "notes": null,
-      "desc_checked": true,
-      "validation": {
-        "version": 2,
-        "state": "rejected",
-        "checked_at": "2026-12-03T10:02:39.300Z",
-        "reasons": [
-          "RAM abaixo do mínimo exigido",
-          "RAM abaixo do mínimo de 32 GB",
-          "CPU não confirmada no anúncio"
-        ],
-        "listing_price_brl": 5199,
-        "detail_price_brl": 5199,
-        "visible_price_brl": null,
-        "structured_price_brl": 5199,
-        "title_specs": {
-          "ram_gb": null,
-          "storage_gb": null,
-          "gpu": null
-        },
-        "description_specs": {
-          "ram_gb": 16,
-          "storage_gb": null,
-          "gpu": "RTX 3060"
-        },
-        "cpu_confirmed": false,
-        "description_checked": true,
-        "detail_diagnostic": {
-          "state": "ready",
-          "http_status": 200,
-          "document_state": "interactive",
-          "description_found": true,
-          "price_found": true,
-          "structured_product_found": true,
-          "description_source": "structured",
-          "same_ad": true,
-          "body_length": 3933,
-          "wait_ms": 599,
-          "samples": 2
-        }
-      },
-      "description_evidence": "? AVELL STORM TWO | RTX 3060 | i7-12700H | TELA 17,3? QHD 165HzR$ 5.199 Estou vendendo meu Avell Storm Two, notebook gamer premium, excelente tanto para jogos quanto para trabalhos com arquitetura, engenharia, fotografia, audiovisual, edição de vídeos e renderização.É uma máquina de que gosto muito, principalmente pela construção, pelo desempenho e pela tela GIGANTE de 17,3 polegadas Quad HD, 165 Hz e 100% sRGB, com excelente definição e fidelidade de cores.? CONFIGURAÇÕES* Processador: Intel Core i7-12700H, 14 núcleos e 20 threads.* Placa de vídeo: RTX 3060 6 GB, versão de alto desempenho, com DLSS e Ray Tracing.* RAM: 16 GB DDR5 4800 MHz.* Armazenamento: SSD NVMe 480 GB.* Tela: 17,3? QHD (2560×1440), 165 Hz, 100% sRGB.* Sistema: Windows 11.? DIFERENCIAIS PREMIUM? MUX Switch: permite utilizar a RTX diretamente na tela, melhorando o desempenho gráfico.? Watercooler Ready: circuito interno de refrigeração líquida com conexões traseiras para o Avell Ice Mod (acessório opcional, não incluso).? Construção premium: tampa em alumínio e acabamento interno emborrachado.? Touchpad de vidro enorme, com excelente sensibilidade e possibilidade de desativar apenas a metade direita.? Windows Hello: webcam Full HD com sensores infravermelhos e reconhecimento facial, semelhante ao Face ID do iPhone, para desbloqueio e autenticação em serviços compatíveis.? Thunderbolt 4, leitor de cartão SD, HDMI, Ethernet, Wi-Fi 6 e teclado RGB ABNT2.? CONSERVAÇÃO E HISTÓRICONotebook em pleno funcionamento, com apenas um detalhe estético no canto traseiro esquerdo.Aconteceu logo no primeiro dia: ainda não tinha uma mochila própria e utilizei uma antiga que tinha em casa para sair ao trabalho. Quando coloquei nas costas, a alça arrebentou e a mochila caiu, causando um pequeno amassado na tampa e quebrando parte do acabamento plástico próximo ao LED esquerdo.Felizmente, não houve problemas funcionais percebidos, e continuei utilizando o notebook normalmente durante todo esse tempo. O detalhe está fotografado.A fonte original também passou por um reparo na solda do cabo, que apresentava mau contato. Preferi consertá-la a substituí-la por uma genérica. Desde então, funciona normalmente.? PREÇO E MOTIVO DA VENDAO notebook custava originalmente R$ 11.900,00. Paguei R$ 10.710,00, com 10% de desconto à vista, conforme nota fiscal.Estou pedindo R$ 5.199,00 valor que já considera a depreciação e o detalhe estético informado.Motivo da venda: fiz um upgrade para um notebook mais recente e de categoria superior (high-end).? Belém/PA ? disponível para avaliação e teste presencial.? Acompanha fonte original.",
-      "detail_title": "NOTEBOOK GAMER AVELL STORM TWO",
-      "configuration_warnings": [
-        "Armazenamento não informado"
-      ]
+      "listing_observed_at": "2026-12-03T19:01:17.455Z"
     }
   ],
   "pending_terms": [
-    "14900hx"
+    "14900hx",
+    "275hx"
   ],
   "baseline_snapshot": {
     "schema_version": 2,
-    "generated_at": "2026-12-02T19:03:16.795Z",
+    "generated_at": "2026-12-03T10:02:39.304Z",
     "coverage_status": {
       "9955hx3d": {
         "checked_at": "2026-12-02T19:03:16.795Z",
@@ -1101,8 +948,8 @@
         "error": null
       },
       "13980hx": {
-        "checked_at": "2026-12-02T19:03:16.795Z",
-        "last_success_at": "2026-12-02T19:03:16.795Z",
+        "checked_at": "2026-12-03T10:02:39.304Z",
+        "last_success_at": "2026-12-03T10:02:39.304Z",
         "state": "success",
         "error": null
       },
@@ -1125,14 +972,14 @@
         "error": null
       },
       "14900hx": {
-        "checked_at": "2026-12-02T19:03:16.795Z",
+        "checked_at": "2026-12-03T10:02:39.304Z",
         "last_success_at": "2026-11-17T19:10:12.580Z",
         "state": "failed",
         "error": "Listagem incompleta: limite de 60 cards ou próxima página pendente"
       },
       "13900hx": {
-        "checked_at": "2026-12-02T19:03:16.795Z",
-        "last_success_at": "2026-12-02T19:03:16.795Z",
+        "checked_at": "2026-12-03T10:02:39.304Z",
+        "last_success_at": "2026-12-03T10:02:39.304Z",
         "state": "success",
         "error": null
       },
@@ -1155,8 +1002,8 @@
         "error": null
       },
       "14700hx": {
-        "checked_at": "2026-12-02T19:03:16.795Z",
-        "last_success_at": "2026-12-02T19:03:16.795Z",
+        "checked_at": "2026-12-03T10:02:39.304Z",
+        "last_success_at": "2026-12-03T10:02:39.304Z",
         "state": "success",
         "error": null
       },
@@ -1191,8 +1038,8 @@
         "error": null
       },
       "family:avell-a65": {
-        "checked_at": "2026-11-29T19:02:34.155Z",
-        "last_success_at": "2026-11-29T19:02:34.155Z",
+        "checked_at": "2026-12-03T10:02:39.304Z",
+        "last_success_at": "2026-12-03T10:02:39.304Z",
         "state": "success",
         "error": null
       },
@@ -1216,10 +1063,10 @@
       }
     },
     "run": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "timezone": "America/Sao_Paulo",
-      "started_at": "2026-12-02T19:00:16.533Z",
-      "completed_at": "2026-12-02T19:03:16.795Z",
+      "started_at": "2026-12-03T10:00:15.705Z",
+      "completed_at": "2026-12-03T10:02:39.304Z",
       "in_progress": false,
       "phase": "partial",
       "partial": true,
@@ -1227,18 +1074,12 @@
         "14700hx",
         "13980hx",
         "13900hx",
-        "9955hx3d",
-        "255hx"
+        "family:avell-a65"
       ],
       "failed_terms": [
         {
           "term": "14900hx",
           "error": "Listagem incompleta: limite de 60 cards ou próxima página pendente",
-          "kind": "incomplete"
-        },
-        {
-          "term": "family:avell-storm",
-          "error": "4 ficha(s) aguardando leitura dentro dos limites da rodada; 4 candidato(s) fora da fila pelo limite da família",
           "kind": "incomplete"
         }
       ],
@@ -1247,30 +1088,33 @@
           "term": "14900hx",
           "error": "Listagem incompleta: limite de 60 cards ou próxima página pendente",
           "kind": "incomplete"
-        },
-        {
-          "term": "family:avell-storm",
-          "error": "4 ficha(s) aguardando leitura dentro dos limites da rodada; 4 candidato(s) fora da fila pelo limite da família",
-          "kind": "incomplete"
         }
       ],
       "deferred_coverage": [],
       "unattempted_terms": [],
       "description_discovery": {
-        "extra_details": 5,
-        "total_details": 5,
-        "detail_ms": 6424,
-        "recovered_validated": 0,
-        "cache_hits": 2,
+        "extra_details": 6,
+        "total_details": 7,
+        "detail_ms": 7422,
+        "recovered_validated": 1,
+        "cache_hits": 0,
         "by_term": {
-          "13900hx": 1,
+          "13900hx": 2,
           "family:avell-storm": 4
         },
         "detail_yield": {
-          "13900hx": {
+          "14700hx": {
             "reads": 1,
             "validated_offers": 0,
             "read_keys": [
+              "1557001900"
+            ]
+          },
+          "13900hx": {
+            "reads": 2,
+            "validated_offers": 1,
+            "read_keys": [
+              "1556582862",
               "1554730951"
             ]
           },
@@ -1278,20 +1122,20 @@
             "reads": 4,
             "validated_offers": 0,
             "read_keys": [
-              "1548592870",
-              "1541030102",
-              "1557500565",
-              "1545937266"
+              "1555855903",
+              "1557958361",
+              "1552310451",
+              "1557587750"
             ]
           }
         },
-        "new_details": 5,
+        "new_details": 7,
         "total_detail_limit": 12,
-        "queued_candidates": 34,
+        "queued_candidates": 31,
         "retry_waiting": 0,
         "new_candidate_reserve": 3,
-        "ready_within_price": 8,
-        "waiting_for_configuration": 26,
+        "ready_within_price": 4,
+        "waiting_for_configuration": 27,
         "above_display_price": 0,
         "validation_complete": false,
         "per_term_limit": 2,
@@ -1301,7 +1145,7 @@
       "price_tracking_from_listing": true,
       "query_yield": {
         "14700hx": {
-          "returned": 10,
+          "returned": 9,
           "validated": 0,
           "query": "14700hx",
           "unique_eligible_candidates": 2,
@@ -1310,24 +1154,24 @@
             "1522889893"
           ],
           "pending": 1,
-          "detail_reads": 0,
+          "detail_reads": 1,
           "limited": false,
           "listing_incomplete": false,
           "listing_limit": 36,
           "details_pending": 0,
-          "total_results": 30,
+          "total_results": 28,
           "details_pending_offers": 0,
           "details_pending_tracking": 0,
-          "tracking_candidates": 8,
+          "tracking_candidates": 7,
           "pending_detail_keys": {
             "offers": [],
             "tracking": []
           },
           "excluded_from_detail_queue": [],
           "recommendations_ignored": 0,
-          "detail_read_attempts": 0,
+          "detail_read_attempts": 1,
           "validated_offers_from_reads": 0,
-          "validated_offers_per_read": null
+          "validated_offers_per_read": 0
         },
         "13980hx": {
           "returned": 0,
@@ -1393,7 +1237,7 @@
             "1554730951"
           ],
           "pending": 1,
-          "detail_reads": 1,
+          "detail_reads": 2,
           "limited": false,
           "listing_incomplete": false,
           "listing_limit": 36,
@@ -1408,112 +1252,35 @@
           },
           "excluded_from_detail_queue": [],
           "recommendations_ignored": 0,
-          "detail_read_attempts": 1,
-          "validated_offers_from_reads": 0,
-          "validated_offers_per_read": 0
+          "detail_read_attempts": 2,
+          "validated_offers_from_reads": 1,
+          "validated_offers_per_read": 0.5
         },
-        "9955hx3d": {
+        "family:avell-a65": {
           "returned": 0,
           "validated": 0,
-          "query": "9955hx3d",
+          "query": "avell a65",
           "unique_eligible_candidates": 0,
           "eligible_candidate_ids": [],
           "pending": 0,
           "detail_reads": 0,
           "limited": false,
-          "listing_incomplete": false,
-          "listing_limit": 12,
-          "details_pending": 0,
-          "total_results": 2,
-          "details_pending_offers": 0,
-          "details_pending_tracking": 0,
-          "tracking_candidates": 0,
-          "pending_detail_keys": {
-            "offers": [],
-            "tracking": []
-          },
-          "excluded_from_detail_queue": [],
-          "recommendations_ignored": 0,
-          "detail_read_attempts": 0,
-          "validated_offers_from_reads": 0,
-          "validated_offers_per_read": null
-        },
-        "255hx": {
-          "returned": 0,
-          "validated": 0,
-          "query": "255hx",
-          "unique_eligible_candidates": 0,
-          "eligible_candidate_ids": [],
-          "pending": 0,
-          "detail_reads": 0,
-          "limited": false,
-          "listing_incomplete": false,
-          "listing_limit": 36,
-          "details_pending": 0,
-          "total_results": 14,
-          "details_pending_offers": 0,
-          "details_pending_tracking": 0,
-          "tracking_candidates": 0,
-          "pending_detail_keys": {
-            "offers": [],
-            "tracking": []
-          },
-          "excluded_from_detail_queue": [],
-          "recommendations_ignored": 0,
-          "detail_read_attempts": 0,
-          "validated_offers_from_reads": 0,
-          "validated_offers_per_read": null
-        },
-        "family:avell-storm": {
-          "returned": 11,
-          "validated": 0,
-          "query": "avell storm",
-          "unique_eligible_candidates": 14,
-          "eligible_candidate_ids": [
-            "1556447430",
-            "1557801769",
-            "1545937266",
-            "1556191480",
-            "1552310451",
-            "1553078939",
-            "1555855903",
-            "1541030102",
-            "1557587750",
-            "1557500565",
-            "1548592870",
-            "1557958361",
-            "1548268436",
-            "1556634938"
-          ],
-          "pending": 7,
-          "detail_reads": 4,
-          "limited": true,
           "listing_incomplete": false,
           "listing_limit": 60,
-          "details_pending": 4,
-          "total_results": 34,
-          "details_pending_offers": 4,
+          "details_pending": 0,
+          "total_results": 0,
+          "details_pending_offers": 0,
           "details_pending_tracking": 0,
-          "tracking_candidates": 1,
+          "tracking_candidates": 0,
           "pending_detail_keys": {
-            "offers": [
-              "1555855903",
-              "1557958361",
-              "1552310451",
-              "1557587750"
-            ],
+            "offers": [],
             "tracking": []
           },
-          "excluded_from_detail_queue": [
-            "1557801769",
-            "1556191480",
-            "1548268436",
-            "1556634938"
-          ],
-          "recommendations_ignored": 0,
-          "detail_read_attempts": 4,
+          "excluded_from_detail_queue": [],
+          "recommendations_ignored": 40,
+          "detail_read_attempts": 0,
           "validated_offers_from_reads": 0,
-          "validated_offers_per_read": 0
+          "validated_offers_per_read": null
         }
       },
       "family_experiment": {
@@ -1648,20 +1415,16 @@
         "13980hx",
         "14900hx",
         "13900hx",
-        "9955hx3d",
-        "255hx",
-        "family:avell-storm"
+        "family:avell-a65"
       ],
       "successful_coverage": [
         "14700hx",
         "13980hx",
         "13900hx",
-        "9955hx3d",
-        "255hx"
+        "family:avell-a65"
       ],
       "failed_coverage": [
-        "14900hx",
-        "family:avell-storm"
+        "14900hx"
       ],
       "configured_coverage": [
         "9955hx3d",
@@ -1697,7 +1460,7 @@
         "new_items": [],
         "price_changes": [],
         "active_count": 2,
-        "pending_count": 40
+        "pending_count": 37
       },
       "price_coverage": {
         "schema_version": 1,
@@ -1709,30 +1472,25 @@
             "13980hx",
             "14900hx",
             "13900hx",
-            "9955hx3d",
-            "255hx",
-            "family:avell-storm"
+            "family:avell-a65"
           ],
           "completed_terms": [
             "14700hx",
             "13980hx",
             "13900hx",
-            "9955hx3d",
-            "255hx"
+            "family:avell-a65"
           ],
           "incomplete_terms": [
-            "14900hx",
-            "family:avell-storm"
+            "14900hx"
           ],
-          "pending_details": 4,
-          "excluded_from_detail_queue": 4,
-          "queued_candidates": 34,
-          "pending_candidates": 40,
-          "scheduled": 7,
-          "completed": 5,
-          "incomplete": 2,
+          "pending_details": 0,
+          "queued_candidates": 31,
+          "pending_candidates": 37,
+          "scheduled": 5,
+          "completed": 4,
+          "incomplete": 1,
           "status": "partial",
-          "waiting_for_configuration": 26
+          "waiting_for_configuration": 27
         },
         "tracking": {
           "min_price_brl": 8000,
@@ -1740,13 +1498,11 @@
           "scheduled_terms": [
             "14700hx",
             "14900hx",
-            "13900hx",
-            "family:avell-storm"
+            "13900hx"
           ],
           "completed_terms": [
             "14700hx",
-            "13900hx",
-            "family:avell-storm"
+            "13900hx"
           ],
           "incomplete_terms": [
             "14900hx"
@@ -1755,11 +1511,11 @@
           "min_price_exclusive": true,
           "queued_candidates": 0,
           "pending_candidates": 0,
-          "scheduled": 4,
-          "completed": 3,
+          "scheduled": 3,
+          "completed": 2,
           "incomplete": 1,
           "status": "partial",
-          "listing_items": 17
+          "listing_items": 16
         }
       },
       "quarantined_item_count": 0,
@@ -1767,29 +1523,27 @@
         "status": "partial",
         "exit_code": 2,
         "reasons": [
-          "Listagem incompleta: limite de 60 cards ou próxima página pendente",
-          "4 ficha(s) aguardando leitura dentro dos limites da rodada; 4 candidato(s) fora da fila pelo limite da família"
+          "Listagem incompleta: limite de 60 cards ou próxima página pendente"
         ],
-        "completed_terms": 5,
-        "incomplete_terms": 2,
+        "completed_terms": 4,
+        "incomplete_terms": 1,
         "deferred_terms": 0
       },
       "collection_summary": {
         "schema_version": 1,
-        "collected_at": "2026-12-02T19:03:16.795Z",
+        "collected_at": "2026-12-03T10:02:39.304Z",
         "execution": "success",
         "issues": [
-          "Listagem incompleta: limite de 60 cards ou próxima página pendente",
-          "4 ficha(s) aguardando leitura dentro dos limites da rodada; 4 candidato(s) fora da fila pelo limite da família"
+          "Listagem incompleta: limite de 60 cards ou próxima página pendente"
         ],
         "coverage": {
           "status": "partial",
-          "scheduled": 7,
-          "completed": 5,
-          "incomplete": 2,
+          "scheduled": 5,
+          "completed": 4,
+          "incomplete": 1,
           "deferred": 0,
-          "pending_descriptions": 34,
-          "pending_candidates": 40,
+          "pending_descriptions": 31,
+          "pending_candidates": 37,
           "pending_details": 0,
           "heuristic_stops": [],
           "heuristic_reasons": {},
@@ -1803,30 +1557,25 @@
                 "13980hx",
                 "14900hx",
                 "13900hx",
-                "9955hx3d",
-                "255hx",
-                "family:avell-storm"
+                "family:avell-a65"
               ],
               "completed_terms": [
                 "14700hx",
                 "13980hx",
                 "13900hx",
-                "9955hx3d",
-                "255hx"
+                "family:avell-a65"
               ],
               "incomplete_terms": [
-                "14900hx",
-                "family:avell-storm"
+                "14900hx"
               ],
-              "pending_details": 4,
-              "excluded_from_detail_queue": 4,
-              "queued_candidates": 34,
-              "pending_candidates": 40,
-              "scheduled": 7,
-              "completed": 5,
-              "incomplete": 2,
+              "pending_details": 0,
+              "queued_candidates": 31,
+              "pending_candidates": 37,
+              "scheduled": 5,
+              "completed": 4,
+              "incomplete": 1,
               "status": "partial",
-              "waiting_for_configuration": 26
+              "waiting_for_configuration": 27
             },
             "tracking": {
               "min_price_brl": 8000,
@@ -1834,13 +1583,11 @@
               "scheduled_terms": [
                 "14700hx",
                 "14900hx",
-                "13900hx",
-                "family:avell-storm"
+                "13900hx"
               ],
               "completed_terms": [
                 "14700hx",
-                "13900hx",
-                "family:avell-storm"
+                "13900hx"
               ],
               "incomplete_terms": [
                 "14900hx"
@@ -1849,11 +1596,11 @@
               "min_price_exclusive": true,
               "queued_candidates": 0,
               "pending_candidates": 0,
-              "scheduled": 4,
-              "completed": 3,
+              "scheduled": 3,
+              "completed": 2,
               "incomplete": 1,
               "status": "partial",
-              "listing_items": 17
+              "listing_items": 16
             }
           }
         },
@@ -1861,7 +1608,7 @@
           "new_items": [],
           "price_changes": [],
           "active_count": 2,
-          "pending_count": 40,
+          "pending_count": 37,
           "new_count": 0,
           "price_count": 0
         }
@@ -1894,13 +1641,13 @@
         "condition": "novo",
         "status": "out_of_scope",
         "first_seen": "2026-11-29",
-        "last_seen": "2026-12-02",
+        "last_seen": "2026-12-03",
         "notes": null,
         "desc_checked": true,
         "validation": {
           "version": 2,
           "state": "rejected",
-          "checked_at": "2026-11-29T19:00:31.665Z",
+          "checked_at": "2026-12-03T10:00:28.946Z",
           "reasons": [
             "RAM abaixo do mínimo exigido",
             "RAM abaixo do mínimo de 32 GB"
@@ -1925,14 +1672,15 @@
         "description_evidence": "Vendo Notebook Gamer Acer Predator Helios Neo 16 (Modelo PHN16-72-74VX) em perfeito estado de conservação, com apenas 11 meses e meio de uso. Uma máquina impecável e de altíssimo desempenho, ideal para os jogos mais exigentes, edição de vídeo, renderização 3D e tarefas profissionais pesadas.?Na loja oficial, um modelo novo está saindo por cerca de R$ 13.000 ? estou vendendo por R$ 8.000 para saída rápida.?Especificações Técnicas:?Processador: Intel® Core? i7-14700HX (14ª Geração)?Placa de Vídeo: NVIDIA® GeForce® RTX 4070 (GDDR6)?Memória RAM: 16GB?Armazenamento: SSD 512GB NVMe de alta velocidade?Tela: 16 polegadas de alta definição e fluidez?Teclado: Retroiluminado RGB com teclado numérico dedicado?Sistema Operacional: Windows 11 Home original?Estado de conservação e itens inclusos:?Condição: Sem qualquer detalhe, sem riscos na tela ou na carcaça. Funcionando 100%, super bem cuidado e com a bateria perfeitamente saudável.?Tempo de uso: 11 meses e meio.?Acompanha: Carregador original e cabo de força.?Condições de venda:?Valor: R$ 8.000,00 (Pagamento via PIX à vista).?Entrega: Apenas entrega em mãos em local seguro e movimentado (como shoppings) para que você possa testar tudo com calma e verificar o excelente estado do notebook antes de fechar negócio.?Trocas: Somente venda, não tenho interesse em trocas.?Qualquer dúvida ou se quiser ver mais vídeos dele em funcionamento, é só me chamar no chat!",
         "detail_title": "Notebook Gamer Acer Predator Helios Neo 16 (i7-14700HX / RTX 4070 / 16GB / 512GB SSD)",
         "configuration_warnings": [],
-        "listing_observed_at": "2026-12-02T19:00:23.176Z",
-        "out_of_scope_at": "2026-12-02T19:03:16.795Z",
+        "listing_observed_at": "2026-12-03T10:00:21.718Z",
+        "out_of_scope_at": "2026-12-03T10:02:39.304Z",
         "price_history": [
           {
             "at": "2026-11-29T19:02:34.155Z",
             "price_brl": 7500
           }
-        ]
+        ],
+        "price_tracking": false
       },
       {
         "id": "1522889893",
@@ -1952,7 +1700,7 @@
         "condition": "Usado - Excelente",
         "status": "active",
         "first_seen": "2026-11-19",
-        "last_seen": "2026-12-02",
+        "last_seen": "2026-12-03",
         "notes": null,
         "desc_checked": true,
         "validation": {
@@ -1986,7 +1734,7 @@
         "configuration_warnings": [
           "Armazenamento não informado"
         ],
-        "listing_observed_at": "2026-12-02T19:00:23.176Z",
+        "listing_observed_at": "2026-12-03T10:00:21.718Z",
         "out_of_scope_at": null,
         "price_history": [
           {
@@ -1994,80 +1742,6 @@
             "price_brl": 7500
           }
         ]
-      },
-      {
-        "id": "1556703891",
-        "url": "https://df.olx.com.br/distrito-federal-e-regiao/informatica/notebooks/notebook-acer-predator-i7-14700hx-rtx-4070-8gb-1556703891",
-        "title": "NOTEBOOK ACER PREDATOR-I7-14700HX-RTX 4070 8GB",
-        "cpu_term": "14700hx",
-        "search_terms": [
-          "14700hx"
-        ],
-        "description_discovery": false,
-        "price_brl": 8399,
-        "ram_gb": null,
-        "storage_gb": null,
-        "gpu": "RTX 4070",
-        "location": "Brasília, Taguatinga Sul (Taguatinga)",
-        "condition": null,
-        "status": "active",
-        "first_seen": "2026-11-28",
-        "last_seen": "2026-12-02",
-        "notes": null,
-        "desc_checked": false,
-        "validation": {
-          "version": 2,
-          "state": "price_tracking",
-          "description_checked": false
-        },
-        "listing_observed_at": "2026-12-02T19:00:23.176Z",
-        "out_of_scope_at": null,
-        "price_history": [
-          {
-            "at": "2026-11-28T10:02:49.170Z",
-            "price_brl": 8399
-          }
-        ],
-        "configuration_warnings": [],
-        "description_evidence": "-NOTEBOOK ACER PREDATOR HELIOS NEO 16-Processador I7-14700HX. Até 5.5Ghz 20 Núcleos 28Threads 30MB cache -Memória Ram DDR5 16GB 5600Mhz -SSD 512GB NVME Gen 4 -Tela 2K 16 IPS Full HD 240HZ. 2560x1600 antirreflexo 100% RGB ,brilho 500nits -Placa de Video dedicada NVIDIA GEFORCE RTX 4070 8GB GDDR6 G-Sync -Wi-Fi 6 ax -Bluetooth 5.3-Teclado dedicado Retroiluminado RGB. (várias cores)-Conexões 2 x USB-Tipo-C Thunderbolt 4, 3x USB 3.1,HDMI,1 x RJ-45,Fone e microfone,leitor de cartão -Windows 11 Pro -Office -Garantia 3 Meses -Recibo eletrônico/NF -Bateria 5850 Mha/90wh -Carregador original 330WNotebook com ótimo desempenho,em perfeito estado de funcionamento e conservaçao Valor R$ 8.399.00 $ JÁ ESTÁ NO MENOR VALOR !!! Parcelo cartão até em 18x(consultar taxas)Dependendo do local entrego !!!",
-        "detail_title": "NOTEBOOK ACER PREDATOR-I7-14700HX-RTX 4070 8GB",
-        "price_tracking": true
-      },
-      {
-        "id": "1557319246",
-        "url": "https://am.olx.com.br/regiao-de-manaus/informatica/notebooks/notebook-gamer-acer-predator-helios-neo-16-i7-14700hx-rtx-4070-32gb-ram-512gb-nvme-m3-1557319246",
-        "title": "Notebook Gamer Acer Predator Helios Neo 16 i7-14700HX RTX 4070 32Gb RAM 512gb NVMe M3",
-        "cpu_term": "14700hx",
-        "search_terms": [
-          "14700hx"
-        ],
-        "description_discovery": false,
-        "price_brl": 8400,
-        "ram_gb": 32,
-        "storage_gb": 512,
-        "gpu": "RTX 4070",
-        "location": "Manaus, Ponta Negra",
-        "condition": null,
-        "status": "active",
-        "first_seen": "2026-12-01",
-        "last_seen": "2026-12-02",
-        "notes": null,
-        "desc_checked": false,
-        "validation": {
-          "version": 2,
-          "state": "price_tracking",
-          "description_checked": false
-        },
-        "listing_observed_at": "2026-12-02T19:00:23.176Z",
-        "out_of_scope_at": null,
-        "price_history": [
-          {
-            "at": "2026-12-01T10:58:22.258Z",
-            "price_brl": 8400
-          }
-        ],
-        "configuration_warnings": [],
-        "price_tracking": true
       },
       {
         "id": "1555407894",
@@ -2086,7 +1760,7 @@
         "condition": null,
         "status": "active",
         "first_seen": "2026-11-24",
-        "last_seen": "2026-12-02",
+        "last_seen": "2026-12-03",
         "notes": null,
         "desc_checked": false,
         "validation": {
@@ -2094,7 +1768,7 @@
           "state": "price_tracking",
           "description_checked": false
         },
-        "listing_observed_at": "2026-12-02T19:00:23.176Z",
+        "listing_observed_at": "2026-12-03T10:00:21.718Z",
         "out_of_scope_at": null,
         "price_history": [
           {
@@ -2124,7 +1798,7 @@
         "condition": null,
         "status": "active",
         "first_seen": "2026-11-25",
-        "last_seen": "2026-12-02",
+        "last_seen": "2026-12-03",
         "notes": null,
         "desc_checked": false,
         "validation": {
@@ -2132,7 +1806,7 @@
           "state": "price_tracking",
           "description_checked": false
         },
-        "listing_observed_at": "2026-12-02T19:00:23.176Z",
+        "listing_observed_at": "2026-12-03T10:00:21.718Z",
         "out_of_scope_at": null,
         "price_history": [
           {
@@ -2164,7 +1838,7 @@
         "condition": null,
         "status": "active",
         "first_seen": "2026-11-25",
-        "last_seen": "2026-12-02",
+        "last_seen": "2026-12-03",
         "notes": null,
         "desc_checked": false,
         "validation": {
@@ -2172,7 +1846,7 @@
           "state": "price_tracking",
           "description_checked": false
         },
-        "listing_observed_at": "2026-12-02T19:00:23.176Z",
+        "listing_observed_at": "2026-12-03T10:00:21.718Z",
         "out_of_scope_at": null,
         "price_history": [
           {
@@ -2206,7 +1880,7 @@
         "condition": null,
         "status": "active",
         "first_seen": "2026-11-19",
-        "last_seen": "2026-12-02",
+        "last_seen": "2026-12-03",
         "notes": null,
         "desc_checked": false,
         "validation": {
@@ -2219,7 +1893,7 @@
         "configuration_warnings": [
           "Armazenamento não informado"
         ],
-        "listing_observed_at": "2026-12-02T19:00:23.176Z",
+        "listing_observed_at": "2026-12-03T10:00:21.718Z",
         "out_of_scope_at": null,
         "price_history": [
           {
@@ -2246,7 +1920,7 @@
         "condition": null,
         "status": "active",
         "first_seen": "2026-11-19",
-        "last_seen": "2026-12-02",
+        "last_seen": "2026-12-03",
         "notes": null,
         "desc_checked": false,
         "validation": {
@@ -2257,7 +1931,7 @@
         "description_evidence": "Notebook gamer Predator Helios Neo 16 Intel core i7 - 14700HX 14° geração 512GB NVME24GB DDR5Placa de vídeo: NVIDIA GeForce RTX 4070Tela 16 polegadas 60Hz Windows 11Máquina sem marcas de uso Seminovo com todos acessórios originais e caixa 3 meses de garantia (Não fornecemos garantia na bateria de seminovos)",
         "detail_title": "Notebook gamer Predator Helios Neo 16   Intel core i7 - 14700HX 14° geração   512GB NVME 2",
         "configuration_warnings": [],
-        "listing_observed_at": "2026-12-02T19:00:23.176Z",
+        "listing_observed_at": "2026-12-03T10:00:21.718Z",
         "out_of_scope_at": null,
         "price_history": [
           {
@@ -2284,7 +1958,7 @@
         "condition": null,
         "status": "active",
         "first_seen": "2026-11-19",
-        "last_seen": "2026-12-02",
+        "last_seen": "2026-12-03",
         "notes": null,
         "desc_checked": false,
         "validation": {
@@ -2295,7 +1969,7 @@
         "description_evidence": "Vendo meu Acer Predator Helios Neo 16 (PHN16-72), notebook gamer de alto desempenho, com aproximadamente 1 ano de uso e em excelente estado de conservação e na caixa original.O equipamento foi cuidadosamente utilizado e recebeu upgrades de memória RAM e armazenamento, oferecendo uma configuração superior à original.ESPECIFICAÇÕES TÉCNICASProcessador: Intel Core i7-14700HX de 14ª geração, 20 núcleos e 28 threadsPlaca de vídeo: NVIDIA GeForce RTX 4070 Laptop com 8 GB GDDR6 dedicadosMemória RAM: 32 GB DDR5 5600 MT/sArmazenamento: 1,5 TB SSD NVMe (1 TB Kingston + 512 GB original)Tela: 16 polegadas WQXGA (2560 × 1600), IPS, 240 Hz, tempo de resposta anunciado de 3 msSistema operacional: Windows 11 HomeConectividade: Wi-Fi, Bluetooth, HDMI, USB e USB-CTeclado: retroiluminado RGBUPGRADES REALIZADOSO notebook foi adquirido originalmente com 16 GB de RAM e SSD de 512 GB.Posteriormente, realizei os seguintes upgrades:- Memória RAM ampliada para 32 GB DDR5- SSD NVMe Kingston de 1 TB adicionado, totalizando aproximadamente 1,5 TB de armazenamentoESTADO DE CONSERVAÇÃONotebook em excelente estado, utilizado com muito cuidado.Durante praticamente todo o período de uso, utilizei teclado e mouse externos. Por esse motivo, o teclado integrado e o touchpad foram pouquíssimo utilizados e estão muito bem conservados.O equipamento acompanha sua caixa original e carregador.DIFERENCIAIS- Tela WQXGA de 240 Hz, excelente para jogos competitivos e alta fluidez- RTX 4070 dedicada, com suporte a ray tracing e NVIDIA DLSS- Processador Intel Core i7 de 14ª geração- 32 GB de memória DDR5- Dois SSDs NVMe instalados- Windows 11 Home instalado- Configuração comprovada por captura do HWiNFO64Motivo da Venda: Estou vendendo para investir na montagem de um computador desktop.",
         "detail_title": "Acer Predator Helios Neo 16 | i7-14700HX | RTX 4070 | 32GB | 1,5TB SSD | 240Hz",
         "configuration_warnings": [],
-        "listing_observed_at": "2026-12-02T19:00:23.176Z",
+        "listing_observed_at": "2026-12-03T10:00:21.718Z",
         "out_of_scope_at": null,
         "price_history": [
           {
@@ -2303,6 +1977,54 @@
             "price_brl": 9590
           }
         ],
+        "price_tracking": true
+      },
+      {
+        "id": "1467638741",
+        "url": "https://ce.olx.com.br/fortaleza-e-regiao/informatica/notebooks/notebook-gamer-predator-helios-neo-phn16-72-74vx-intel-core-i7-14700hx-de-14-geracao-1467638741",
+        "title": "Notebook Gamer Predator Helios Neo / Phn16-72-74vx /  Intel® Core I7-14700hx De 14ªgeração",
+        "cpu_term": "14700hx",
+        "price_brl": 10000,
+        "ram_gb": null,
+        "storage_gb": null,
+        "gpu": null,
+        "location": "Fortaleza, Jacarecanga",
+        "condition": null,
+        "status": "active",
+        "first_seen": "2026-06-27",
+        "last_seen": "2026-12-03",
+        "notes": null,
+        "desc_checked": false,
+        "out_of_scope_at": null,
+        "price_history": [
+          {
+            "at": "2026-06-27T12:00:00.000Z",
+            "price_brl": 10000
+          },
+          {
+            "at": "2026-08-11T12:00:00.000Z",
+            "price_brl": 9000
+          },
+          {
+            "at": "2026-11-02T10:03:57.107Z",
+            "price_brl": 10000
+          }
+        ],
+        "search_terms": [
+          "14700hx"
+        ],
+        "description_discovery": false,
+        "validation": {
+          "version": 2,
+          "state": "price_tracking",
+          "description_checked": false
+        },
+        "configuration_warnings": [
+          "Armazenamento não informado"
+        ],
+        "description_evidence": "Domine seus jogos com o Notebook Gamer Predator Helios Neo! Equipado com processador Intel Core i7 de 14ª geração, tela imersiva e design arrojado. Desempenho e estilo que elevam sua experiência gamer a outro nível! configuração:Notebook Gamer Predator Helios NeoPhn16-72-74vxIntel® Core I7-14700hx De 14ªgeração16gb512ssdWindows 11 HomeNvidia Geforce Rtx 4070 Gddr6Tela 16",
+        "detail_title": "Notebook Gamer Predator Helios Neo / Phn16-72-74vx /  Intel® Core I7-14700hx De 14ªgeração",
+        "listing_observed_at": "2026-12-03T10:00:21.718Z",
         "price_tracking": true
       },
       {
@@ -2322,7 +2044,7 @@
         "condition": null,
         "status": "active",
         "first_seen": "2026-11-23",
-        "last_seen": "2026-12-02",
+        "last_seen": "2026-12-03",
         "notes": null,
         "desc_checked": true,
         "validation": {
@@ -2353,7 +2075,7 @@
         "description_evidence": "Notebook gamer Acer Predator Helios Neo 16 à venda | Core i9 | RTX 4060 | SSD 1 TBNotebook bem cuidado, em excelente estado de conservação e funcionando perfeitamente. Estou vendendo porque fiz um upgrade.Processador: Intel Core i9-14900HXPlaca de vídeo: NVIDIA GeForce RTX 4060Memória RAM: 16 GBArmazenamento: SSD de 1 TBTela: 16? IPS WUXGACor: Preto Abissal",
         "detail_title": "Notebook gamer Acer Predator Helios Neo 16 à venda | Core i9 | RTX 4060 | SSD 1 TB",
         "configuration_warnings": [],
-        "listing_observed_at": "2026-12-02T19:01:05.154Z",
+        "listing_observed_at": "2026-12-03T10:01:04.339Z",
         "out_of_scope_at": null,
         "price_history": [
           {
@@ -2366,9 +2088,9 @@
         "id": "1554027692",
         "url": "https://sp.olx.com.br/sao-paulo-e-regiao/informatica/notebooks/avell-storm-460-i9-14900hx-rtx-4060-llano-v12-1554027692",
         "title": "Avell Storm 460 i9-14900HX RTX 4060 + Llano V12",
-        "cpu_term": "family:avell-storm",
+        "cpu_term": "14900hx",
         "search_terms": [
-          "family:avell-storm"
+          "14900hx"
         ],
         "description_discovery": false,
         "price_brl": 8900,
@@ -2379,7 +2101,7 @@
         "condition": null,
         "status": "active",
         "first_seen": "2026-11-19",
-        "last_seen": "2026-12-02",
+        "last_seen": "2026-12-03",
         "notes": null,
         "desc_checked": false,
         "validation": {
@@ -2392,7 +2114,7 @@
         "configuration_warnings": [
           "Armazenamento não informado"
         ],
-        "listing_observed_at": "2026-12-02T19:02:33.707Z",
+        "listing_observed_at": "2026-12-03T10:01:04.339Z",
         "out_of_scope_at": null,
         "price_history": [
           {
@@ -2419,7 +2141,7 @@
         "condition": null,
         "status": "active",
         "first_seen": "2026-11-22",
-        "last_seen": "2026-12-02",
+        "last_seen": "2026-12-03",
         "notes": null,
         "desc_checked": false,
         "validation": {
@@ -2432,7 +2154,7 @@
         "configuration_warnings": [
           "Armazenamento não informado"
         ],
-        "listing_observed_at": "2026-12-02T19:01:05.154Z",
+        "listing_observed_at": "2026-12-03T10:01:04.339Z",
         "out_of_scope_at": null,
         "price_history": [
           {
@@ -2464,7 +2186,7 @@
         "condition": null,
         "status": "active",
         "first_seen": "2026-11-22",
-        "last_seen": "2026-12-02",
+        "last_seen": "2026-12-03",
         "notes": null,
         "desc_checked": false,
         "validation": {
@@ -2477,7 +2199,7 @@
         "configuration_warnings": [
           "Armazenamento não informado"
         ],
-        "listing_observed_at": "2026-12-02T19:01:05.154Z",
+        "listing_observed_at": "2026-12-03T10:01:04.339Z",
         "out_of_scope_at": null,
         "price_history": [
           {
@@ -2504,7 +2226,7 @@
         "condition": null,
         "status": "active",
         "first_seen": "2026-11-29",
-        "last_seen": "2026-12-02",
+        "last_seen": "2026-12-03",
         "notes": null,
         "desc_checked": false,
         "validation": {
@@ -2512,7 +2234,7 @@
           "state": "price_tracking",
           "description_checked": false
         },
-        "listing_observed_at": "2026-12-02T19:01:05.154Z",
+        "listing_observed_at": "2026-12-03T10:01:04.339Z",
         "out_of_scope_at": null,
         "price_history": [
           {
@@ -2542,7 +2264,7 @@
         "condition": null,
         "status": "active",
         "first_seen": "2026-11-22",
-        "last_seen": "2026-12-02",
+        "last_seen": "2026-12-03",
         "notes": null,
         "desc_checked": false,
         "validation": {
@@ -2553,7 +2275,7 @@
         "description_evidence": "-Notebook Gamer Asus ROG STRIX G16-Refrigeração Rog(Sistema com 3 Fans)dissipador em camadas e metal líquido -Processador Intel Core I9-14900HX até 5.8 GHz 24Núcleos 32threads Cache 36-Memória Ram 16GB DDR5 5600MHZ -Armazenamento 512GB Nvme Gen4 -Placa de video NVIDIA GeForce RTX 5060 8GB GDDR7 -Tela 16 IPS FULL HD 240HZ 2.5K -Teclado Retroiluminado RGB Armoury Crate -Tampa de metal Cinza -Bluetooth 5.4-Wi-Fi 7 BE200 320Mhz -Câmera Full HD -Conexões= 3 x USB 3.2,2 x USB-C DisplayPorte e Thunderbolt ,1x HDMI,1 x P2,1 x RJ-45-Carregador Original 280W -Bateria Excelente -Windows 11 PRO -Office-Garantia Fabricante até 03/2027 -Recibo eletrônico/NF Valor$ 9.999.00 JÁ ESTÁ NO MENOR VALOR !!!Notebook em perfeito estado de funcionamento e conservação Zerinho sem detalhes Com caixa Dependendo do local entregoParcelo no cartão até em 18x(consultar taxas)SÓ VENDA!!!",
         "detail_title": "NOTEBOOK ASUS ROG STRIX G16-I9-14900HX-RTX 5060 8GB-TELA 16 2.5k 240HZ ",
         "configuration_warnings": [],
-        "listing_observed_at": "2026-12-02T19:01:05.154Z",
+        "listing_observed_at": "2026-12-03T10:01:04.339Z",
         "out_of_scope_at": null,
         "price_history": [
           {
@@ -2580,7 +2302,7 @@
         "condition": null,
         "status": "active",
         "first_seen": "2026-11-28",
-        "last_seen": "2026-12-02",
+        "last_seen": "2026-12-03",
         "notes": null,
         "desc_checked": false,
         "validation": {
@@ -2588,7 +2310,7 @@
           "state": "price_tracking",
           "description_checked": false
         },
-        "listing_observed_at": "2026-12-02T19:01:05.154Z",
+        "listing_observed_at": "2026-12-03T10:01:04.339Z",
         "out_of_scope_at": null,
         "price_history": [
           {
@@ -2600,68 +2322,6 @@
           "Armazenamento não informado"
         ],
         "price_tracking": true
-      },
-      {
-        "id": "1554730951",
-        "url": "https://pa.olx.com.br/regiao-de-belem/informatica/notebooks/66821030-1554730951",
-        "title": "66821030",
-        "cpu_term": "13900hx",
-        "search_terms": [
-          "13900hx"
-        ],
-        "description_discovery": true,
-        "price_brl": 7000,
-        "ram_gb": 48,
-        "storage_gb": 1024,
-        "gpu": null,
-        "location": null,
-        "condition": "Usado - Excelente",
-        "status": "active",
-        "first_seen": "2026-11-30",
-        "last_seen": "2026-12-02",
-        "notes": null,
-        "desc_checked": true,
-        "validation": {
-          "version": 2,
-          "state": "pending",
-          "checked_at": "2026-12-02T19:01:29.947Z",
-          "reasons": [
-            "Especificação não confirmada: GPU",
-            "CPU não confirmada no anúncio"
-          ],
-          "listing_price_brl": 7000,
-          "detail_price_brl": 7000,
-          "visible_price_brl": null,
-          "structured_price_brl": 7000,
-          "title_specs": {
-            "ram_gb": null,
-            "storage_gb": null,
-            "gpu": null
-          },
-          "description_specs": {
-            "ram_gb": 48,
-            "storage_gb": 1024,
-            "gpu": null
-          },
-          "cpu_confirmed": false,
-          "description_checked": true
-        },
-        "description_evidence": "onfigurações:Modelo: Dell Alienware m16 R1Processador: Intel Core i9-13900HXPlaca de vídeo: NVIDIA GeForce RTX 4060Memória RAM: 48 GB DDR5 5600 MHzArmazenamento: 2 SSDs NVMe de 1 TB cada (2 TB total)Tela: 16 polegadas IPSSistema: Windows*Esse já é o menor valor*",
-        "detail_title": "66821030",
-        "configuration_warnings": [],
-        "listing_observed_at": "2026-12-02T19:01:22.938Z",
-        "out_of_scope_at": null,
-        "price_history": [
-          {
-            "at": "2026-11-30T10:03:02.459Z",
-            "price_brl": 8000
-          },
-          {
-            "at": "2026-12-02T19:03:16.795Z",
-            "price_brl": 7000
-          }
-        ],
-        "price_tracking": false
       },
       {
         "id": "1556582862",
@@ -2680,13 +2340,13 @@
         "condition": "Usado - Excelente",
         "status": "active",
         "first_seen": "2026-11-28",
-        "last_seen": "2026-12-02",
+        "last_seen": "2026-12-03",
         "notes": null,
         "desc_checked": true,
         "validation": {
           "version": 2,
           "state": "validated",
-          "checked_at": "2026-12-02T10:01:19.684Z",
+          "checked_at": "2026-12-03T10:01:22.193Z",
           "reasons": [],
           "listing_price_brl": 7500,
           "detail_price_brl": 7500,
@@ -2708,7 +2368,7 @@
         "description_evidence": "Vendo notebook gamer Avell ION A65i, comprado em novembro/2025. Está em bom estado de conservação. Estou vendendo porque quase não uso.Vem com 32 GB de RAM e SSD de 1 TB, configuração acima da versão padrão do modelo.Configuração:? Processador Intel Core i9-13900HX (24 núcleos, até 5,4 GHz)? Placa de vídeo NVIDIA GeForce RTX 4060 8GB GDDR6? 32 GB de RAM DDR5 5600 MHz (2x16 GB, dual channel)? SSD NVMe de 1 TB? Tela de 16\" QHD+ (2560x1600), 165 Hz, 500 nits, 100% sRGB? Windows 11 Pro? Cor pretaRoda jogos pesados e programas profissionais como renderização 3D, edição de vídeo em 4K, AutoCAD e modelagem.Acompanha carregador original.",
         "detail_title": "Notebook Gamer Avell ION A65i i9 RTX 4060 32GB 1TB 165Hz",
         "configuration_warnings": [],
-        "listing_observed_at": "2026-12-02T19:01:22.938Z",
+        "listing_observed_at": "2026-12-03T10:01:15.065Z",
         "out_of_scope_at": null,
         "price_history": [
           {
@@ -2721,6 +2381,72 @@
           "sample": 0,
           "reason": "Sem três anúncios independentes recentes com família, CPU, GPU, RAM e condição semelhantes"
         },
+        "price_tracking": false
+      },
+      {
+        "id": "1554730951",
+        "url": "https://pa.olx.com.br/regiao-de-belem/informatica/notebooks/66821030-1554730951",
+        "title": "66821030",
+        "cpu_term": "13900hx",
+        "search_terms": [
+          "13900hx"
+        ],
+        "description_discovery": true,
+        "price_brl": 8000,
+        "ram_gb": 48,
+        "storage_gb": 1024,
+        "gpu": null,
+        "location": null,
+        "condition": "Usado - Excelente",
+        "status": "active",
+        "first_seen": "2026-11-30",
+        "last_seen": "2026-12-03",
+        "notes": null,
+        "desc_checked": true,
+        "validation": {
+          "version": 2,
+          "state": "pending",
+          "checked_at": "2026-12-03T10:01:34.577Z",
+          "reasons": [
+            "Especificação não confirmada: GPU",
+            "CPU não confirmada no anúncio"
+          ],
+          "listing_price_brl": 8000,
+          "detail_price_brl": 8000,
+          "visible_price_brl": null,
+          "structured_price_brl": 8000,
+          "title_specs": {
+            "ram_gb": null,
+            "storage_gb": null,
+            "gpu": null
+          },
+          "description_specs": {
+            "ram_gb": 48,
+            "storage_gb": 1024,
+            "gpu": null
+          },
+          "cpu_confirmed": false,
+          "description_checked": true
+        },
+        "description_evidence": "onfigurações:Modelo: Dell Alienware m16 R1Processador: Intel Core i9-13900HXPlaca de vídeo: NVIDIA GeForce RTX 4060Memória RAM: 48 GB DDR5 5600 MHzArmazenamento: 2 SSDs NVMe de 1 TB cada (2 TB total)Tela: 16 polegadas IPSSistema: Windows*Esse já é o menor valor*",
+        "detail_title": "66821030",
+        "configuration_warnings": [],
+        "listing_observed_at": "2026-12-03T10:01:15.065Z",
+        "out_of_scope_at": null,
+        "price_history": [
+          {
+            "at": "2026-11-30T10:03:02.459Z",
+            "price_brl": 8000
+          },
+          {
+            "at": "2026-12-02T19:03:16.795Z",
+            "price_brl": 7000
+          },
+          {
+            "at": "2026-12-03T10:02:39.304Z",
+            "price_brl": 8000
+          }
+        ],
         "price_tracking": false
       },
       {
@@ -2740,7 +2466,7 @@
         "condition": null,
         "status": "active",
         "first_seen": "2026-11-25",
-        "last_seen": "2026-12-02",
+        "last_seen": "2026-12-03",
         "notes": null,
         "desc_checked": false,
         "validation": {
@@ -2748,7 +2474,7 @@
           "state": "price_tracking",
           "description_checked": false
         },
-        "listing_observed_at": "2026-12-02T19:01:22.938Z",
+        "listing_observed_at": "2026-12-03T10:01:15.065Z",
         "out_of_scope_at": null,
         "price_history": [
           {
@@ -2782,7 +2508,7 @@
         "condition": null,
         "status": "active",
         "first_seen": "2026-11-20",
-        "last_seen": "2026-12-02",
+        "last_seen": "2026-12-03",
         "notes": null,
         "desc_checked": false,
         "validation": {
@@ -2790,7 +2516,7 @@
           "state": "price_tracking",
           "description_checked": false
         },
-        "listing_observed_at": "2026-12-02T19:01:22.938Z",
+        "listing_observed_at": "2026-12-03T10:01:15.065Z",
         "out_of_scope_at": null,
         "price_history": [
           {
@@ -2835,7 +2561,7 @@
         "condition": null,
         "status": "active",
         "first_seen": "2026-12-01",
-        "last_seen": "2026-12-02",
+        "last_seen": "2026-12-03",
         "notes": null,
         "desc_checked": false,
         "validation": {
@@ -2843,7 +2569,7 @@
           "state": "price_tracking",
           "description_checked": false
         },
-        "listing_observed_at": "2026-12-02T19:01:22.938Z",
+        "listing_observed_at": "2026-12-03T10:01:15.065Z",
         "out_of_scope_at": null,
         "price_history": [
           {
@@ -2851,6 +2577,67 @@
             "price_brl": 10000
           }
         ]
+      },
+      {
+        "id": "1555855903",
+        "url": "https://mg.olx.com.br/belo-horizonte-e-regiao/informatica/notebooks/notebook-gamer-avell-storm-550-i7-rtx-5050-16gb-512gb-preto-1555855903",
+        "title": "Notebook Gamer Avell Storm 550 I7 + Rtx 5050 +16gb + 512gb Preto",
+        "cpu_term": "family:avell-storm",
+        "search_terms": [
+          "family:avell-storm"
+        ],
+        "description_discovery": true,
+        "price_brl": 7500,
+        "ram_gb": 16,
+        "storage_gb": null,
+        "gpu": "RTX 5050",
+        "location": null,
+        "condition": "Usado - Excelente",
+        "status": "out_of_scope",
+        "first_seen": "2026-11-25",
+        "last_seen": "2026-12-03",
+        "notes": null,
+        "desc_checked": true,
+        "validation": {
+          "version": 2,
+          "state": "rejected",
+          "checked_at": "2026-12-03T10:02:03.006Z",
+          "reasons": [
+            "RAM abaixo do mínimo exigido",
+            "RAM abaixo do mínimo de 32 GB",
+            "CPU não confirmada no anúncio"
+          ],
+          "listing_price_brl": 7500,
+          "detail_price_brl": 7500,
+          "visible_price_brl": null,
+          "structured_price_brl": 7500,
+          "title_specs": {
+            "ram_gb": null,
+            "storage_gb": null,
+            "gpu": "RTX 5050"
+          },
+          "description_specs": {
+            "ram_gb": 16,
+            "storage_gb": null,
+            "gpu": "RTX 5050"
+          },
+          "cpu_confirmed": false,
+          "description_checked": true
+        },
+        "description_evidence": "Notebook em excelente estado, menos de 5 dias de uso em horas.- Possui nota fiscal original em meu nome - Possui caixa original - Funciona 100%- Nunca apresentou defeitos - Touchpad ainda com o plástico de fábrica pois sempre usei mouse - Basta comprar e usar Configurações - I7 14650HX (14º Gen)- RTX 5050- 16GB RAM DDR5- SSD NVME 512GB (possui mais um slot extra para expansão)- Tela QHD (2K) 180Hz 16 polegadas - Teclado RGB - Fonte original de 210W",
+        "detail_title": "Notebook Gamer Avell Storm 550 I7 + Rtx 5050 +16gb + 512gb Preto",
+        "configuration_warnings": [
+          "Armazenamento não informado"
+        ],
+        "listing_observed_at": "2026-12-02T19:02:33.707Z",
+        "out_of_scope_at": "2026-12-03T10:02:39.304Z",
+        "price_history": [
+          {
+            "at": "2026-11-25T19:03:06.654Z",
+            "price_brl": 7500
+          }
+        ],
+        "price_tracking": false
       },
       {
         "id": "1557958361",
@@ -2865,21 +2652,38 @@
         "price_tracking": false,
         "ram_gb": null,
         "storage_gb": null,
-        "gpu": null,
-        "location": "Contagem, Nossa Senhora da Conceição",
-        "condition": null,
+        "gpu": "RTX 3050",
+        "location": null,
+        "condition": "Usado - Excelente",
         "status": "active",
         "first_seen": "2026-12-02",
-        "last_seen": "2026-12-02",
+        "last_seen": "2026-12-03",
         "notes": null,
-        "desc_checked": false,
+        "desc_checked": true,
         "validation": {
           "version": 2,
           "state": "pending",
-          "checked_at": "2026-12-02T19:03:16.757Z",
+          "checked_at": "2026-12-03T10:02:14.950Z",
           "reasons": [
-            "Ficha aguardando leitura dentro dos limites da rodada"
-          ]
+            "Especificação não confirmada: RAM",
+            "CPU não confirmada no anúncio"
+          ],
+          "listing_price_brl": 4300,
+          "detail_price_brl": 4300,
+          "visible_price_brl": null,
+          "structured_price_brl": 4300,
+          "title_specs": {
+            "ram_gb": null,
+            "storage_gb": null,
+            "gpu": null
+          },
+          "description_specs": {
+            "ram_gb": null,
+            "storage_gb": null,
+            "gpu": "RTX 3050"
+          },
+          "cpu_confirmed": false,
+          "description_checked": true
         },
         "listing_observed_at": "2026-12-02T19:02:33.707Z",
         "out_of_scope_at": null,
@@ -2891,7 +2695,9 @@
         ],
         "configuration_warnings": [
           "Armazenamento não informado"
-        ]
+        ],
+        "description_evidence": "Intel core I7 13ª geraçãoNvidia Rtx 3050 de 6gbSsd nvme 512gb16gb de ramTela full HD de 165hzBaita máquina, roda tudo, no precinho para sair rápido!",
+        "detail_title": "Notebook gamer avell Storm"
       },
       {
         "id": "1552310451",
@@ -2903,23 +2709,41 @@
         ],
         "description_discovery": true,
         "price_brl": 4700,
-        "ram_gb": null,
+        "ram_gb": 16,
         "storage_gb": null,
-        "gpu": null,
-        "location": "Porto Alegre, Centro Histórico",
-        "condition": null,
-        "status": "active",
+        "gpu": "RTX 4050",
+        "location": null,
+        "condition": "Usado - Excelente",
+        "status": "out_of_scope",
         "first_seen": "2026-11-22",
-        "last_seen": "2026-12-02",
+        "last_seen": "2026-12-03",
         "notes": null,
-        "desc_checked": false,
+        "desc_checked": true,
         "validation": {
           "version": 2,
-          "state": "pending",
-          "checked_at": "2026-12-02T19:03:16.766Z",
+          "state": "rejected",
+          "checked_at": "2026-12-03T10:02:27.083Z",
           "reasons": [
-            "Ficha aguardando leitura dentro dos limites da rodada"
-          ]
+            "RAM abaixo do mínimo exigido",
+            "RAM abaixo do mínimo de 32 GB",
+            "CPU não confirmada no anúncio"
+          ],
+          "listing_price_brl": 4700,
+          "detail_price_brl": 4700,
+          "visible_price_brl": null,
+          "structured_price_brl": 4700,
+          "title_specs": {
+            "ram_gb": null,
+            "storage_gb": null,
+            "gpu": null
+          },
+          "description_specs": {
+            "ram_gb": 16,
+            "storage_gb": null,
+            "gpu": "RTX 4050"
+          },
+          "cpu_confirmed": false,
+          "description_checked": true
         },
         "description_evidence": "Vendo notebook Avell storm 450, está em excelente estado na garantia e com nota, usei por menos de um ano, consta com uma rtx 4050, Ryzen 5 7640hs e 16gb ram 5700mhz ddr5",
         "detail_title": "Notebook Avell storm 450",
@@ -2927,7 +2751,7 @@
           "Armazenamento não informado"
         ],
         "listing_observed_at": "2026-12-02T19:02:33.707Z",
-        "out_of_scope_at": null,
+        "out_of_scope_at": "2026-12-03T10:02:39.304Z",
         "price_history": [
           {
             "at": "2026-11-22T10:03:31.562Z",
@@ -2935,6 +2759,141 @@
           }
         ],
         "price_tracking": false
+      },
+      {
+        "id": "1557587750",
+        "url": "https://pa.olx.com.br/regiao-de-belem/informatica/notebooks/notebook-gamer-avell-storm-two-1557587750",
+        "title": "NOTEBOOK GAMER AVELL STORM TWO",
+        "cpu_term": "family:avell-storm",
+        "search_terms": [
+          "family:avell-storm"
+        ],
+        "description_discovery": true,
+        "price_brl": 5199,
+        "price_tracking": false,
+        "ram_gb": 16,
+        "storage_gb": null,
+        "gpu": "RTX 3060",
+        "location": null,
+        "condition": "Usado - Bom",
+        "status": "out_of_scope",
+        "first_seen": "2026-12-02",
+        "last_seen": "2026-12-03",
+        "notes": null,
+        "desc_checked": true,
+        "validation": {
+          "version": 2,
+          "state": "rejected",
+          "checked_at": "2026-12-03T10:02:39.300Z",
+          "reasons": [
+            "RAM abaixo do mínimo exigido",
+            "RAM abaixo do mínimo de 32 GB",
+            "CPU não confirmada no anúncio"
+          ],
+          "listing_price_brl": 5199,
+          "detail_price_brl": 5199,
+          "visible_price_brl": null,
+          "structured_price_brl": 5199,
+          "title_specs": {
+            "ram_gb": null,
+            "storage_gb": null,
+            "gpu": null
+          },
+          "description_specs": {
+            "ram_gb": 16,
+            "storage_gb": null,
+            "gpu": "RTX 3060"
+          },
+          "cpu_confirmed": false,
+          "description_checked": true
+        },
+        "listing_observed_at": "2026-12-02T19:02:33.707Z",
+        "out_of_scope_at": "2026-12-03T10:02:39.304Z",
+        "price_history": [
+          {
+            "at": "2026-12-02T19:03:16.795Z",
+            "price_brl": 5199
+          }
+        ],
+        "configuration_warnings": [
+          "Armazenamento não informado"
+        ],
+        "description_evidence": "? AVELL STORM TWO | RTX 3060 | i7-12700H | TELA 17,3? QHD 165HzR$ 5.199 Estou vendendo meu Avell Storm Two, notebook gamer premium, excelente tanto para jogos quanto para trabalhos com arquitetura, engenharia, fotografia, audiovisual, edição de vídeos e renderização.É uma máquina de que gosto muito, principalmente pela construção, pelo desempenho e pela tela GIGANTE de 17,3 polegadas Quad HD, 165 Hz e 100% sRGB, com excelente definição e fidelidade de cores.? CONFIGURAÇÕES* Processador: Intel Core i7-12700H, 14 núcleos e 20 threads.* Placa de vídeo: RTX 3060 6 GB, versão de alto desempenho, com DLSS e Ray Tracing.* RAM: 16 GB DDR5 4800 MHz.* Armazenamento: SSD NVMe 480 GB.* Tela: 17,3? QHD (2560×1440), 165 Hz, 100% sRGB.* Sistema: Windows 11.? DIFERENCIAIS PREMIUM? MUX Switch: permite utilizar a RTX diretamente na tela, melhorando o desempenho gráfico.? Watercooler Ready: circuito interno de refrigeração líquida com conexões traseiras para o Avell Ice Mod (acessório opcional, não incluso).? Construção premium: tampa em alumínio e acabamento interno emborrachado.? Touchpad de vidro enorme, com excelente sensibilidade e possibilidade de desativar apenas a metade direita.? Windows Hello: webcam Full HD com sensores infravermelhos e reconhecimento facial, semelhante ao Face ID do iPhone, para desbloqueio e autenticação em serviços compatíveis.? Thunderbolt 4, leitor de cartão SD, HDMI, Ethernet, Wi-Fi 6 e teclado RGB ABNT2.? CONSERVAÇÃO E HISTÓRICONotebook em pleno funcionamento, com apenas um detalhe estético no canto traseiro esquerdo.Aconteceu logo no primeiro dia: ainda não tinha uma mochila própria e utilizei uma antiga que tinha em casa para sair ao trabalho. Quando coloquei nas costas, a alça arrebentou e a mochila caiu, causando um pequeno amassado na tampa e quebrando parte do acabamento plástico próximo ao LED esquerdo.Felizmente, não houve problemas funcionais percebidos, e continuei utilizando o notebook normalmente durante todo esse tempo. O detalhe está fotografado.A fonte original também passou por um reparo na solda do cabo, que apresentava mau contato. Preferi consertá-la a substituí-la por uma genérica. Desde então, funciona normalmente.? PREÇO E MOTIVO DA VENDAO notebook custava originalmente R$ 11.900,00. Paguei R$ 10.710,00, com 10% de desconto à vista, conforme nota fiscal.Estou pedindo R$ 5.199,00 valor que já considera a depreciação e o detalhe estético informado.Motivo da venda: fiz um upgrade para um notebook mais recente e de categoria superior (high-end).? Belém/PA ? disponível para avaliação e teste presencial.? Acompanha fonte original.",
+        "detail_title": "NOTEBOOK GAMER AVELL STORM TWO"
+      },
+      {
+        "id": "1556703891",
+        "url": "https://df.olx.com.br/distrito-federal-e-regiao/informatica/notebooks/notebook-acer-predator-i7-14700hx-rtx-4070-8gb-1556703891",
+        "title": "NOTEBOOK ACER PREDATOR-I7-14700HX-RTX 4070 8GB",
+        "cpu_term": "14700hx",
+        "search_terms": [
+          "14700hx"
+        ],
+        "description_discovery": false,
+        "price_brl": 8399,
+        "ram_gb": null,
+        "storage_gb": null,
+        "gpu": "RTX 4070",
+        "location": "Brasília, Taguatinga Sul (Taguatinga)",
+        "condition": null,
+        "status": "not_seen",
+        "first_seen": "2026-11-28",
+        "last_seen": "2026-12-02",
+        "notes": null,
+        "desc_checked": false,
+        "validation": {
+          "version": 2,
+          "state": "price_tracking",
+          "description_checked": false
+        },
+        "listing_observed_at": "2026-12-02T19:00:23.176Z",
+        "out_of_scope_at": null,
+        "price_history": [
+          {
+            "at": "2026-11-28T10:02:49.170Z",
+            "price_brl": 8399
+          }
+        ],
+        "configuration_warnings": [],
+        "description_evidence": "-NOTEBOOK ACER PREDATOR HELIOS NEO 16-Processador I7-14700HX. Até 5.5Ghz 20 Núcleos 28Threads 30MB cache -Memória Ram DDR5 16GB 5600Mhz -SSD 512GB NVME Gen 4 -Tela 2K 16 IPS Full HD 240HZ. 2560x1600 antirreflexo 100% RGB ,brilho 500nits -Placa de Video dedicada NVIDIA GEFORCE RTX 4070 8GB GDDR6 G-Sync -Wi-Fi 6 ax -Bluetooth 5.3-Teclado dedicado Retroiluminado RGB. (várias cores)-Conexões 2 x USB-Tipo-C Thunderbolt 4, 3x USB 3.1,HDMI,1 x RJ-45,Fone e microfone,leitor de cartão -Windows 11 Pro -Office -Garantia 3 Meses -Recibo eletrônico/NF -Bateria 5850 Mha/90wh -Carregador original 330WNotebook com ótimo desempenho,em perfeito estado de funcionamento e conservaçao Valor R$ 8.399.00 $ JÁ ESTÁ NO MENOR VALOR !!! Parcelo cartão até em 18x(consultar taxas)Dependendo do local entrego !!!",
+        "detail_title": "NOTEBOOK ACER PREDATOR-I7-14700HX-RTX 4070 8GB",
+        "price_tracking": true
+      },
+      {
+        "id": "1557319246",
+        "url": "https://am.olx.com.br/regiao-de-manaus/informatica/notebooks/notebook-gamer-acer-predator-helios-neo-16-i7-14700hx-rtx-4070-32gb-ram-512gb-nvme-m3-1557319246",
+        "title": "Notebook Gamer Acer Predator Helios Neo 16 i7-14700HX RTX 4070 32Gb RAM 512gb NVMe M3",
+        "cpu_term": "14700hx",
+        "search_terms": [
+          "14700hx"
+        ],
+        "description_discovery": false,
+        "price_brl": 8400,
+        "ram_gb": 32,
+        "storage_gb": 512,
+        "gpu": "RTX 4070",
+        "location": "Manaus, Ponta Negra",
+        "condition": null,
+        "status": "not_seen",
+        "first_seen": "2026-12-01",
+        "last_seen": "2026-12-02",
+        "notes": null,
+        "desc_checked": false,
+        "validation": {
+          "version": 2,
+          "state": "price_tracking",
+          "description_checked": false
+        },
+        "listing_observed_at": "2026-12-02T19:00:23.176Z",
+        "out_of_scope_at": null,
+        "price_history": [
+          {
+            "at": "2026-12-01T10:58:22.258Z",
+            "price_brl": 8400
+          }
+        ],
+        "configuration_warnings": [],
+        "price_tracking": true
       },
       {
         "id": "1553078939",
@@ -2994,47 +2953,6 @@
             "at": "2026-11-22T10:03:31.562Z",
             "price_brl": 5000
           }
-        ]
-      },
-      {
-        "id": "1557587750",
-        "url": "https://pa.olx.com.br/regiao-de-belem/informatica/notebooks/notebook-gamer-avell-storm-two-1557587750",
-        "title": "NOTEBOOK GAMER AVELL STORM TWO",
-        "cpu_term": "family:avell-storm",
-        "search_terms": [
-          "family:avell-storm"
-        ],
-        "description_discovery": true,
-        "price_brl": 5199,
-        "price_tracking": false,
-        "ram_gb": null,
-        "storage_gb": null,
-        "gpu": null,
-        "location": "Belém, Castanheira",
-        "condition": null,
-        "status": "active",
-        "first_seen": "2026-12-02",
-        "last_seen": "2026-12-02",
-        "notes": null,
-        "desc_checked": false,
-        "validation": {
-          "version": 2,
-          "state": "pending",
-          "checked_at": "2026-12-02T19:03:16.774Z",
-          "reasons": [
-            "Ficha aguardando leitura dentro dos limites da rodada"
-          ]
-        },
-        "listing_observed_at": "2026-12-02T19:02:33.707Z",
-        "out_of_scope_at": null,
-        "price_history": [
-          {
-            "at": "2026-12-02T19:03:16.795Z",
-            "price_brl": 5199
-          }
-        ],
-        "configuration_warnings": [
-          "Armazenamento não informado"
         ]
       },
       {
@@ -3283,49 +3201,6 @@
         "price_tracking": false
       },
       {
-        "id": "1555855903",
-        "url": "https://mg.olx.com.br/belo-horizonte-e-regiao/informatica/notebooks/notebook-gamer-avell-storm-550-i7-rtx-5050-16gb-512gb-preto-1555855903",
-        "title": "Notebook Gamer Avell Storm 550 I7 + Rtx 5050 +16gb + 512gb Preto",
-        "cpu_term": "family:avell-storm",
-        "search_terms": [
-          "family:avell-storm"
-        ],
-        "description_discovery": true,
-        "price_brl": 7500,
-        "ram_gb": null,
-        "storage_gb": null,
-        "gpu": "RTX 5050",
-        "location": "Lagoa Santa, Condados da Lagoa",
-        "condition": null,
-        "status": "active",
-        "first_seen": "2026-11-25",
-        "last_seen": "2026-12-02",
-        "notes": null,
-        "desc_checked": false,
-        "validation": {
-          "version": 2,
-          "state": "pending",
-          "checked_at": "2026-12-02T19:03:16.750Z",
-          "reasons": [
-            "Ficha aguardando leitura dentro dos limites da rodada"
-          ]
-        },
-        "description_evidence": "Notebook em excelente estado, menos de 5 dias de uso em horas.- Possui nota fiscal original em meu nome - Possui caixa original - Funciona 100%- Nunca apresentou defeitos - Touchpad ainda com o plástico de fábrica pois sempre usei mouse - Basta comprar e usar Configurações - I7 14650HX (14º Gen)- RTX 5050- 16GB RAM DDR5- SSD NVME 512GB (possui mais um slot extra para expansão)- Tela QHD (2K) 180Hz 16 polegadas - Teclado RGB - Fonte original de 210W",
-        "detail_title": "Notebook Gamer Avell Storm 550 I7 + Rtx 5050 +16gb + 512gb Preto",
-        "configuration_warnings": [
-          "Armazenamento não informado"
-        ],
-        "listing_observed_at": "2026-12-02T19:02:33.707Z",
-        "out_of_scope_at": null,
-        "price_history": [
-          {
-            "at": "2026-11-25T19:03:06.654Z",
-            "price_brl": 7500
-          }
-        ],
-        "price_tracking": false
-      },
-      {
         "id": "1556447430",
         "url": "https://df.olx.com.br/distrito-federal-e-regiao/informatica/notebooks/avell-storm-two-1556447430",
         "title": "Avell Storm two",
@@ -3511,54 +3386,6 @@
         "listing_observed_on": "2026-11-14",
         "listing_observed_at": "2026-12-02T10:01:39.638Z",
         "price_tracking": false
-      },
-      {
-        "id": "1467638741",
-        "url": "https://ce.olx.com.br/fortaleza-e-regiao/informatica/notebooks/notebook-gamer-predator-helios-neo-phn16-72-74vx-intel-core-i7-14700hx-de-14-geracao-1467638741",
-        "title": "Notebook Gamer Predator Helios Neo / Phn16-72-74vx /  Intel® Core I7-14700hx De 14ªgeração",
-        "cpu_term": "14700hx",
-        "price_brl": 10000,
-        "ram_gb": null,
-        "storage_gb": null,
-        "gpu": null,
-        "location": "Fortaleza, Jacarecanga",
-        "condition": null,
-        "status": "not_seen",
-        "first_seen": "2026-06-27",
-        "last_seen": "2026-12-01",
-        "notes": null,
-        "desc_checked": false,
-        "out_of_scope_at": null,
-        "price_history": [
-          {
-            "at": "2026-06-27T12:00:00.000Z",
-            "price_brl": 10000
-          },
-          {
-            "at": "2026-08-11T12:00:00.000Z",
-            "price_brl": 9000
-          },
-          {
-            "at": "2026-11-02T10:03:57.107Z",
-            "price_brl": 10000
-          }
-        ],
-        "search_terms": [
-          "14700hx"
-        ],
-        "description_discovery": false,
-        "validation": {
-          "version": 2,
-          "state": "price_tracking",
-          "description_checked": false
-        },
-        "configuration_warnings": [
-          "Armazenamento não informado"
-        ],
-        "description_evidence": "Domine seus jogos com o Notebook Gamer Predator Helios Neo! Equipado com processador Intel Core i7 de 14ª geração, tela imersiva e design arrojado. Desempenho e estilo que elevam sua experiência gamer a outro nível! configuração:Notebook Gamer Predator Helios NeoPhn16-72-74vxIntel® Core I7-14700hx De 14ªgeração16gb512ssdWindows 11 HomeNvidia Geforce Rtx 4070 Gddr6Tela 16",
-        "detail_title": "Notebook Gamer Predator Helios Neo / Phn16-72-74vx /  Intel® Core I7-14700hx De 14ªgeração",
-        "listing_observed_at": "2026-12-01T19:00:23.972Z",
-        "price_tracking": true
       },
       {
         "id": "1553081259",
@@ -18506,43 +18333,32 @@
   },
   "blocked_until": null,
   "description_discovery": {
-    "extra_details": 6,
-    "total_details": 7,
-    "detail_ms": 7422,
+    "extra_details": 2,
+    "total_details": 2,
+    "detail_ms": 2162,
     "recovered_validated": 1,
-    "cache_hits": 0,
+    "cache_hits": 2,
     "by_term": {
-      "13900hx": 2,
-      "family:avell-storm": 4
+      "14700hx": 1,
+      "13900hx": 1
     },
     "detail_yield": {
       "14700hx": {
         "reads": 1,
         "validated_offers": 0,
         "read_keys": [
-          "1557001900"
+          "1550208088"
         ]
       },
       "13900hx": {
-        "reads": 2,
+        "reads": 1,
         "validated_offers": 1,
         "read_keys": [
-          "1556582862",
-          "1554730951"
-        ]
-      },
-      "family:avell-storm": {
-        "reads": 4,
-        "validated_offers": 0,
-        "read_keys": [
-          "1555855903",
-          "1557958361",
-          "1552310451",
-          "1557587750"
+          "1558121876"
         ]
       }
     },
-    "new_details": 7,
+    "new_details": 2,
     "total_detail_limit": 12,
     "queued_candidates": 31,
     "retry_waiting": 0,
@@ -18556,12 +18372,13 @@
   },
   "query_yield": {
     "14700hx": {
-      "returned": 9,
+      "returned": 10,
       "validated": 0,
       "query": "14700hx",
-      "unique_eligible_candidates": 2,
+      "unique_eligible_candidates": 3,
       "eligible_candidate_ids": [
         "1557001900",
+        "1550208088",
         "1522889893"
       ],
       "pending": 1,
@@ -18639,21 +18456,22 @@
       "validated_offers_per_read": null
     },
     "13900hx": {
-      "returned": 5,
-      "validated": 1,
+      "returned": 6,
+      "validated": 2,
       "query": "13900hx",
-      "unique_eligible_candidates": 2,
+      "unique_eligible_candidates": 3,
       "eligible_candidate_ids": [
+        "1558121876",
         "1556582862",
         "1554730951"
       ],
       "pending": 1,
-      "detail_reads": 2,
+      "detail_reads": 1,
       "limited": false,
       "listing_incomplete": false,
       "listing_limit": 36,
       "details_pending": 0,
-      "total_results": 17,
+      "total_results": 18,
       "details_pending_offers": 0,
       "details_pending_tracking": 0,
       "tracking_candidates": 3,
@@ -18663,21 +18481,99 @@
       },
       "excluded_from_detail_queue": [],
       "recommendations_ignored": 0,
-      "detail_read_attempts": 2,
+      "detail_read_attempts": 1,
       "validated_offers_from_reads": 1,
-      "validated_offers_per_read": 0.5
+      "validated_offers_per_read": 1
     },
-    "family:avell-a65": {
+    "285hx": {
       "returned": 0,
       "validated": 0,
-      "query": "avell a65",
+      "query": "285hx",
       "unique_eligible_candidates": 0,
       "eligible_candidate_ids": [],
       "pending": 0,
       "detail_reads": 0,
       "limited": false,
       "listing_incomplete": false,
+      "listing_limit": 12,
+      "details_pending": 0,
+      "total_results": 3,
+      "details_pending_offers": 0,
+      "details_pending_tracking": 0,
+      "tracking_candidates": 0,
+      "pending_detail_keys": {
+        "offers": [],
+        "tracking": []
+      },
+      "excluded_from_detail_queue": [],
+      "recommendations_ignored": 0,
+      "detail_read_attempts": 0,
+      "validated_offers_from_reads": 0,
+      "validated_offers_per_read": null
+    },
+    "275hx": {
+      "returned": 0,
+      "validated": 0,
+      "query": "275hx",
+      "unique_eligible_candidates": 0,
+      "eligible_candidate_ids": [],
+      "pending": 0,
+      "detail_reads": 0,
+      "limited": true,
+      "listing_incomplete": true,
       "listing_limit": 60,
+      "details_pending": 0,
+      "total_results": 60,
+      "details_pending_offers": 0,
+      "details_pending_tracking": 0,
+      "tracking_candidates": 0,
+      "pending_detail_keys": {
+        "offers": [],
+        "tracking": []
+      },
+      "excluded_from_detail_queue": [],
+      "recommendations_ignored": 0,
+      "detail_read_attempts": 0,
+      "validated_offers_from_reads": 0,
+      "validated_offers_per_read": null
+    },
+    "7945hx": {
+      "returned": 0,
+      "validated": 0,
+      "query": "7945hx",
+      "unique_eligible_candidates": 0,
+      "eligible_candidate_ids": [],
+      "pending": 0,
+      "detail_reads": 0,
+      "limited": false,
+      "listing_incomplete": false,
+      "listing_limit": 12,
+      "details_pending": 0,
+      "total_results": 1,
+      "details_pending_offers": 0,
+      "details_pending_tracking": 0,
+      "tracking_candidates": 0,
+      "pending_detail_keys": {
+        "offers": [],
+        "tracking": []
+      },
+      "excluded_from_detail_queue": [],
+      "recommendations_ignored": 0,
+      "detail_read_attempts": 0,
+      "validated_offers_from_reads": 0,
+      "validated_offers_per_read": null
+    },
+    "7945hx3d": {
+      "returned": 0,
+      "validated": 0,
+      "query": "7945hx3d",
+      "unique_eligible_candidates": 0,
+      "eligible_candidate_ids": [],
+      "pending": 0,
+      "detail_reads": 0,
+      "limited": false,
+      "listing_incomplete": false,
+      "listing_limit": 12,
       "details_pending": 0,
       "total_results": 0,
       "details_pending_offers": 0,
@@ -18688,7 +18584,7 @@
         "tracking": []
       },
       "excluded_from_detail_queue": [],
-      "recommendations_ignored": 40,
+      "recommendations_ignored": 39,
       "detail_read_attempts": 0,
       "validated_offers_from_reads": 0,
       "validated_offers_per_read": null
