@@ -1,7 +1,30 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T19:03:17.695Z",
+  "updated_at": "2026-12-03T10:02:39.956Z",
   "runs": [
+    {
+      "run_id": "2026-12-03T10-02-39-304Z",
+      "committed_at": "2026-12-03T10:02:39.371Z",
+      "completed_at": "2026-12-03T10:02:39.304Z",
+      "outcome": "partial",
+      "partial": true,
+      "duration_ms": 143599,
+      "item_count": 434,
+      "quarantined_item_count": 0,
+      "metadata": {
+        "source": "olx-notebooks",
+        "transport": "cdp",
+        "collection_started_at": "2026-12-03T10:00:15.705Z",
+        "collected_count": 25,
+        "failed_term_count": 1,
+        "successful_term_count": 4,
+        "in_progress": false,
+        "validated_count": 1,
+        "pending_count": 4,
+        "rejected_count": 4,
+        "quarantined_item_count": 0
+      }
+    },
     {
       "run_id": "2026-12-02T19-03-16-795Z",
       "committed_at": "2026-12-02T19:03:16.909Z",
@@ -10,7 +33,6 @@
       "partial": true,
       "duration_ms": 180262,
       "item_count": 434,
-      "quarantined_item_count": 0,
       "metadata": {
         "source": "olx-notebooks",
         "transport": "cdp",
@@ -2603,25 +2625,6 @@
         "failed_term_count": 0,
         "successful_term_count": 22,
         "in_progress": false,
-        "quarantined_item_count": 0
-      }
-    },
-    {
-      "run_id": "2026-10-07T19-02-58-444Z",
-      "committed_at": "2026-10-07T19:02:58.538Z",
-      "completed_at": "2026-10-07T19:02:58.538Z",
-      "outcome": "partial",
-      "partial": true,
-      "duration_ms": 154922,
-      "item_count": 274,
-      "metadata": {
-        "source": "olx-notebooks",
-        "transport": "cdp",
-        "collection_started_at": "2026-10-07T19:00:23.616Z",
-        "collected_count": 45,
-        "failed_term_count": 0,
-        "successful_term_count": 15,
-        "in_progress": true,
         "quarantined_item_count": 0
       }
     }

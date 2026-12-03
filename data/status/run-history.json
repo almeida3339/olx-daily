@@ -1,7 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T19:05:11.321Z",
+  "updated_at": "2026-12-03T10:03:31.143Z",
   "runs": [
+    {
+      "run_id": "c6dfcabd-1548-4852-bae6-4c4846107028",
+      "completed_at": "2026-12-03T10:03:31.141Z",
+      "outcome": "partial",
+      "partial": true,
+      "duration_ms": 202684,
+      "item_count": 0,
+      "quarantined_item_count": 0,
+      "metadata": {
+        "source": "local",
+        "monitor_errors": 0,
+        "monitor_failures": [],
+        "pending_notifications": 0
+      }
+    },
     {
       "run_id": "a4138c83-0c32-40c6-9aee-1c1c09c454ec",
       "completed_at": "2026-12-02T19:05:11.318Z",
@@ -1876,24 +1891,6 @@
         "monitor_failures": [
           "Dockstations: Saiu com código 1: Aviso: termo \"WD22TB4\" em https://www.olx.com.br/brasil falhou — OLX não expôs cards nem uma mensagem de busca vazia",
           "Lifefactory: Saiu com código 1: Aviso: termo \"lifefactory\" em https://www.olx.com.br/brasil falhou — OLX não expôs cards nem uma mensagem de busca vazia",
-          "Google Pixel Watch 4: Saiu com código 1: Aviso: coleta OLX falhou — Cloudflare: OLX em pausa até 2026-10-09T13:09:26.378Z; abra o perfil com --visible para recuperação manual."
-        ],
-        "pending_notifications": 0
-      }
-    },
-    {
-      "run_id": "1fb26027-6d4a-48b1-bd22-ea785ec405bf",
-      "completed_at": "2026-10-08T19:59:07.188Z",
-      "outcome": "failed",
-      "partial": true,
-      "duration_ms": 3539728,
-      "item_count": 1,
-      "quarantined_item_count": 0,
-      "metadata": {
-        "source": "local",
-        "monitor_errors": 2,
-        "monitor_failures": [
-          "OLX: Saiu com código 1: Aviso: termo \"7845hx\" falhou (timeout CDP em Page.navigate) — pulando para o próximo.\n  Aviso: termo \"8840hx\" falhou (timeout CDP em Page.navigate) — pulando para o próximo.\n  Aviso: termo \"aimax390\" falhou (timeout CDP em Page.navigate) — pulando para o próximo.\n  Aviso: termo \"14700hx\" falhou (timeout CDP em Page.navigate) — pulando para o próximo.\n  Aviso: termo \"hx470\" falhou (timeout CDP em Page.navigate) — pulando para o próximo.\n  Aviso: termo \"12900hx\" falhou (timeout CDP em Page.navigate) — pulando para o próximo.\n  Aviso: termo \"12800hx\" falhou (timeout CDP em Page.navigate) — pulando para o próximo.\nColeta OLX parcial: 7 falha(s). Dados coletados e anúncios dos termos sem cobertura foram preservados.\nMonitor OLX falhou com exit code 1.\r\nNo C:\\Users\\docra\\downloads\\olx-daily\\scripts\\run-olx-monitor.ps1:84 caractere:5\r\n+     throw \"Monitor OLX falhou com exit code $LASTEXITCODE.\"\r\n+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\r\n    + Category…",
           "Google Pixel Watch 4: Saiu com código 1: Aviso: coleta OLX falhou — Cloudflare: OLX em pausa até 2026-10-09T13:09:26.378Z; abra o perfil com --visible para recuperação manual."
         ],
         "pending_notifications": 0
