@@ -1,7 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T10:03:31.143Z",
+  "updated_at": "2026-12-03T11:01:33.356Z",
   "runs": [
+    {
+      "run_id": "bd8dec2a-1bef-48a0-86a6-45409447db72",
+      "completed_at": "2026-12-03T11:01:33.355Z",
+      "outcome": "partial",
+      "partial": true,
+      "duration_ms": 10169,
+      "item_count": 0,
+      "quarantined_item_count": 0,
+      "metadata": {
+        "source": "ci",
+        "monitor_errors": 0,
+        "monitor_failures": [],
+        "pending_notifications": 0
+      }
+    },
     {
       "run_id": "c6dfcabd-1548-4852-bae6-4c4846107028",
       "completed_at": "2026-12-03T10:03:31.141Z",
@@ -1873,25 +1888,6 @@
         "monitor_errors": 1,
         "monitor_failures": [
           "Google Pixel Watch 4: Saiu com código 1: Aviso: termo \"pixel watch 4\" em https://www.olx.com.br/brasil falhou — Cloudflare recusou o acesso à OLX; não há verificação interativa (Ray ID: a47fa3a48cddf1d6).\nOLX bloqueada; demais consultas da fonte interrompidas e anúncios anteriores preservados."
-        ],
-        "pending_notifications": 0
-      }
-    },
-    {
-      "run_id": "4dfba284-8808-4025-a722-e868f899b551",
-      "completed_at": "2026-10-09T10:06:51.758Z",
-      "outcome": "failed",
-      "partial": true,
-      "duration_ms": 404679,
-      "item_count": 1,
-      "quarantined_item_count": 0,
-      "metadata": {
-        "source": "local",
-        "monitor_errors": 3,
-        "monitor_failures": [
-          "Dockstations: Saiu com código 1: Aviso: termo \"WD22TB4\" em https://www.olx.com.br/brasil falhou — OLX não expôs cards nem uma mensagem de busca vazia",
-          "Lifefactory: Saiu com código 1: Aviso: termo \"lifefactory\" em https://www.olx.com.br/brasil falhou — OLX não expôs cards nem uma mensagem de busca vazia",
-          "Google Pixel Watch 4: Saiu com código 1: Aviso: coleta OLX falhou — Cloudflare: OLX em pausa até 2026-10-09T13:09:26.378Z; abra o perfil com --visible para recuperação manual."
         ],
         "pending_notifications": 0
       }
