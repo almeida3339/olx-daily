@@ -1,7 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T11:02:24.296Z",
+  "updated_at": "2026-12-04T19:02:05.523Z",
   "runs": [
+    {
+      "run_id": "5cf4f549-5ad3-4c5f-8170-75d25f0df1f1",
+      "completed_at": "2026-12-04T19:02:05.522Z",
+      "outcome": "partial",
+      "partial": true,
+      "duration_ms": 7658,
+      "item_count": 0,
+      "quarantined_item_count": 0,
+      "metadata": {
+        "source": "ci",
+        "monitor_errors": 0,
+        "monitor_failures": [],
+        "pending_notifications": 0
+      }
+    },
     {
       "run_id": "0254c94f-7327-4e27-81fa-8f2cc861e2fb",
       "completed_at": "2026-12-04T11:02:24.295Z",
@@ -1865,24 +1880,6 @@
           "Dockstations: Saiu com código 1: Aviso: termo \"WD22TB4\" em https://www.olx.com.br/brasil falhou — OLX não expôs cards nem uma mensagem de busca vazia",
           "Google Pixel Watch 4: Saiu com código 1: Aviso: termo \"pixel watch 4\" em https://www.olx.com.br/brasil falhou — Cloudflare recusou o acesso à OLX; não há verificação interativa (Ray ID: a48d25197f8124cd).\nOLX bloqueada; demais consultas da fonte interrompidas e anúncios anteriores preservados.",
           "Google Pixel Watch 5: Saiu com código 1: Aviso: termo \"pixel watch 5\" em https://www.olx.com.br/brasil falhou — OLX não expôs cards nem uma mensagem de busca vazia"
-        ],
-        "pending_notifications": 0
-      }
-    },
-    {
-      "run_id": "97d4514e-c32e-49fd-a841-94227c10e3f4",
-      "completed_at": "2026-10-10T19:05:44.073Z",
-      "outcome": "failed",
-      "partial": true,
-      "duration_ms": 336114,
-      "item_count": 0,
-      "quarantined_item_count": 0,
-      "metadata": {
-        "source": "local",
-        "monitor_errors": 2,
-        "monitor_failures": [
-          "Google Pixel Watch 4: Saiu com código 1: Aviso: coleta OLX falhou — Cloudflare: OLX em pausa até 2026-10-10T19:02:22.635Z; abra o perfil com --visible para recuperação manual.",
-          "Monitores OLED: Saiu com código 1: Aviso: termo \"aw2725df\" em https://www.olx.com.br/brasil falhou — OLX não expôs cards nem uma mensagem de busca vazia"
         ],
         "pending_notifications": 0
       }
