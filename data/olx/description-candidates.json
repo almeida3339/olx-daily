@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "selection_policy_version": 3,
-  "round": "2026-12-04T10:00:21.364Z",
+  "round": "2026-12-04T19:00:14.613Z",
   "queue": [
     {
       "key": "1555994495",
@@ -184,7 +184,7 @@
         "14900hx"
       ],
       "first_observed_at": "2026-11-23T19:00:50.130Z",
-      "last_observed_at": "2026-12-04T10:00:58.160Z",
+      "last_observed_at": "2026-12-04T19:00:53.694Z",
       "last_detail_attempt_at": "2026-11-23T19:00:56.102Z",
       "detail_attempts": 1,
       "last_reasons": [
@@ -532,36 +532,6 @@
       "retry_kind": "missing_configuration"
     },
     {
-      "key": "1554730951",
-      "card": {
-        "title": "66821030",
-        "url": "https://pa.olx.com.br/regiao-de-belem/informatica/notebooks/66821030-1554730951",
-        "price_brl": 8000,
-        "location": "Belém, Parque Guajará (Icoaraci)",
-        "text": "",
-        "ram_gb": null,
-        "storage_gb": null,
-        "cpu_term": "13900hx"
-      },
-      "terms": [
-        "13900hx"
-      ],
-      "first_observed_at": "2026-11-30T10:01:20.509Z",
-      "last_observed_at": "2026-12-04T10:01:14.962Z",
-      "detail_attempts": 1,
-      "last_detail_attempt_at": "2026-12-03T10:01:34.578Z",
-      "last_reasons": [
-        "Especificação não confirmada: GPU",
-        "CPU não confirmada no anúncio"
-      ],
-      "last_evidence": {
-        "cpu_confirmed": false,
-        "ram_gb": 48,
-        "gpu": null
-      },
-      "retry_kind": "missing_configuration"
-    },
-    {
       "key": "1531177640",
       "card": {
         "title": "Notebook Gamer - Avell A65 ion",
@@ -670,7 +640,7 @@
         "family:helios-neo-16"
       ],
       "first_observed_at": "2026-11-19T10:00:21.736Z",
-      "last_observed_at": "2026-12-04T10:00:27.669Z",
+      "last_observed_at": "2026-12-04T19:00:20.500Z",
       "last_detail_attempt_at": "2026-11-19T10:00:40.504Z",
       "detail_attempts": 1,
       "last_reasons": [
@@ -905,304 +875,6 @@
     }
   ],
   "cache": [
-    {
-      "key": "1554978153",
-      "title": "NOTEBOOK ACER PREDATOR-I7-14700HX-RTX 4070 8GB-TELA 16 240HZ",
-      "price_brl": 8299,
-      "card_fingerprint": "[\"NOTEBOOK ACER PREDATOR-I7-14700HX-RTX 4070 8GB-TELA 16 240HZ\",8299,[\"14700hx\"],null,\"RTX 4070\"]",
-      "checked_at": "2026-12-01T10:54:09.875Z",
-      "item": {
-        "id": "1554978153",
-        "url": "https://df.olx.com.br/distrito-federal-e-regiao/informatica/notebooks/notebook-acer-predator-i7-14700hx-rtx-4070-8gb-tela-16-240hz-1554978153",
-        "title": "NOTEBOOK ACER PREDATOR-I7-14700HX-RTX 4070 8GB-TELA 16 240HZ",
-        "cpu_term": "14700hx",
-        "search_terms": [
-          "14700hx"
-        ],
-        "description_discovery": false,
-        "price_brl": 8299,
-        "ram_gb": null,
-        "storage_gb": null,
-        "gpu": "RTX 4070",
-        "location": null,
-        "condition": null,
-        "status": "active",
-        "first_seen": null,
-        "last_seen": null,
-        "notes": null,
-        "desc_checked": false,
-        "validation": {
-          "version": 2,
-          "state": "pending",
-          "checked_at": "2026-12-01T10:54:09.872Z",
-          "reasons": [
-            "Anúncio indisponível na página de detalhe",
-            "Descrição do anúncio não localizada",
-            "Preço integral do anúncio não localizado",
-            "Especificação não confirmada: RAM",
-            "CPU não confirmada no anúncio"
-          ],
-          "listing_price_brl": 8299,
-          "detail_price_brl": null,
-          "visible_price_brl": null,
-          "structured_price_brl": null,
-          "title_specs": {
-            "ram_gb": null,
-            "storage_gb": null,
-            "gpu": "RTX 4070"
-          },
-          "description_specs": {
-            "ram_gb": null,
-            "storage_gb": null,
-            "gpu": null
-          },
-          "cpu_confirmed": false,
-          "description_checked": false,
-          "detail_diagnostic": {
-            "state": "unavailable",
-            "http_status": 410,
-            "document_state": "loading",
-            "description_found": false,
-            "price_found": false,
-            "structured_product_found": false,
-            "description_source": null,
-            "same_ad": true,
-            "body_length": 0,
-            "wait_ms": 29,
-            "samples": 1
-          }
-        },
-        "description_evidence": "",
-        "detail_title": "",
-        "configuration_warnings": [
-          "Armazenamento não informado"
-        ]
-      },
-      "unavailable_round": "2026-12-01T10:53:57.189Z"
-    },
-    {
-      "key": "1542003264",
-      "title": "Laptop Predator Helios Neo intel® core i9-14900hx com rtx4070",
-      "price_brl": 9400,
-      "card_fingerprint": "[\"Laptop Predator Helios Neo intel® core i9-14900hx com rtx4070\",9400,[\"14900hx\"],null,\"RTX 4070\"]",
-      "checked_at": "2026-12-01T10:55:53.915Z",
-      "item": {
-        "id": "1542003264",
-        "url": "https://rj.olx.com.br/rio-de-janeiro-e-regiao/informatica/notebooks/laptop-predator-helios-neo-intel-core-i9-14900hx-com-rtx4070-1542003264",
-        "title": "Laptop Predator Helios Neo intel® core i9-14900hx com rtx4070",
-        "cpu_term": "14900hx",
-        "search_terms": [
-          "14900hx"
-        ],
-        "description_discovery": false,
-        "price_brl": 9400,
-        "ram_gb": null,
-        "storage_gb": null,
-        "gpu": "RTX 4070",
-        "location": null,
-        "condition": null,
-        "status": "active",
-        "first_seen": null,
-        "last_seen": null,
-        "notes": null,
-        "desc_checked": false,
-        "validation": {
-          "version": 2,
-          "state": "pending",
-          "checked_at": "2026-12-01T10:55:53.914Z",
-          "reasons": [
-            "Anúncio indisponível na página de detalhe",
-            "Descrição do anúncio não localizada",
-            "Preço integral do anúncio não localizado",
-            "Especificação não confirmada: RAM",
-            "CPU não confirmada no anúncio"
-          ],
-          "listing_price_brl": 9400,
-          "detail_price_brl": null,
-          "visible_price_brl": null,
-          "structured_price_brl": null,
-          "title_specs": {
-            "ram_gb": null,
-            "storage_gb": null,
-            "gpu": "RTX 4070"
-          },
-          "description_specs": {
-            "ram_gb": null,
-            "storage_gb": null,
-            "gpu": null
-          },
-          "cpu_confirmed": false,
-          "description_checked": false,
-          "detail_diagnostic": {
-            "state": "unavailable",
-            "http_status": 410,
-            "document_state": "loading",
-            "description_found": false,
-            "price_found": false,
-            "structured_product_found": false,
-            "description_source": null,
-            "same_ad": true,
-            "body_length": 0,
-            "wait_ms": 14,
-            "samples": 1
-          }
-        },
-        "description_evidence": "",
-        "detail_title": "",
-        "configuration_warnings": [
-          "Armazenamento não informado"
-        ]
-      },
-      "unavailable_round": "2026-12-01T10:53:57.189Z"
-    },
-    {
-      "key": "1556899968",
-      "title": "Laptop Predator Helios Neo intel® core i9-14900hx com rtx4070",
-      "price_brl": 9600,
-      "card_fingerprint": "[\"Laptop Predator Helios Neo intel® core i9-14900hx com rtx4070\",9600,[\"14900hx\"],null,\"RTX 4070\"]",
-      "checked_at": "2026-12-01T10:56:05.952Z",
-      "item": {
-        "id": "1556899968",
-        "url": "https://rj.olx.com.br/rio-de-janeiro-e-regiao/informatica/notebooks/laptop-predator-helios-neo-intel-core-i9-14900hx-com-rtx4070-1556899968",
-        "title": "Laptop Predator Helios Neo intel® core i9-14900hx com rtx4070",
-        "cpu_term": "14900hx",
-        "search_terms": [
-          "14900hx"
-        ],
-        "description_discovery": false,
-        "price_brl": 9600,
-        "ram_gb": null,
-        "storage_gb": null,
-        "gpu": "RTX 4070",
-        "location": null,
-        "condition": null,
-        "status": "active",
-        "first_seen": null,
-        "last_seen": null,
-        "notes": null,
-        "desc_checked": false,
-        "validation": {
-          "version": 2,
-          "state": "pending",
-          "checked_at": "2026-12-01T10:56:05.951Z",
-          "reasons": [
-            "Anúncio indisponível na página de detalhe",
-            "Descrição do anúncio não localizada",
-            "Preço integral do anúncio não localizado",
-            "Especificação não confirmada: RAM",
-            "CPU não confirmada no anúncio"
-          ],
-          "listing_price_brl": 9600,
-          "detail_price_brl": null,
-          "visible_price_brl": null,
-          "structured_price_brl": null,
-          "title_specs": {
-            "ram_gb": null,
-            "storage_gb": null,
-            "gpu": "RTX 4070"
-          },
-          "description_specs": {
-            "ram_gb": null,
-            "storage_gb": null,
-            "gpu": null
-          },
-          "cpu_confirmed": false,
-          "description_checked": false,
-          "detail_diagnostic": {
-            "state": "unavailable",
-            "http_status": 410,
-            "document_state": "loading",
-            "description_found": false,
-            "price_found": false,
-            "structured_product_found": false,
-            "description_source": null,
-            "same_ad": true,
-            "body_length": 0,
-            "wait_ms": 16,
-            "samples": 1
-          }
-        },
-        "description_evidence": "",
-        "detail_title": "",
-        "configuration_warnings": [
-          "Armazenamento não informado"
-        ]
-      },
-      "unavailable_round": "2026-12-01T10:53:57.189Z"
-    },
-    {
-      "key": "1448456884",
-      "title": "Notebook Gamer Avell Storm 470 Black I9-14900HX Rtx 4070  32gb de ram  1,5TB SSD Nvme",
-      "price_brl": 8900,
-      "card_fingerprint": "[\"Notebook Gamer Avell Storm 470 Black I9-14900HX Rtx 4070  32gb de ram  1,5TB SSD Nvme\",8900,[\"14900hx\"],null,\"RTX 4070\"]",
-      "checked_at": "2026-12-01T10:56:54.239Z",
-      "item": {
-        "id": "1448456884",
-        "url": "https://ce.olx.com.br/fortaleza-e-regiao/informatica/notebooks/notebook-gamer-avell-storm-470-black-i9-14900hx-rtx-4070-32gb-de-ram-1-5tb-ssd-nvme-1448456884",
-        "title": "Notebook Gamer Avell Storm 470 Black I9-14900HX Rtx 4070  32gb de ram  1,5TB SSD Nvme",
-        "cpu_term": "14900hx",
-        "search_terms": [
-          "14900hx"
-        ],
-        "description_discovery": false,
-        "price_brl": 8900,
-        "ram_gb": null,
-        "storage_gb": 1536,
-        "gpu": "RTX 4070",
-        "location": null,
-        "condition": null,
-        "status": "active",
-        "first_seen": null,
-        "last_seen": null,
-        "notes": null,
-        "desc_checked": false,
-        "validation": {
-          "version": 2,
-          "state": "pending",
-          "checked_at": "2026-12-01T10:56:54.238Z",
-          "reasons": [
-            "Anúncio indisponível na página de detalhe",
-            "Descrição do anúncio não localizada",
-            "Preço integral do anúncio não localizado",
-            "Especificação não confirmada: RAM",
-            "CPU não confirmada no anúncio"
-          ],
-          "listing_price_brl": 8900,
-          "detail_price_brl": null,
-          "visible_price_brl": null,
-          "structured_price_brl": null,
-          "title_specs": {
-            "ram_gb": null,
-            "storage_gb": 1536,
-            "gpu": "RTX 4070"
-          },
-          "description_specs": {
-            "ram_gb": null,
-            "storage_gb": null,
-            "gpu": null
-          },
-          "cpu_confirmed": false,
-          "description_checked": false,
-          "detail_diagnostic": {
-            "state": "unavailable",
-            "http_status": 410,
-            "document_state": "loading",
-            "description_found": false,
-            "price_found": false,
-            "structured_product_found": false,
-            "description_source": null,
-            "same_ad": true,
-            "body_length": 0,
-            "wait_ms": 15,
-            "samples": 1
-          }
-        },
-        "description_evidence": "",
-        "detail_title": "",
-        "configuration_warnings": []
-      },
-      "unavailable_round": "2026-12-01T10:53:57.189Z"
-    },
     {
       "key": "1550881118",
       "title": "Legion Lenovo 5",
@@ -1770,77 +1442,6 @@
       }
     },
     {
-      "key": "1554730951",
-      "title": "66821030",
-      "price_brl": 8000,
-      "card_fingerprint": "[\"66821030\",8000,[],null,null]",
-      "checked_at": "2026-12-03T10:01:34.578Z",
-      "item": {
-        "id": "1554730951",
-        "url": "https://pa.olx.com.br/regiao-de-belem/informatica/notebooks/66821030-1554730951",
-        "title": "66821030",
-        "cpu_term": "13900hx",
-        "search_terms": [
-          "13900hx"
-        ],
-        "description_discovery": true,
-        "price_brl": 8000,
-        "price_tracking": false,
-        "ram_gb": 48,
-        "storage_gb": 1024,
-        "gpu": null,
-        "location": null,
-        "condition": "Usado - Excelente",
-        "status": "active",
-        "first_seen": null,
-        "last_seen": null,
-        "notes": null,
-        "desc_checked": true,
-        "validation": {
-          "version": 2,
-          "state": "pending",
-          "checked_at": "2026-12-03T10:01:34.577Z",
-          "reasons": [
-            "Especificação não confirmada: GPU",
-            "CPU não confirmada no anúncio"
-          ],
-          "listing_price_brl": 8000,
-          "detail_price_brl": 8000,
-          "visible_price_brl": null,
-          "structured_price_brl": 8000,
-          "title_specs": {
-            "ram_gb": null,
-            "storage_gb": null,
-            "gpu": null
-          },
-          "description_specs": {
-            "ram_gb": 48,
-            "storage_gb": 1024,
-            "gpu": null
-          },
-          "cpu_confirmed": false,
-          "description_checked": true,
-          "detail_diagnostic": {
-            "state": "ready",
-            "http_status": 200,
-            "document_state": "interactive",
-            "description_found": true,
-            "price_found": true,
-            "structured_product_found": true,
-            "description_source": "structured",
-            "same_ad": true,
-            "body_length": 1579,
-            "wait_ms": 633,
-            "samples": 2
-          }
-        },
-        "description_evidence": "onfigurações:Modelo: Dell Alienware m16 R1Processador: Intel Core i9-13900HXPlaca de vídeo: NVIDIA GeForce RTX 4060Memória RAM: 48 GB DDR5 5600 MHzArmazenamento: 2 SSDs NVMe de 1 TB cada (2 TB total)Tela: 16 polegadas IPSSistema: Windows*Esse já é o menor valor*",
-        "detail_title": "66821030",
-        "configuration_warnings": [],
-        "listing_observed_at": "2026-12-03T10:01:15.065Z"
-      }
-    },
-    {
       "key": "1555855903",
       "title": "Notebook Gamer Avell Storm 550 I7 + Rtx 5050 +16gb + 512gb Preto",
       "price_brl": 7500,
@@ -2340,27 +1941,94 @@
         ],
         "listing_observed_at": "2026-12-04T10:01:14.958Z"
       }
+    },
+    {
+      "key": "1554730951",
+      "title": "66821030",
+      "price_brl": 7000,
+      "card_fingerprint": "[\"66821030\",7000,[],null,null]",
+      "checked_at": "2026-12-04T19:01:17.647Z",
+      "item": {
+        "id": "1554730951",
+        "url": "https://pa.olx.com.br/regiao-de-belem/informatica/notebooks/66821030-1554730951",
+        "title": "66821030",
+        "cpu_term": "13900hx",
+        "search_terms": [
+          "13900hx"
+        ],
+        "description_discovery": true,
+        "price_brl": 7000,
+        "price_tracking": false,
+        "ram_gb": 48,
+        "storage_gb": 2048,
+        "gpu": "RTX 4060",
+        "location": null,
+        "condition": "Usado - Excelente",
+        "status": "active",
+        "first_seen": null,
+        "last_seen": null,
+        "notes": null,
+        "desc_checked": true,
+        "validation": {
+          "version": 2,
+          "state": "validated",
+          "checked_at": "2026-12-04T19:01:17.630Z",
+          "reasons": [],
+          "listing_price_brl": 7000,
+          "detail_price_brl": 7000,
+          "visible_price_brl": null,
+          "structured_price_brl": 7000,
+          "title_specs": {
+            "ram_gb": null,
+            "storage_gb": null,
+            "gpu": null
+          },
+          "description_specs": {
+            "ram_gb": 48,
+            "storage_gb": 2048,
+            "gpu": "RTX 4060"
+          },
+          "cpu_confirmed": true,
+          "description_checked": true,
+          "detail_diagnostic": {
+            "state": "ready",
+            "http_status": 200,
+            "document_state": "interactive",
+            "description_found": true,
+            "price_found": true,
+            "structured_product_found": true,
+            "description_source": "structured",
+            "same_ad": true,
+            "body_length": 2131,
+            "wait_ms": 539,
+            "samples": 2
+          }
+        },
+        "description_evidence": "*ESSE JA É O VALOR MINIMO*onfigurações:Configurações e diferenciais:Processador: Intel Core i9-13900HX (13ª geração), de alto desempenho.Placa de vídeo: NVIDIA GeForce RTX 4060, com tecnologias NVIDIA.Memória RAM: 48GB DDR5 5600MHz, excelente para multitarefas.Armazenamento: 2TB SSD NVMe (2 unidades de 1TB).Tela: 16 polegadas IPS.Sistema: Windows 11 PROSAÚDE DA BATERIA EM 60%OBSERVAÇÃO SOBRE A BATERIA:A bateria apresenta desgaste acentuado, com saúde estimada em aproximadamente 40% da capacidade original. Recomenda-se a substituição para recuperar a autonomia. O notebook também apresenta desligamentos inesperados quando utilizado fora da tomada. Valor já considera essa condição.Equipamento disponível para testes presenciais, funcionando conectado ao carregador.*SOMENTE VENDA* *ESSE JÁ É O VALOR MINIMO!*",
+        "detail_title": "66821030",
+        "configuration_warnings": [],
+        "listing_observed_at": "2026-12-04T19:01:10.427Z"
+      }
     }
   ],
   "metrics": {
-    "extra_details": 2,
-    "total_details": 2,
-    "detail_ms": 2294,
-    "recovered_validated": 2,
-    "cache_hits": 2,
+    "extra_details": 1,
+    "total_details": 1,
+    "detail_ms": 1040,
+    "recovered_validated": 1,
+    "cache_hits": 3,
     "by_term": {
-      "13900hx": 2
+      "13900hx": 1
     },
     "detail_yield": {
       "13900hx": {
-        "reads": 2,
-        "validated_offers": 2,
+        "reads": 1,
+        "validated_offers": 1,
         "read_keys": [
-          "1556582862",
-          "1558121876"
+          "1554730951"
         ]
       }
     },
-    "new_details": 2
+    "new_details": 1
   }
 }
