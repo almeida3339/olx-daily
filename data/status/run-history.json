@@ -1,7 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T10:04:52.152Z",
+  "updated_at": "2026-12-05T11:01:39.635Z",
   "runs": [
+    {
+      "run_id": "5c28a5c1-0579-4197-a351-cc961abc3f40",
+      "completed_at": "2026-12-05T11:01:39.634Z",
+      "outcome": "partial",
+      "partial": true,
+      "duration_ms": 6265,
+      "item_count": 0,
+      "quarantined_item_count": 0,
+      "metadata": {
+        "source": "ci",
+        "monitor_errors": 0,
+        "monitor_failures": [],
+        "pending_notifications": 0
+      }
+    },
     {
       "run_id": "8fa7de4a-f566-4f24-988d-f0fb66b5c161",
       "completed_at": "2026-12-05T10:04:52.136Z",
@@ -1860,26 +1875,6 @@
         "monitor_failures": [
           "OLX: Saiu com código 1: OLX bloqueada até 2026-10-12T10:21:31.160Z. Resolva a verificação antes de usar --resume-after-verification.\nMonitor OLX falhou com exit code 1.\r\nNo C:\\Users\\docra\\downloads\\olx-daily\\scripts\\run-olx-monitor.ps1:88 caractere:5\r\n+     throw \"Monitor OLX falhou com exit code $LASTEXITCODE.\"\r\n+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\r\n    + CategoryInfo          : OperationStopped: (Monitor OLX falhou com exit code 1.:String) [], RuntimeException\r\n    + FullyQualifiedErrorId : Monitor OLX falhou com exit code 1.",
           "Google Pixel Watch 4: Saiu com código 1: Aviso: coleta OLX falhou — Cloudflare: OLX em pausa até 2026-10-12T10:22:39.892Z; abra o perfil com --visible para recuperação manual."
-        ],
-        "pending_notifications": 0
-      }
-    },
-    {
-      "run_id": "2f9e17a9-739e-4f7f-96e0-ed818c3bf700",
-      "completed_at": "2026-10-11T10:25:50.018Z",
-      "outcome": "failed",
-      "partial": true,
-      "duration_ms": 366572,
-      "item_count": 0,
-      "quarantined_item_count": 0,
-      "metadata": {
-        "source": "local",
-        "monitor_errors": 4,
-        "monitor_failures": [
-          "OLX: Saiu com código 1: Aviso: termo \"12900hx\" falhou (OLX exige verificação ou bloqueou o acesso; coleta interrompida.) — pulando para o próximo.\n\nFalha: Error: OLX exige verificação ou bloqueou o acesso; coleta interrompida.\n    at assertOlxAccessible (file:///C:/Users/docra/Downloads/olx-daily/scripts/lib/olx-notebook-quality.mjs:46:19)\n    at waitForRawBody (file:///C:/Users/docra/Downloads/olx-daily/scripts/monitor-olx-notebooks-por-cpu.mjs:619:5)\n    at async enrichAdRawCdp (file:///C:/Users/docra/Downloads/olx-daily/scripts/monitor-olx-notebooks-por-cpu.mjs:594:5)\n    at async processCpuCards (file:///C:/Users/docra/Downloads/olx-daily/scripts/monitor-olx-notebooks-por-cpu.mjs:432:20)\n    at async file:///C:/Users/docra/Downloads/olx-daily/scripts/monitor-olx-notebooks-por-cpu.mjs:252:25\n    at async forEachOlxTerm (file:///C:/Users/docra/Downloads/olx-daily/scripts/monitor-olx-notebooks-por-cpu.mjs:812:5)\n    at async collectOlxTerms (file:///C:/Users/docra/Downloads/olx-daily/scri…",
-          "Dockstations: Saiu com código 1: Aviso: termo \"WD22TB4\" em https://www.olx.com.br/brasil falhou — OLX não expôs cards nem uma mensagem de busca vazia",
-          "Google Pixel Watch 4: Saiu com código 1: Aviso: termo \"pixel watch 4\" em https://www.olx.com.br/brasil falhou — Cloudflare recusou o acesso à OLX; não há verificação interativa (Ray ID: a48d25197f8124cd).\nOLX bloqueada; demais consultas da fonte interrompidas e anúncios anteriores preservados.",
-          "Google Pixel Watch 5: Saiu com código 1: Aviso: termo \"pixel watch 5\" em https://www.olx.com.br/brasil falhou — OLX não expôs cards nem uma mensagem de busca vazia"
         ],
         "pending_notifications": 0
       }
