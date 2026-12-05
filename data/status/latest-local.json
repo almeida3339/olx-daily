@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T19:00:08.121Z",
+  "generated_at": "2026-12-05T10:00:16.426Z",
   "source": "local",
   "delivery": {
     "email": "skipped",
@@ -47,9 +47,9 @@
         "completed_terms": 7,
         "incomplete_terms": 1,
         "deferred_terms": 0,
-        "pending_candidates": 36,
+        "pending_candidates": 37,
         "reasons": [
-          "Listagem incompleta: limite de 60 cards ou próxima página pendente"
+          "Listagem incompleta: limite de 72 cards ou próxima página pendente"
         ]
       },
       {
@@ -96,17 +96,19 @@
       },
       {
         "source": "google-pixel-watch-5",
-        "status": "success",
-        "completed_terms": 2,
+        "status": "deferred",
+        "completed_terms": 1,
         "incomplete_terms": 0,
-        "deferred_terms": 0,
+        "deferred_terms": 1,
         "pending_candidates": 0,
-        "reasons": []
+        "reasons": [
+          "Consultas adiadas pela programação; as consultas executadas foram concluídas."
+        ]
       },
       {
         "source": "oled-monitores",
         "status": "deferred",
-        "completed_terms": 0,
+        "completed_terms": 1,
         "incomplete_terms": 0,
         "deferred_terms": 10,
         "pending_candidates": 1,
@@ -120,7 +122,7 @@
         "source": "olx",
         "status": "partial",
         "reasons": [
-          "Listagem incompleta: limite de 60 cards ou próxima página pendente"
+          "Listagem incompleta: limite de 72 cards ou próxima página pendente"
         ]
       },
       {
@@ -139,6 +141,13 @@
       },
       {
         "source": "oneplus-buds-pro-3",
+        "status": "deferred",
+        "reasons": [
+          "Consultas adiadas pela programação; as consultas executadas foram concluídas."
+        ]
+      },
+      {
+        "source": "google-pixel-watch-5",
         "status": "deferred",
         "reasons": [
           "Consultas adiadas pela programação; as consultas executadas foram concluídas."
@@ -357,13 +366,16 @@
     "2092dc5f-99c5-4b79-8e36-22ba871c9076",
     "30163b7b-b436-4059-822c-d8a7c3c1ec2f",
     "3005fd84-e633-41e0-a3fe-2f1f4a84d9bc",
-    "9739a434-15a8-49b0-8bb0-dca2d165dad1"
+    "9739a434-15a8-49b0-8bb0-dca2d165dad1",
+    "ddc178fb-3207-4a4d-80fd-239587f8369f",
+    "1ce35758-d7fe-4c2b-a59f-3c8fa20358a5",
+    "3e333b9b-a99e-4e0c-b1f1-545776737d09"
   ],
   "round_summary": {
     "schema_version": 1,
-    "run_id": "7080059a-ee65-4daf-a17a-673da25ed1ca",
-    "started_at": "2026-12-04T19:00:08.121Z",
-    "completed_at": "2026-12-04T19:03:28.270Z",
+    "run_id": "8fa7de4a-f566-4f24-988d-f0fb66b5c161",
+    "started_at": "2026-12-05T10:00:16.426Z",
+    "completed_at": "2026-12-05T10:04:51.002Z",
     "execution": "success",
     "delivery": {
       "email": "skipped",
@@ -375,10 +387,10 @@
         "label": "OLX Notebooks",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-04T19:02:32.115Z",
+          "collected_at": "2026-12-05T10:03:42.799Z",
           "execution": "success",
           "issues": [
-            "Listagem incompleta: limite de 60 cards ou próxima página pendente"
+            "Listagem incompleta: limite de 72 cards ou próxima página pendente"
           ],
           "coverage": {
             "status": "partial",
@@ -386,8 +398,8 @@
             "completed": 7,
             "incomplete": 1,
             "deferred": 0,
-            "pending_descriptions": 30,
-            "pending_candidates": 36,
+            "pending_descriptions": 31,
+            "pending_candidates": 37,
             "pending_details": 0,
             "heuristic_stops": [],
             "heuristic_reasons": {},
@@ -401,31 +413,31 @@
                   "13980hx",
                   "14900hx",
                   "13900hx",
-                  "7845hx",
-                  "8840hx",
-                  "aimax390",
-                  "hx470"
+                  "290hx",
+                  "9955hx",
+                  "aimax395",
+                  "family:legion-pro-5"
                 ],
                 "completed_terms": [
                   "14700hx",
                   "13980hx",
                   "13900hx",
-                  "7845hx",
-                  "8840hx",
-                  "aimax390",
-                  "hx470"
+                  "290hx",
+                  "9955hx",
+                  "aimax395",
+                  "family:legion-pro-5"
                 ],
                 "incomplete_terms": [
                   "14900hx"
                 ],
                 "pending_details": 0,
-                "queued_candidates": 30,
-                "pending_candidates": 36,
+                "queued_candidates": 31,
+                "pending_candidates": 37,
                 "scheduled": 8,
                 "completed": 7,
                 "incomplete": 1,
                 "status": "partial",
-                "waiting_for_configuration": 26
+                "waiting_for_configuration": 27
               },
               "tracking": {
                 "min_price_brl": 8000,
@@ -450,27 +462,16 @@
                 "completed": 2,
                 "incomplete": 1,
                 "status": "partial",
-                "listing_items": 16
+                "listing_items": 15
               }
             }
           },
           "findings": {
-            "new_items": [
-              {
-                "id": "1554730951",
-                "title": "66821030",
-                "url": "https://pa.olx.com.br/regiao-de-belem/informatica/notebooks/66821030-1554730951",
-                "price_brl": 7000,
-                "price_labels": [
-                  "Atende aos filtros",
-                  "Comparáveis insuficientes"
-                ]
-              }
-            ],
+            "new_items": [],
             "price_changes": [],
             "active_count": 3,
-            "pending_count": 36,
-            "new_count": 1,
+            "pending_count": 37,
+            "new_count": 0,
             "price_count": 0
           }
         }
@@ -480,7 +481,7 @@
         "label": "Lifefactory",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-04T19:02:35.059Z",
+          "collected_at": "2026-12-05T10:03:49.110Z",
           "execution": "success",
           "issues": [
             "Consultas adiadas pela programação; as consultas executadas foram concluídas."
@@ -512,7 +513,7 @@
         "label": "Tela Book3",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-04T19:02:37.239Z",
+          "collected_at": "2026-12-05T10:03:52.932Z",
           "execution": "success",
           "issues": [
             "Consultas adiadas pela programação; as consultas executadas foram concluídas."
@@ -544,7 +545,7 @@
         "label": "Melanger",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-04T19:02:53.456Z",
+          "collected_at": "2026-12-05T10:04:10.449Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -574,7 +575,7 @@
         "label": "OnePlus Buds Pro 3",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-04T19:03:07.427Z",
+          "collected_at": "2026-12-05T10:04:25.231Z",
           "execution": "success",
           "issues": [
             "Consultas adiadas pela programação; as consultas executadas foram concluídas."
@@ -606,15 +607,17 @@
         "label": "Google Pixel Watch 5",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-04T19:03:16.432Z",
+          "collected_at": "2026-12-05T10:04:28.751Z",
           "execution": "success",
-          "issues": [],
+          "issues": [
+            "Consultas adiadas pela programação; as consultas executadas foram concluídas."
+          ],
           "coverage": {
-            "status": "complete",
-            "scheduled": 2,
-            "completed": 2,
+            "status": "deferred",
+            "scheduled": 1,
+            "completed": 1,
             "incomplete": 0,
-            "deferred": 0,
+            "deferred": 1,
             "pending_descriptions": 0,
             "pending_candidates": 0,
             "pending_details": 0,
@@ -636,15 +639,15 @@
         "label": "Monitores OLED",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-04T19:03:17.567Z",
+          "collected_at": "2026-12-05T10:04:32.205Z",
           "execution": "success",
           "issues": [
             "OLX: consultas adiadas. Retomada suspensa após bloqueios repetidos. Aguarda verificação manual."
           ],
           "coverage": {
             "status": "deferred",
-            "scheduled": 0,
-            "completed": 0,
+            "scheduled": 1,
+            "completed": 1,
             "incomplete": 0,
             "deferred": 10,
             "pending_descriptions": 0,
