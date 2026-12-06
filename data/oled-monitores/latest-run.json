@@ -1,21 +1,23 @@
 {
   "schema_version": 1,
-  "run_id": "2026-12-06T11-01-19-074Z",
-  "committed_at": "2026-12-06T11:01:19.101Z",
-  "snapshot": "runs/2026-12-06T11-01-19-074Z/snapshot.json",
-  "report": "runs/2026-12-06T11-01-19-074Z/report.md",
+  "run_id": "2026-12-06T19-01-05-934Z",
+  "committed_at": "2026-12-06T19:01:05.955Z",
+  "snapshot": "runs/2026-12-06T19-01-05-934Z/snapshot.json",
+  "report": "runs/2026-12-06T19-01-05-934Z/report.md",
   "quarantine": null,
   "summary": {
     "schema_version": 1,
-    "collected_at": "2026-12-06T11:01:19.074Z",
+    "collected_at": "2026-12-06T19:01:05.934Z",
     "execution": "success",
-    "issues": [],
+    "issues": [
+      "OLX: consultas adiadas. Retomada suspensa após bloqueios repetidos. Aguarda verificação manual."
+    ],
     "coverage": {
-      "status": "partial",
-      "scheduled": 1,
-      "completed": 1,
+      "status": "deferred",
+      "scheduled": 0,
+      "completed": 0,
       "incomplete": 0,
-      "deferred": 0,
+      "deferred": 21,
       "pending_descriptions": 0,
       "pending_candidates": 1,
       "pending_details": 0,
@@ -32,12 +34,12 @@
     }
   },
   "checksums": {
-    "snapshot_sha256": "c0e0201ca13ac8c17b1e8b67f20f5b3f22169fc20cc872b429cf1785e492ec25",
-    "report_sha256": "7ebdf3eb1f64a43779650c0a5bd511d2ecd8f9bf10fcce9e17195069c282c56a"
+    "snapshot_sha256": "b81a6f34c36072ca89aa279a6772c3208b2c996d9325cd150d9b28d3fa51f6a7",
+    "report_sha256": "3b8db98ae020e3161aeea2484c8e023e67708534e27caaea9f6f3a4f7b415279"
   },
   "metadata": {
     "source": "monitores-oled",
-    "collected_count": 2,
+    "collected_count": 0,
     "quarantined_item_count": 0
   }
 }
