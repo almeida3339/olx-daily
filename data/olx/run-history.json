@@ -1,7 +1,30 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T19:01:40.290Z",
+  "updated_at": "2026-12-06T10:02:55.662Z",
   "runs": [
+    {
+      "run_id": "2026-12-06T10-02-54-617Z",
+      "committed_at": "2026-12-06T10:02:54.782Z",
+      "completed_at": "2026-12-06T10:02:54.617Z",
+      "outcome": "partial",
+      "partial": true,
+      "duration_ms": 156785,
+      "item_count": 440,
+      "quarantined_item_count": 0,
+      "metadata": {
+        "source": "olx-notebooks",
+        "transport": "cdp",
+        "collection_started_at": "2026-12-06T10:00:17.832Z",
+        "collected_count": 25,
+        "failed_term_count": 2,
+        "successful_term_count": 5,
+        "in_progress": false,
+        "validated_count": 2,
+        "pending_count": 3,
+        "rejected_count": 6,
+        "quarantined_item_count": 0
+      }
+    },
     {
       "run_id": "2026-12-05T19-01-39-277Z",
       "committed_at": "2026-12-05T19:01:39.455Z",
@@ -10,7 +33,6 @@
       "partial": true,
       "duration_ms": 80928,
       "item_count": 439,
-      "quarantined_item_count": 0,
       "metadata": {
         "source": "olx-notebooks",
         "transport": "cdp",
@@ -2618,28 +2640,6 @@
         "validated_count": 2,
         "pending_count": 5,
         "rejected_count": 1,
-        "quarantined_item_count": 0
-      }
-    },
-    {
-      "run_id": "2026-10-09T10-02-28-953Z",
-      "committed_at": "2026-10-09T10:02:28.986Z",
-      "completed_at": "2026-10-09T10:02:28.953Z",
-      "outcome": "success",
-      "partial": false,
-      "duration_ms": 121695,
-      "item_count": 277,
-      "metadata": {
-        "source": "olx-notebooks",
-        "transport": "cdp",
-        "collection_started_at": "2026-10-09T10:00:27.258Z",
-        "collected_count": 12,
-        "failed_term_count": 0,
-        "successful_term_count": 10,
-        "in_progress": false,
-        "validated_count": 4,
-        "pending_count": 6,
-        "rejected_count": 2,
         "quarantined_item_count": 0
       }
     }

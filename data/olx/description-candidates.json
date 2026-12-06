@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "selection_policy_version": 3,
-  "round": "2026-12-05T19:00:18.349Z",
+  "round": "2026-12-06T10:00:17.832Z",
   "queue": [
     {
       "key": "1555994495",
@@ -169,6 +169,37 @@
       "retry_kind": "missing_configuration"
     },
     {
+      "key": "1554864849",
+      "card": {
+        "title": "Notebook ROG Strix G16 i7 RTX 4050 Tela 165Hz (Com Nota Fiscal + Caixa)",
+        "url": "https://mg.olx.com.br/belo-horizonte-e-regiao/informatica/notebooks/notebook-rog-strix-g16-i7-rtx-4050-tela-165hz-com-nota-fiscal-caixa-1554864849",
+        "price_brl": 5700,
+        "location": "Belo Horizonte, Ouro Preto",
+        "text": "",
+        "ram_gb": null,
+        "storage_gb": null,
+        "cpu_term": "family:rog-strix-g16",
+        "description_discovery": true
+      },
+      "terms": [
+        "family:rog-strix-g16"
+      ],
+      "first_observed_at": "2026-12-06T10:02:36.330Z",
+      "last_observed_at": "2026-12-06T10:02:36.330Z",
+      "last_detail_attempt_at": "2026-12-06T10:02:42.177Z",
+      "detail_attempts": 1,
+      "last_reasons": [
+        "Especificação não confirmada: RAM",
+        "CPU não confirmada no anúncio"
+      ],
+      "last_evidence": {
+        "cpu_confirmed": false,
+        "ram_gb": null,
+        "gpu": "RTX 4050"
+      },
+      "retry_kind": "missing_configuration"
+    },
+    {
       "key": "1552931873",
       "card": {
         "title": "Notebook gamer Acer Predator Helios Neo 16 à venda | Core i9 | RTX 4060 | SSD 1 TB",
@@ -184,7 +215,7 @@
         "14900hx"
       ],
       "first_observed_at": "2026-11-23T19:00:50.130Z",
-      "last_observed_at": "2026-12-05T19:01:04.238Z",
+      "last_observed_at": "2026-12-06T10:00:54.754Z",
       "last_detail_attempt_at": "2026-11-23T19:00:56.102Z",
       "detail_attempts": 1,
       "last_reasons": [
@@ -472,6 +503,25 @@
         "gpu": "RTX 4050"
       },
       "retry_kind": "missing_configuration"
+    },
+    {
+      "key": "1508342604",
+      "card": {
+        "title": "BLACK FRAUDE - Notebook Gamer Asus Rog Strix G16",
+        "url": "https://am.olx.com.br/regiao-de-manaus/informatica/notebooks/black-fraude-notebook-gamer-asus-rog-strix-g16-1508342604",
+        "price_brl": 7000,
+        "location": "Manaus, Tarumã-Açu",
+        "text": "",
+        "ram_gb": null,
+        "storage_gb": null,
+        "cpu_term": "family:rog-strix-g16",
+        "description_discovery": true
+      },
+      "terms": [
+        "family:rog-strix-g16"
+      ],
+      "first_observed_at": "2026-12-06T10:02:36.330Z",
+      "last_observed_at": "2026-12-06T10:02:54.590Z"
     },
     {
       "key": "1546924993",
@@ -907,288 +957,6 @@
     }
   ],
   "cache": [
-    {
-      "key": "1548592870",
-      "title": "Notebook Gamer Avell Storm 450R Ryzen 7 RTX 4050 SSD 1TB + 512GB",
-      "price_brl": 5500,
-      "card_fingerprint": "[\"Notebook Gamer Avell Storm 450R Ryzen 7 RTX 4050 SSD 1TB + 512GB\",5500,[],null,\"RTX 4050\"]",
-      "checked_at": "2026-12-02T19:02:41.316Z",
-      "item": {
-        "id": "1548592870",
-        "url": "https://df.olx.com.br/distrito-federal-e-regiao/informatica/notebooks/notebook-gamer-avell-storm-450r-ryzen-7-rtx-4050-ssd-1tb-512gb-1548592870",
-        "title": "Notebook Gamer Avell Storm 450R Ryzen 7 RTX 4050 SSD 1TB + 512GB",
-        "cpu_term": "family:avell-storm",
-        "search_terms": [
-          "family:avell-storm"
-        ],
-        "description_discovery": true,
-        "price_brl": 5500,
-        "price_tracking": false,
-        "ram_gb": 16,
-        "storage_gb": 1024,
-        "gpu": "RTX 4050",
-        "location": null,
-        "condition": "Usado - Excelente",
-        "status": "active",
-        "first_seen": null,
-        "last_seen": null,
-        "notes": null,
-        "desc_checked": true,
-        "validation": {
-          "version": 2,
-          "state": "rejected",
-          "checked_at": "2026-12-02T19:02:41.314Z",
-          "reasons": [
-            "RAM abaixo do mínimo exigido",
-            "RAM abaixo do mínimo de 32 GB",
-            "CPU não confirmada no anúncio"
-          ],
-          "listing_price_brl": 5500,
-          "detail_price_brl": 5500,
-          "visible_price_brl": null,
-          "structured_price_brl": 5500,
-          "title_specs": {
-            "ram_gb": null,
-            "storage_gb": 1024,
-            "gpu": "RTX 4050"
-          },
-          "description_specs": {
-            "ram_gb": 16,
-            "storage_gb": 1024,
-            "gpu": "RTX 4050"
-          },
-          "cpu_confirmed": false,
-          "description_checked": true,
-          "detail_diagnostic": {
-            "state": "ready",
-            "http_status": 200,
-            "document_state": "interactive",
-            "description_found": true,
-            "price_found": true,
-            "structured_product_found": true,
-            "description_source": "structured",
-            "same_ad": true,
-            "body_length": 2168,
-            "wait_ms": 922,
-            "samples": 2
-          }
-        },
-        "description_evidence": "Vendo notebook gamer Avell Storm 450R com processador AMD Ryzen 7 7735HS, 8 núcleos e 16 threads, e placa de vídeo dedicada NVIDIA GeForce RTX 4050.Tela de 15,6 polegadas Full HD com taxa de atualização de até 165 Hz.Possui dois SSDs NVMe instalados: Kingston NV2 de 1 TB e FORESEE de 512 GB.Atualmente está com Linux BigLinux instalado.Processador AMD Ryzen 7 7735HS ? 8 núcleos e 16 threadsMemória RAM - 16 GB instalados¹Placa de vídeo dedicada - NVIDIA GeForce RTX 4050 LaptopVídeo integrado - AMD Radeon 680MSSD principal - FORESEE XP2000 NVMe de 512 GBSegundo SSD - Kingston NV2 NVMe de 1 TBArmazenamento total 1 TB + 512 GBTela - 15,6? Full HD, 1920 × 1080, até 165 HzWi-Fi - MediaTek MT7922 ? padrão Wi-Fi 6/6ERede cabeada - Gigabit EthernetSistema atual - BigLinux, baseado em Manjaro",
-        "detail_title": "Notebook Gamer Avell Storm 450R Ryzen 7 RTX 4050 SSD 1TB + 512GB",
-        "configuration_warnings": []
-      }
-    },
-    {
-      "key": "1541030102",
-      "title": "Notebook Gamer Avell Storm i7 RTX4050 32GB",
-      "price_brl": 6000,
-      "card_fingerprint": "[\"Notebook Gamer Avell Storm i7 RTX4050 32GB\",6000,[],null,\"RTX 4050\"]",
-      "checked_at": "2026-12-02T19:02:52.777Z",
-      "item": {
-        "id": "1541030102",
-        "url": "https://sp.olx.com.br/sao-paulo-e-regiao/informatica/notebooks/notebook-gamer-avell-storm-i7-rtx4050-32gb-1541030102",
-        "title": "Notebook Gamer Avell Storm i7 RTX4050 32GB",
-        "cpu_term": "family:avell-storm",
-        "search_terms": [
-          "family:avell-storm"
-        ],
-        "description_discovery": true,
-        "price_brl": 6000,
-        "price_tracking": false,
-        "ram_gb": 32,
-        "storage_gb": 64,
-        "gpu": "RTX 4050",
-        "location": null,
-        "condition": "Usado - Excelente",
-        "status": "active",
-        "first_seen": null,
-        "last_seen": null,
-        "notes": null,
-        "desc_checked": true,
-        "validation": {
-          "version": 2,
-          "state": "rejected",
-          "checked_at": "2026-12-02T19:02:52.775Z",
-          "reasons": [
-            "CPU fora da busca",
-            "CPU não confirmada no anúncio"
-          ],
-          "listing_price_brl": 6000,
-          "detail_price_brl": 6000,
-          "visible_price_brl": null,
-          "structured_price_brl": 6000,
-          "title_specs": {
-            "ram_gb": null,
-            "storage_gb": null,
-            "gpu": "RTX 4050"
-          },
-          "description_specs": {
-            "ram_gb": 32,
-            "storage_gb": 64,
-            "gpu": null
-          },
-          "cpu_confirmed": false,
-          "description_checked": true,
-          "detail_diagnostic": {
-            "state": "ready",
-            "http_status": 200,
-            "document_state": "interactive",
-            "description_found": true,
-            "price_found": true,
-            "structured_product_found": true,
-            "description_source": "structured",
-            "same_ad": true,
-            "body_length": 1887,
-            "wait_ms": 679,
-            "samples": 2
-          }
-        },
-        "description_evidence": "Não tenho pressa, propostas absurdas serão ignoradas, sei o valor do que tenho.Placa de vídeo NVIDIA GeForceRTX 4050 6GB GDDR6ProcessadorIntel Core i7-12650H(12ª geração)10 núcleos / 16 threads24 MB de cachede 1.70 GHz até 4.70 GHzMemória RAM32 GB DDR4 3200 MHzMáximo de 64 GBArmazenamento SSDSSD de 512 GB NVMeSSD de 256 GB NVMeTela16:9 LED 15,6\" pol.Full HD (1920 x 1080 px) 144HzWi-Fi 6 (802.11ax)Bluetooth 5.21x USB 2.02x USB 3.11x USB-C1x USB-C (DisplayPort)1x HDMI1x P2 (fone + mic)1x rede RJ-451x leitor de cartões",
-        "detail_title": "Notebook Gamer Avell Storm i7 RTX4050 32GB",
-        "configuration_warnings": []
-      }
-    },
-    {
-      "key": "1557500565",
-      "title": "Notebook Gamer Avell Storm 450 Intel I7 32gram 500gb Rtx4050",
-      "price_brl": 6200,
-      "card_fingerprint": "[\"Notebook Gamer Avell Storm 450 Intel I7 32gram 500gb Rtx4050\",6200,[],null,\"RTX 4050\"]",
-      "checked_at": "2026-12-02T19:03:04.992Z",
-      "item": {
-        "id": "1557500565",
-        "url": "https://sp.olx.com.br/sao-paulo-e-regiao/informatica/notebooks/notebook-gamer-avell-storm-450-intel-i7-32gram-500gb-rtx4050-1557500565",
-        "title": "Notebook Gamer Avell Storm 450 Intel I7 32gram 500gb Rtx4050",
-        "cpu_term": "family:avell-storm",
-        "search_terms": [
-          "family:avell-storm"
-        ],
-        "description_discovery": true,
-        "price_brl": 6200,
-        "price_tracking": false,
-        "ram_gb": null,
-        "storage_gb": 500,
-        "gpu": "RTX 4050",
-        "location": null,
-        "condition": "Usado - Excelente",
-        "status": "active",
-        "first_seen": null,
-        "last_seen": null,
-        "notes": null,
-        "desc_checked": true,
-        "validation": {
-          "version": 2,
-          "state": "pending",
-          "checked_at": "2026-12-02T19:03:04.990Z",
-          "reasons": [
-            "Especificação não confirmada: RAM",
-            "CPU não confirmada no anúncio"
-          ],
-          "listing_price_brl": 6200,
-          "detail_price_brl": 6200,
-          "visible_price_brl": null,
-          "structured_price_brl": 6200,
-          "title_specs": {
-            "ram_gb": null,
-            "storage_gb": null,
-            "gpu": "RTX 4050"
-          },
-          "description_specs": {
-            "ram_gb": null,
-            "storage_gb": 500,
-            "gpu": "RTX 4050"
-          },
-          "cpu_confirmed": false,
-          "description_checked": true,
-          "detail_diagnostic": {
-            "state": "ready",
-            "http_status": 200,
-            "document_state": "interactive",
-            "description_found": true,
-            "price_found": true,
-            "structured_product_found": true,
-            "description_source": "structured",
-            "same_ad": true,
-            "body_length": 1880,
-            "wait_ms": 711,
-            "samples": 2
-          }
-        },
-        "description_evidence": "Notebook Avell Processador Intel Core I7 13620H32gb de Ram (Suporta ate 64 GB)500 GB de armazenamento (suporta 2 nvme)Placa de vídeo Nvidea RTX 4050 6GbCom caixa, nota e carregador Maquina sem detalhes.não vendo parcelado no pix, não envio, não quero moto eletrica, nao quero roupa tenis etc...Pode retirar comigo no trabalho ou em minha residencia, nao levo...Aceito mackbook de igual configuração.",
-        "detail_title": "Notebook Gamer Avell Storm 450 Intel I7 32gram 500gb Rtx4050",
-        "configuration_warnings": []
-      }
-    },
-    {
-      "key": "1545937266",
-      "title": "Notebook avell storm 450 rtx 4050 ryzen 7",
-      "price_brl": 7250,
-      "card_fingerprint": "[\"Notebook avell storm 450 rtx 4050 ryzen 7\",7250,[],null,\"RTX 4050\"]",
-      "checked_at": "2026-12-02T19:03:16.735Z",
-      "item": {
-        "id": "1545937266",
-        "url": "https://sp.olx.com.br/regiao-de-sorocaba/informatica/notebooks/notebook-avell-storm-450-rtx-4050-ryzen-7-1545937266",
-        "title": "Notebook avell storm 450 rtx 4050 ryzen 7",
-        "cpu_term": "family:avell-storm",
-        "search_terms": [
-          "family:avell-storm"
-        ],
-        "description_discovery": true,
-        "price_brl": 7250,
-        "price_tracking": false,
-        "ram_gb": 16,
-        "storage_gb": 1024,
-        "gpu": "RTX 4050",
-        "location": null,
-        "condition": "novo",
-        "status": "active",
-        "first_seen": null,
-        "last_seen": null,
-        "notes": null,
-        "desc_checked": true,
-        "validation": {
-          "version": 2,
-          "state": "rejected",
-          "checked_at": "2026-12-02T19:03:16.734Z",
-          "reasons": [
-            "RAM abaixo do mínimo exigido",
-            "RAM abaixo do mínimo de 32 GB",
-            "CPU não confirmada no anúncio"
-          ],
-          "listing_price_brl": 7250,
-          "detail_price_brl": 7250,
-          "visible_price_brl": null,
-          "structured_price_brl": 7250,
-          "title_specs": {
-            "ram_gb": null,
-            "storage_gb": null,
-            "gpu": "RTX 4050"
-          },
-          "description_specs": {
-            "ram_gb": 16,
-            "storage_gb": 1024,
-            "gpu": "RTX 4050"
-          },
-          "cpu_confirmed": false,
-          "description_checked": true,
-          "detail_diagnostic": {
-            "state": "ready",
-            "http_status": 200,
-            "document_state": "interactive",
-            "description_found": true,
-            "price_found": true,
-            "structured_product_found": true,
-            "description_source": "structured",
-            "same_ad": true,
-            "body_length": 2572,
-            "wait_ms": 677,
-            "samples": 2
-          }
-        },
-        "description_evidence": "Notebook Avell Storm Ryzen 7 + RTX 4050 | Apenas 9 meses de uso!Potencialize seus jogos, projetos e tarefas com o Avell Storm! Equipado com processador AMD Ryzen 7 e placa de vídeo NVIDIA GeForce RTX 4050, oferece excelente desempenho para jogos, desenvolvimento de games, edição e produtividade.ESPECIFICAÇÕES TÉCNICASProcessador: AMD Ryzen? 7 7435HS, 8 núcleos, cache de 16 MB e frequência de 3,1 GHz até 4,5 GHz Max BoostPlaca de vídeo: NVIDIA GeForce® RTX 4050 com 6 GB GDDR6Memória RAM: 16 GB DDR5 4800 MHz (2x 8 GB, Dual Channel)Armazenamento: SSD M.2 NVMe de 1 TB, geração 4, com velocidade de até 5.000 MB/sTela: 15,6\" Full HD (1920 x 1080), WVA, 165 Hz, acabamento Matte e 100% sRGBESTADO DE CONSERVAÇÃOApenas 9 meses de usoExtremamente bem cuidado e conservadoAinda na garantia do fabricante, conforme o prazo vigenteFuncionamento e desempenho excelentesSISTEMA OPERACIONALO notebook foi adquirido originalmente sem sistema operacional. Entrego formatado e com Windows instalado, pronto para uso.Uma excelente opção para quem busca um notebook gamer potente, com SSD de 1 TB, tela de 165 Hz e uma RTX 4050, sem precisar investir em um equipamento novo!Entre em contato para mais informações.",
-        "detail_title": "Notebook avell storm 450 rtx 4050 ryzen 7",
-        "configuration_warnings": []
-      }
-    },
     {
       "key": "1557001900",
       "title": "Notebook Gamer Acer Predator Helios Neo 16 (i7-14700HX / RTX 4070 / 16GB / 512GB SSD)",
@@ -1836,142 +1604,6 @@
       }
     },
     {
-      "key": "1556582862",
-      "title": "Notebook Gamer Avell ION A65i i9 RTX 4060 32GB 1TB 165Hz",
-      "price_brl": 7500,
-      "card_fingerprint": "[\"Notebook Gamer Avell ION A65i i9 RTX 4060 32GB 1TB 165Hz\",7500,[],null,\"RTX 4060\"]",
-      "checked_at": "2026-12-05T10:01:59.375Z",
-      "item": {
-        "id": "1556582862",
-        "url": "https://pr.olx.com.br/regiao-de-curitiba-e-paranagua/informatica/notebooks/notebook-gamer-avell-ion-a65i-i9-rtx-4060-32gb-1tb-165hz-1556582862",
-        "title": "Notebook Gamer Avell ION A65i i9 RTX 4060 32GB 1TB 165Hz",
-        "cpu_term": "13900hx",
-        "search_terms": [
-          "13900hx"
-        ],
-        "description_discovery": true,
-        "price_brl": 7500,
-        "price_tracking": false,
-        "ram_gb": 32,
-        "storage_gb": 1024,
-        "gpu": "RTX 4060",
-        "location": null,
-        "condition": "Usado - Excelente",
-        "status": "active",
-        "first_seen": null,
-        "last_seen": null,
-        "notes": null,
-        "desc_checked": true,
-        "validation": {
-          "version": 2,
-          "state": "validated",
-          "checked_at": "2026-12-05T10:01:59.369Z",
-          "reasons": [],
-          "listing_price_brl": 7500,
-          "detail_price_brl": 7500,
-          "visible_price_brl": null,
-          "structured_price_brl": 7500,
-          "title_specs": {
-            "ram_gb": null,
-            "storage_gb": 1024,
-            "gpu": "RTX 4060"
-          },
-          "description_specs": {
-            "ram_gb": 32,
-            "storage_gb": 1024,
-            "gpu": "RTX 4060"
-          },
-          "cpu_confirmed": true,
-          "description_checked": true,
-          "detail_diagnostic": {
-            "state": "ready",
-            "http_status": 200,
-            "document_state": "interactive",
-            "description_found": true,
-            "price_found": true,
-            "structured_product_found": true,
-            "description_source": "structured",
-            "same_ad": true,
-            "body_length": 2113,
-            "wait_ms": 686,
-            "samples": 2
-          }
-        },
-        "description_evidence": "Vendo notebook gamer Avell ION A65i, comprado em novembro/2025. Está em bom estado de conservação. Estou vendendo porque quase não uso.Vem com 32 GB de RAM e SSD de 1 TB, configuração acima da versão padrão do modelo.Configuração:? Processador Intel Core i9-13900HX (24 núcleos, até 5,4 GHz)? Placa de vídeo NVIDIA GeForce RTX 4060 8GB GDDR6? 32 GB de RAM DDR5 5600 MHz (2x16 GB, dual channel)? SSD NVMe de 1 TB? Tela de 16\" QHD+ (2560x1600), 165 Hz, 500 nits, 100% sRGB? Windows 11 Pro? Cor pretaRoda jogos pesados e programas profissionais como renderização 3D, edição de vídeo em 4K, AutoCAD e modelagem.Acompanha carregador original.",
-        "detail_title": "Notebook Gamer Avell ION A65i i9 RTX 4060 32GB 1TB 165Hz",
-        "configuration_warnings": [],
-        "listing_observed_at": "2026-12-05T10:01:51.842Z"
-      }
-    },
-    {
-      "key": "1554730951",
-      "title": "66821030",
-      "price_brl": 7000,
-      "card_fingerprint": "[\"66821030\",7000,[],null,null]",
-      "checked_at": "2026-12-05T10:02:11.120Z",
-      "item": {
-        "id": "1554730951",
-        "url": "https://pa.olx.com.br/regiao-de-belem/informatica/notebooks/66821030-1554730951",
-        "title": "66821030",
-        "cpu_term": "13900hx",
-        "search_terms": [
-          "13900hx"
-        ],
-        "description_discovery": true,
-        "price_brl": 7000,
-        "price_tracking": false,
-        "ram_gb": 48,
-        "storage_gb": 2048,
-        "gpu": "RTX 4060",
-        "location": null,
-        "condition": null,
-        "status": "active",
-        "first_seen": null,
-        "last_seen": null,
-        "notes": null,
-        "desc_checked": true,
-        "validation": {
-          "version": 2,
-          "state": "validated",
-          "checked_at": "2026-12-05T10:02:11.115Z",
-          "reasons": [],
-          "listing_price_brl": 7000,
-          "detail_price_brl": 7000,
-          "visible_price_brl": null,
-          "structured_price_brl": 7000,
-          "title_specs": {
-            "ram_gb": null,
-            "storage_gb": null,
-            "gpu": null
-          },
-          "description_specs": {
-            "ram_gb": 48,
-            "storage_gb": 2048,
-            "gpu": "RTX 4060"
-          },
-          "cpu_confirmed": true,
-          "description_checked": true,
-          "detail_diagnostic": {
-            "state": "ready",
-            "http_status": 200,
-            "document_state": "loading",
-            "description_found": true,
-            "price_found": true,
-            "structured_product_found": true,
-            "description_source": "structured",
-            "same_ad": true,
-            "body_length": 0,
-            "wait_ms": 533,
-            "samples": 2
-          }
-        },
-        "description_evidence": "*ESSE JA É O VALOR MINIMO*onfigurações:Configurações e diferenciais:Processador: Intel Core i9-13900HX (13ª geração), de alto desempenho.Placa de vídeo: NVIDIA GeForce RTX 4060, com tecnologias NVIDIA.Memória RAM: 48GB DDR5 5600MHz, excelente para multitarefas.Armazenamento: 2TB SSD NVMe (2 unidades de 1TB).Tela: 16 polegadas IPS.Sistema: Windows 11 PROSAÚDE DA BATERIA EM 60%OBSERVAÇÃO SOBRE A BATERIA:A bateria apresenta desgaste acentuado, com saúde estimada em aproximadamente 40% da capacidade original. Recomenda-se a substituição para recuperar a autonomia. O notebook também apresenta desligamentos inesperados quando utilizado fora da tomada. Valor já considera essa condição.Equipamento disponível para testes presenciais, funcionando conectado ao carregador.*SOMENTE VENDA* *ESSE JÁ É O VALOR MINIMO!*",
-        "detail_title": "66821030",
-        "configuration_warnings": [],
-        "listing_observed_at": "2026-12-05T10:01:51.842Z"
-      }
-    },
-    {
       "key": "1550881118",
       "title": "Legion Lenovo 5",
       "price_brl": 5000,
@@ -2187,26 +1819,315 @@
         ],
         "listing_observed_at": "2026-12-05T19:01:04.232Z"
       }
-    }
-  ],
-  "metrics": {
-    "extra_details": 1,
-    "total_details": 1,
-    "detail_ms": 1053,
-    "recovered_validated": 0,
-    "cache_hits": 6,
-    "by_term": {
-      "14900hx": 1
     },
-    "detail_yield": {
-      "14900hx": {
-        "reads": 1,
-        "validated_offers": 0,
-        "read_keys": [
-          "1558684925"
+    {
+      "key": "1556582862",
+      "title": "Notebook Gamer Avell ION A65i i9 RTX 4060 32GB 1TB 165Hz",
+      "price_brl": 7500,
+      "card_fingerprint": "[\"Notebook Gamer Avell ION A65i i9 RTX 4060 32GB 1TB 165Hz\",7500,[],null,\"RTX 4060\"]",
+      "checked_at": "2026-12-06T10:01:23.611Z",
+      "item": {
+        "id": "1556582862",
+        "url": "https://pr.olx.com.br/regiao-de-curitiba-e-paranagua/informatica/notebooks/notebook-gamer-avell-ion-a65i-i9-rtx-4060-32gb-1tb-165hz-1556582862",
+        "title": "Notebook Gamer Avell ION A65i i9 RTX 4060 32GB 1TB 165Hz",
+        "cpu_term": "13900hx",
+        "search_terms": [
+          "13900hx"
+        ],
+        "description_discovery": true,
+        "price_brl": 7500,
+        "price_tracking": false,
+        "ram_gb": 32,
+        "storage_gb": 1024,
+        "gpu": "RTX 4060",
+        "location": null,
+        "condition": "Usado - Excelente",
+        "status": "active",
+        "first_seen": null,
+        "last_seen": null,
+        "notes": null,
+        "desc_checked": true,
+        "validation": {
+          "version": 2,
+          "state": "validated",
+          "checked_at": "2026-12-06T10:01:23.608Z",
+          "reasons": [],
+          "listing_price_brl": 7500,
+          "detail_price_brl": 7500,
+          "visible_price_brl": null,
+          "structured_price_brl": 7500,
+          "title_specs": {
+            "ram_gb": null,
+            "storage_gb": 1024,
+            "gpu": "RTX 4060"
+          },
+          "description_specs": {
+            "ram_gb": 32,
+            "storage_gb": 1024,
+            "gpu": "RTX 4060"
+          },
+          "cpu_confirmed": true,
+          "description_checked": true,
+          "detail_diagnostic": {
+            "state": "ready",
+            "http_status": 200,
+            "document_state": "interactive",
+            "description_found": true,
+            "price_found": true,
+            "structured_product_found": true,
+            "description_source": "structured",
+            "same_ad": true,
+            "body_length": 2113,
+            "wait_ms": 654,
+            "samples": 2
+          }
+        },
+        "description_evidence": "Vendo notebook gamer Avell ION A65i, comprado em novembro/2025. Está em bom estado de conservação. Estou vendendo porque quase não uso.Vem com 32 GB de RAM e SSD de 1 TB, configuração acima da versão padrão do modelo.Configuração:? Processador Intel Core i9-13900HX (24 núcleos, até 5,4 GHz)? Placa de vídeo NVIDIA GeForce RTX 4060 8GB GDDR6? 32 GB de RAM DDR5 5600 MHz (2x16 GB, dual channel)? SSD NVMe de 1 TB? Tela de 16\" QHD+ (2560x1600), 165 Hz, 500 nits, 100% sRGB? Windows 11 Pro? Cor pretaRoda jogos pesados e programas profissionais como renderização 3D, edição de vídeo em 4K, AutoCAD e modelagem.Acompanha carregador original.",
+        "detail_title": "Notebook Gamer Avell ION A65i i9 RTX 4060 32GB 1TB 165Hz",
+        "configuration_warnings": [],
+        "listing_observed_at": "2026-12-06T10:01:15.958Z"
+      }
+    },
+    {
+      "key": "1554730951",
+      "title": "66821030",
+      "price_brl": 7000,
+      "card_fingerprint": "[\"66821030\",7000,[],null,null]",
+      "checked_at": "2026-12-06T10:01:35.511Z",
+      "item": {
+        "id": "1554730951",
+        "url": "https://pa.olx.com.br/regiao-de-belem/informatica/notebooks/66821030-1554730951",
+        "title": "66821030",
+        "cpu_term": "13900hx",
+        "search_terms": [
+          "13900hx"
+        ],
+        "description_discovery": true,
+        "price_brl": 7000,
+        "price_tracking": false,
+        "ram_gb": 48,
+        "storage_gb": 2048,
+        "gpu": "RTX 4060",
+        "location": null,
+        "condition": "Usado - Excelente",
+        "status": "active",
+        "first_seen": null,
+        "last_seen": null,
+        "notes": null,
+        "desc_checked": true,
+        "validation": {
+          "version": 2,
+          "state": "validated",
+          "checked_at": "2026-12-06T10:01:35.509Z",
+          "reasons": [],
+          "listing_price_brl": 7000,
+          "detail_price_brl": 7000,
+          "visible_price_brl": null,
+          "structured_price_brl": 7000,
+          "title_specs": {
+            "ram_gb": null,
+            "storage_gb": null,
+            "gpu": null
+          },
+          "description_specs": {
+            "ram_gb": 48,
+            "storage_gb": 2048,
+            "gpu": "RTX 4060"
+          },
+          "cpu_confirmed": true,
+          "description_checked": true,
+          "detail_diagnostic": {
+            "state": "ready",
+            "http_status": 200,
+            "document_state": "interactive",
+            "description_found": true,
+            "price_found": true,
+            "structured_product_found": true,
+            "description_source": "structured",
+            "same_ad": true,
+            "body_length": 2138,
+            "wait_ms": 611,
+            "samples": 2
+          }
+        },
+        "description_evidence": "*ESSE JA É O VALOR MINIMO*onfigurações:Configurações e diferenciais:Processador: Intel Core i9-13900HX (13ª geração), de alto desempenho.Placa de vídeo: NVIDIA GeForce RTX 4060, com tecnologias NVIDIA.Memória RAM: 48GB DDR5 5600MHz, excelente para multitarefas.Armazenamento: 2TB SSD NVMe (2 unidades de 1TB).Tela: 16 polegadas IPS.Sistema: Windows 11 PROSAÚDE DA BATERIA EM 60%OBSERVAÇÃO SOBRE A BATERIA:A bateria apresenta desgaste acentuado, com saúde estimada em aproximadamente 40% da capacidade original. Recomenda-se a substituição para recuperar a autonomia. O notebook também apresenta desligamentos inesperados quando utilizado fora da tomada. Valor já considera essa condição.Equipamento disponível para testes presenciais, funcionando conectado ao carregador.*SOMENTE VENDA* *ESSE JÁ É O VALOR MINIMO!*",
+        "detail_title": "66821030",
+        "configuration_warnings": [],
+        "listing_observed_at": "2026-12-06T10:01:15.958Z"
+      }
+    },
+    {
+      "key": "1554864849",
+      "title": "Notebook ROG Strix G16 i7 RTX 4050 Tela 165Hz (Com Nota Fiscal + Caixa)",
+      "price_brl": 5700,
+      "card_fingerprint": "[\"Notebook ROG Strix G16 i7 RTX 4050 Tela 165Hz (Com Nota Fiscal + Caixa)\",5700,[],null,\"RTX 4050\"]",
+      "checked_at": "2026-12-06T10:02:42.177Z",
+      "item": {
+        "id": "1554864849",
+        "url": "https://mg.olx.com.br/belo-horizonte-e-regiao/informatica/notebooks/notebook-rog-strix-g16-i7-rtx-4050-tela-165hz-com-nota-fiscal-caixa-1554864849",
+        "title": "Notebook ROG Strix G16 i7 RTX 4050 Tela 165Hz (Com Nota Fiscal + Caixa)",
+        "cpu_term": "family:rog-strix-g16",
+        "search_terms": [
+          "family:rog-strix-g16"
+        ],
+        "description_discovery": true,
+        "price_brl": 5700,
+        "price_tracking": false,
+        "ram_gb": null,
+        "storage_gb": null,
+        "gpu": "RTX 4050",
+        "location": null,
+        "condition": "Usado - Excelente",
+        "status": "active",
+        "first_seen": null,
+        "last_seen": null,
+        "notes": null,
+        "desc_checked": true,
+        "validation": {
+          "version": 2,
+          "state": "pending",
+          "checked_at": "2026-12-06T10:02:42.175Z",
+          "reasons": [
+            "Especificação não confirmada: RAM",
+            "CPU não confirmada no anúncio"
+          ],
+          "listing_price_brl": 5700,
+          "detail_price_brl": 5700,
+          "visible_price_brl": null,
+          "structured_price_brl": 5700,
+          "title_specs": {
+            "ram_gb": null,
+            "storage_gb": null,
+            "gpu": "RTX 4050"
+          },
+          "description_specs": {
+            "ram_gb": null,
+            "storage_gb": null,
+            "gpu": "RTX 4050"
+          },
+          "cpu_confirmed": false,
+          "description_checked": true,
+          "detail_diagnostic": {
+            "state": "ready",
+            "http_status": 200,
+            "document_state": "interactive",
+            "description_found": true,
+            "price_found": true,
+            "structured_product_found": true,
+            "description_source": "structured",
+            "same_ad": true,
+            "body_length": 1740,
+            "wait_ms": 584,
+            "samples": 2
+          }
+        },
+        "description_evidence": "Notebook ROG Strix G16 | i7 13ª geração | RTX 4050 | 165 Hz-Acompanha carregador-Caixa original-Nota fiscal.Notebook gamer potente, ideal para jogos, estudos e programas pesados. Conta com design moderno e iluminação personalizávelEntre em contato para mais informações!",
+        "detail_title": "Notebook ROG Strix G16 i7 RTX 4050 Tela 165Hz (Com Nota Fiscal + Caixa) ",
+        "configuration_warnings": [
+          "Armazenamento não informado"
         ]
       }
     },
-    "new_details": 1
+    {
+      "key": "1528287230",
+      "title": "Asus Rog Strix G16 i7 13th RTX 4050",
+      "price_brl": 8000,
+      "card_fingerprint": "[\"Asus Rog Strix G16 i7 13th RTX 4050\",8000,[],null,\"RTX 4050\"]",
+      "checked_at": "2026-12-06T10:02:54.586Z",
+      "item": {
+        "id": "1528287230",
+        "url": "https://pa.olx.com.br/regiao-de-belem/informatica/notebooks/asus-rog-strix-g16-i7-13th-rtx-4050-1528287230",
+        "title": "Asus Rog Strix G16 i7 13th RTX 4050",
+        "cpu_term": "family:rog-strix-g16",
+        "search_terms": [
+          "family:rog-strix-g16"
+        ],
+        "description_discovery": true,
+        "price_brl": 8000,
+        "price_tracking": false,
+        "ram_gb": 16,
+        "storage_gb": 512,
+        "gpu": "RTX 4050",
+        "location": null,
+        "condition": "Usado - Excelente",
+        "status": "active",
+        "first_seen": null,
+        "last_seen": null,
+        "notes": null,
+        "desc_checked": true,
+        "validation": {
+          "version": 2,
+          "state": "rejected",
+          "checked_at": "2026-12-06T10:02:54.583Z",
+          "reasons": [
+            "Defeito ou avaria declarados no anúncio",
+            "RAM abaixo do mínimo de 32 GB",
+            "CPU não confirmada no anúncio"
+          ],
+          "listing_price_brl": 8000,
+          "detail_price_brl": 8000,
+          "visible_price_brl": null,
+          "structured_price_brl": 8000,
+          "title_specs": {
+            "ram_gb": null,
+            "storage_gb": null,
+            "gpu": "RTX 4050"
+          },
+          "description_specs": {
+            "ram_gb": 16,
+            "storage_gb": 512,
+            "gpu": "RTX 4050"
+          },
+          "cpu_confirmed": false,
+          "description_checked": true,
+          "detail_diagnostic": {
+            "state": "ready",
+            "http_status": 200,
+            "document_state": "interactive",
+            "description_found": true,
+            "price_found": true,
+            "structured_product_found": true,
+            "description_source": "structured",
+            "same_ad": true,
+            "body_length": 1731,
+            "wait_ms": 668,
+            "samples": 2
+          }
+        },
+        "description_evidence": "Notebook Gamer ASUS Rog Strix G16 Intel Core I7, 16 gb Ram, GeForce Rtx 4050, Ssd 512gb, 16\" Fhd, 165hz, Win 11 pro , vai com caixaSem avarias, nada a reclamar, motivo da venda: mudança, irei comprar um pc de mesa e não irei utilizar mais notebook.",
+        "detail_title": "Asus Rog Strix G16 i7 13th RTX 4050",
+        "configuration_warnings": []
+      }
+    }
+  ],
+  "metrics": {
+    "extra_details": 4,
+    "total_details": 4,
+    "detail_ms": 4786,
+    "recovered_validated": 2,
+    "cache_hits": 5,
+    "by_term": {
+      "13900hx": 2,
+      "family:rog-strix-g16": 2
+    },
+    "detail_yield": {
+      "13900hx": {
+        "reads": 2,
+        "validated_offers": 2,
+        "read_keys": [
+          "1556582862",
+          "1554730951"
+        ]
+      },
+      "family:rog-strix-g16": {
+        "reads": 2,
+        "validated_offers": 0,
+        "read_keys": [
+          "1554864849",
+          "1528287230"
+        ]
+      }
+    },
+    "new_details": 4
   }
 }
