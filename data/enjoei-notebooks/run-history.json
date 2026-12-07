@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T19:01:04.198Z",
+  "updated_at": "2026-12-07T11:01:53.835Z",
   "runs": [
     {
-      "run_id": "2026-12-06T19-01-02-006Z",
-      "committed_at": "2026-12-06T19:01:04.126Z",
-      "completed_at": "2026-12-06T19:01:04.106Z",
+      "run_id": "2026-12-07T11-01-44-418Z",
+      "committed_at": "2026-12-07T11:01:53.787Z",
+      "completed_at": "2026-12-07T11:01:53.771Z",
       "outcome": "success",
       "partial": false,
-      "duration_ms": 2100,
+      "duration_ms": 9353,
       "item_count": 20,
       "quarantined_item_count": 0,
       "metadata": {
@@ -18,6 +18,24 @@
         "incomplete_term_count": 0,
         "collection_started_at": "2026-10-15T11:01:00.934Z",
         "quarantined_item_count": 0
+      }
+    },
+    {
+      "run_id": "2026-12-06T19-01-02-006Z",
+      "committed_at": "2026-12-06T19:01:04.126Z",
+      "completed_at": "2026-12-06T19:01:04.106Z",
+      "outcome": "success",
+      "partial": false,
+      "duration_ms": 2100,
+      "item_count": 20,
+      "metadata": {
+        "source": "enjoei-notebooks",
+        "collected_count": 0,
+        "failed_term_count": 0,
+        "incomplete_term_count": 0,
+        "collection_started_at": "2026-10-15T11:01:00.934Z",
+        "quarantined_item_count": 0,
+        "in_progress": false
       }
     },
     {
@@ -2122,22 +2140,6 @@
       "run_id": "2026-09-30T19-50-25-849Z",
       "committed_at": "2026-09-30T19:50:40.795Z",
       "completed_at": "2026-09-30T19:50:40.795Z",
-      "outcome": "partial",
-      "partial": true,
-      "duration_ms": null,
-      "item_count": 20,
-      "metadata": {
-        "source": "enjoei-notebooks",
-        "collected_count": 0,
-        "failed_term_count": 0,
-        "quarantined_item_count": 0,
-        "in_progress": false
-      }
-    },
-    {
-      "run_id": "2026-09-30T19-36-54-157Z",
-      "committed_at": "2026-09-30T19:37:10.636Z",
-      "completed_at": "2026-09-30T19:37:10.636Z",
       "outcome": "partial",
       "partial": true,
       "duration_ms": null,
