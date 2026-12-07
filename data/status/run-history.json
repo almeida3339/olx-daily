@@ -1,32 +1,17 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T19:01:17.937Z",
+  "updated_at": "2026-12-07T19:03:23.246Z",
   "runs": [
     {
-      "run_id": "8404a932-5a7f-437b-9fcb-8c63c2465f70",
-      "completed_at": "2026-12-07T19:01:17.936Z",
+      "run_id": "15ac5a3a-6f66-4978-ad2e-e04561345a0d",
+      "completed_at": "2026-12-07T19:03:23.235Z",
       "outcome": "partial",
       "partial": true,
-      "duration_ms": 6382,
-      "item_count": 0,
+      "duration_ms": 194390,
+      "item_count": 2,
       "quarantined_item_count": 0,
       "metadata": {
-        "source": "ci",
-        "monitor_errors": 0,
-        "monitor_failures": [],
-        "pending_notifications": 0
-      }
-    },
-    {
-      "run_id": "68b56104-2f6c-4692-a87c-981320d84ed8",
-      "completed_at": "2026-12-07T11:01:54.274Z",
-      "outcome": "partial",
-      "partial": true,
-      "duration_ms": 9930,
-      "item_count": 0,
-      "quarantined_item_count": 0,
-      "metadata": {
-        "source": "ci",
+        "source": "local",
         "monitor_errors": 0,
         "monitor_failures": [],
         "pending_notifications": 0
@@ -1861,6 +1846,23 @@
           "OnePlus Buds Pro 3: Saiu com código 1: Listagem incompleta; aguardando 30 s e tentando uma vez em nova aba.\n  Aviso: termo \"buds pro 3\" em https://www.olx.com.br/brasil falhou — page.evaluate: Target page, context or browser has been closed\n  Aviso: termo \"buds 3 pro\" em https://www.olx.com.br/brasil falhou — page.goto: Target page, context or browser has been closed",
           "Google Pixel Watch 4: Saiu com código 1: Aviso: coleta OLX falhou — Cloudflare: OLX em pausa até 2026-10-14T17:25:23.663Z; acesso recusado pelo site, sem verificação interativa disponível.",
           "Google Pixel Watch 5: Saiu com código 1: Aviso: coleta OLX falhou — browserType.launchPersistentContext: Chromium distribution 'chrome' is not found at C:\\Users\\docra\\AppData\\Local\\Google\\Chrome\\Application\\chrome.exe\nRun \"npx playwright install chrome\""
+        ],
+        "pending_notifications": 0
+      }
+    },
+    {
+      "run_id": "d25a0b49-b4d7-46ac-a068-5e7cbc8ed200",
+      "completed_at": "2026-10-13T17:26:59.761Z",
+      "outcome": "failed",
+      "partial": true,
+      "duration_ms": 3156660,
+      "item_count": 0,
+      "quarantined_item_count": 0,
+      "metadata": {
+        "source": "local",
+        "monitor_errors": 1,
+        "monitor_failures": [
+          "Google Pixel Watch 4: Saiu com código 1: Aviso: termo \"pixel watch 4\" em https://www.olx.com.br/brasil falhou — Cloudflare recusou o acesso à OLX; não há verificação interativa (Ray ID: a4a00b141f13156d).\nOLX bloqueada; demais consultas da fonte interrompidas e anúncios anteriores preservados."
         ],
         "pending_notifications": 0
       }
