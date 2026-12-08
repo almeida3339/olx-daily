@@ -1,32 +1,17 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T19:02:24.476Z",
+  "updated_at": "2026-12-08T19:03:59.667Z",
   "runs": [
     {
-      "run_id": "6eee035b-d4e3-41cf-b9ad-ea02902055c3",
-      "completed_at": "2026-12-08T19:02:24.475Z",
+      "run_id": "6b0c53ec-9ec2-40cf-8a86-6675d24ebf0c",
+      "completed_at": "2026-12-08T19:03:59.665Z",
       "outcome": "partial",
       "partial": true,
-      "duration_ms": 4650,
-      "item_count": 0,
+      "duration_ms": 229957,
+      "item_count": 2,
       "quarantined_item_count": 0,
       "metadata": {
-        "source": "ci",
-        "monitor_errors": 0,
-        "monitor_failures": [],
-        "pending_notifications": 0
-      }
-    },
-    {
-      "run_id": "8602b939-a454-4c72-bc55-ae8722df2b7e",
-      "completed_at": "2026-12-08T11:02:05.196Z",
-      "outcome": "partial",
-      "partial": true,
-      "duration_ms": 11321,
-      "item_count": 0,
-      "quarantined_item_count": 0,
-      "metadata": {
-        "source": "ci",
+        "source": "local",
         "monitor_errors": 0,
         "monitor_failures": [],
         "pending_notifications": 0
@@ -1854,6 +1839,23 @@
         "monitor_errors": 1,
         "monitor_failures": [
           "Google Pixel Watch 4: Saiu com código 1: Aviso: coleta OLX falhou — Cloudflare: OLX em pausa até 2026-10-15T23:57:05.867Z; acesso recusado pelo site, sem verificação interativa disponível."
+        ],
+        "pending_notifications": 0
+      }
+    },
+    {
+      "run_id": "079c460a-b90e-4e8f-a77f-906342bc1ba6",
+      "completed_at": "2026-10-14T19:53:39.318Z",
+      "outcome": "failed",
+      "partial": true,
+      "duration_ms": 3212399,
+      "item_count": 0,
+      "quarantined_item_count": 0,
+      "metadata": {
+        "source": "local",
+        "monitor_errors": 1,
+        "monitor_failures": [
+          "Google Pixel Watch 4: Saiu com código 1: Aviso: termo \"pixel watch 4\" em https://www.olx.com.br/brasil falhou — Cloudflare recusou o acesso à OLX; não há verificação interativa (Ray ID: a4a91f36897b1e65).\nOLX bloqueada; demais consultas da fonte interrompidas e anúncios anteriores preservados."
         ],
         "pending_notifications": 0
       }

@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "run_id": "2026-12-08T10-03-17-859Z",
-  "committed_at": "2026-12-08T10:03:18.077Z",
-  "snapshot": "runs/2026-12-08T10-03-17-859Z/snapshot.json",
-  "report": "runs/2026-12-08T10-03-17-859Z/report.md",
+  "run_id": "2026-12-08T19-03-03-827Z",
+  "committed_at": "2026-12-08T19:03:03.994Z",
+  "snapshot": "runs/2026-12-08T19-03-03-827Z/snapshot.json",
+  "report": "runs/2026-12-08T19-03-03-827Z/report.md",
   "quarantine": null,
   "summary": {
     "schema_version": 1,
-    "collected_at": "2026-12-08T10:03:17.859Z",
+    "collected_at": "2026-12-08T19:03:03.827Z",
     "execution": "success",
     "issues": [
-      "Listagem incompleta: limite de 12 cards ou próxima página pendente",
-      "Listagem incompleta: limite de 72 cards ou próxima página pendente; 6 ficha(s) aguardando leitura dentro dos limites da rodada"
+      "Listagem incompleta: limite de 90 cards ou próxima página pendente; 2 ficha(s) aguardando leitura dentro dos limites da rodada; 9 candidato(s) fora da fila pelo limite da família",
+      "Listagem incompleta: limite de 60 cards ou próxima página pendente; 5 ficha(s) aguardando leitura dentro dos limites da rodada"
     ],
     "coverage": {
       "status": "partial",
@@ -19,8 +19,8 @@
       "completed": 6,
       "incomplete": 2,
       "deferred": 0,
-      "pending_descriptions": 41,
-      "pending_candidates": 47,
+      "pending_descriptions": 38,
+      "pending_candidates": 46,
       "pending_details": 0,
       "heuristic_stops": [],
       "heuristic_reasons": {},
@@ -30,41 +30,43 @@
           "min_price_brl": 2000,
           "max_price_brl": 8000,
           "scheduled_terms": [
+            "family:helios-neo-16",
             "14700hx",
             "13980hx",
             "14900hx",
             "13900hx",
-            "7845hx",
-            "8840hx",
-            "aimax390",
-            "hx470"
+            "290hx",
+            "9955hx",
+            "aimax395"
           ],
           "completed_terms": [
             "14700hx",
+            "13980hx",
             "13900hx",
-            "7845hx",
-            "8840hx",
-            "aimax390",
-            "hx470"
+            "290hx",
+            "9955hx",
+            "aimax395"
           ],
           "incomplete_terms": [
-            "13980hx",
+            "family:helios-neo-16",
             "14900hx"
           ],
-          "pending_details": 6,
-          "queued_candidates": 41,
-          "pending_candidates": 47,
+          "pending_details": 7,
+          "excluded_from_detail_queue": 9,
+          "queued_candidates": 38,
+          "pending_candidates": 46,
           "scheduled": 8,
           "completed": 6,
           "incomplete": 2,
           "status": "partial",
           "waiting_for_configuration": 30,
-          "ready_for_detail": 11
+          "ready_for_detail": 8
         },
         "tracking": {
           "min_price_brl": 8000,
           "max_price_brl": 10000,
           "scheduled_terms": [
+            "family:helios-neo-16",
             "14700hx",
             "14900hx",
             "13900hx"
@@ -74,15 +76,16 @@
             "13900hx"
           ],
           "incomplete_terms": [
+            "family:helios-neo-16",
             "14900hx"
           ],
           "pending_details": 0,
           "min_price_exclusive": true,
           "queued_candidates": 0,
           "pending_candidates": 0,
-          "scheduled": 3,
+          "scheduled": 4,
           "completed": 2,
-          "incomplete": 1,
+          "incomplete": 2,
           "status": "partial",
           "listing_items": 19
         }
@@ -91,9 +94,9 @@
     "findings": {
       "new_items": [
         {
-          "id": "1558423725",
+          "id": "1557498794",
           "title": "Notebook - Asus Rog Strix i9 14° Geração- 32 GB RAM - 1TB NVME SSD - RTX 4060 (8GB )",
-          "url": "https://df.olx.com.br/distrito-federal-e-regiao/informatica/notebooks/notebook-asus-rog-strix-i9-14-geracao-32-gb-ram-1tb-nvme-ssd-rtx-4060-8gb-1558423725",
+          "url": "https://df.olx.com.br/distrito-federal-e-regiao/informatica/notebooks/notebook-asus-rog-strix-i9-14-geracao-32-gb-ram-1tb-nvme-ssd-rtx-4060-8gb--1557498794",
           "price_brl": 7999,
           "price_labels": [
             "Atende aos filtros",
@@ -101,9 +104,9 @@
           ]
         },
         {
-          "id": "1558139874",
+          "id": "1556459129",
           "title": "Notebook - Asus Rog Strix i9 14° Geração- 32 GB RAM - 1TB NVME SSD - RTX 4060 (8GB )",
-          "url": "https://df.olx.com.br/distrito-federal-e-regiao/informatica/notebooks/notebook-asus-rog-strix-i9-14-geracao-32-gb-ram-1tb-nvme-ssd-rtx-4060-8gb-1558139874",
+          "url": "https://df.olx.com.br/distrito-federal-e-regiao/informatica/notebooks/notebook-asus-rog-strix-i9-14-geracao-32-gb-ram-1tb-nvme-ssd-rtx-4060-8gb-1556459129",
           "price_brl": 7999,
           "price_labels": [
             "Atende aos filtros",
@@ -112,27 +115,27 @@
         }
       ],
       "price_changes": [],
-      "active_count": 5,
-      "pending_count": 47,
+      "active_count": 7,
+      "pending_count": 46,
       "new_count": 2,
       "price_count": 0
     }
   },
   "checksums": {
-    "snapshot_sha256": "c224e6eed2b70af085ccc3cff007c91aff9b683f3588865ee406996a1f03328c",
-    "report_sha256": "9af10dece31975933bf886d34d916bb2cd99a8b3e432b8bb2a852c8c2334ed72"
+    "snapshot_sha256": "917e875566bc11768e73486db8be17e70b2c18a5c9a1ab7705fc8667b117e0bd",
+    "report_sha256": "21037c0c666d123400575f1a01ff50c8f0345de0bbe823c6f424637588db1d74"
   },
   "metadata": {
     "source": "olx-notebooks",
     "transport": "cdp",
-    "collection_started_at": "2026-12-08T10:00:18.548Z",
-    "collected_count": 32,
+    "collection_started_at": "2026-12-08T19:00:17.658Z",
+    "collected_count": 37,
     "failed_term_count": 2,
     "successful_term_count": 6,
     "in_progress": false,
-    "validated_count": 4,
-    "pending_count": 8,
-    "rejected_count": 4,
+    "validated_count": 6,
+    "pending_count": 9,
+    "rejected_count": 5,
     "quarantined_item_count": 0
   }
 }
