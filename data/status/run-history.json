@@ -1,7 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T10:04:17.328Z",
+  "updated_at": "2026-12-08T11:02:05.197Z",
   "runs": [
+    {
+      "run_id": "8602b939-a454-4c72-bc55-ae8722df2b7e",
+      "completed_at": "2026-12-08T11:02:05.196Z",
+      "outcome": "partial",
+      "partial": true,
+      "duration_ms": 11321,
+      "item_count": 0,
+      "quarantined_item_count": 0,
+      "metadata": {
+        "source": "ci",
+        "monitor_errors": 0,
+        "monitor_failures": [],
+        "pending_notifications": 0
+      }
+    },
     {
       "run_id": "6af156be-8a2c-4b8a-b0b5-0f303e78d4cc",
       "completed_at": "2026-12-08T10:04:17.315Z",
@@ -1841,26 +1856,6 @@
         "monitor_errors": 1,
         "monitor_failures": [
           "Google Pixel Watch 4: Saiu com código 1: Aviso: termo \"pixel watch 4\" em https://www.olx.com.br/brasil falhou — Cloudflare recusou o acesso à OLX; não há verificação interativa (Ray ID: a4a91f36897b1e65).\nOLX bloqueada; demais consultas da fonte interrompidas e anúncios anteriores preservados."
-        ],
-        "pending_notifications": 0
-      }
-    },
-    {
-      "run_id": "97bfe51a-04c1-4bb3-aa9f-232f599cb169",
-      "completed_at": "2026-10-14T11:33:47.023Z",
-      "outcome": "failed",
-      "partial": true,
-      "duration_ms": 5620085,
-      "item_count": 0,
-      "quarantined_item_count": 0,
-      "metadata": {
-        "source": "local",
-        "monitor_errors": 4,
-        "monitor_failures": [
-          "Melanger: Saiu com código 1: Listagem incompleta; aguardando 30 s e tentando uma vez em nova aba.\n  Aviso: termo \"melanger\" em https://www.olx.com.br/eletro/eletroportateis-para-cozinha-e-limpeza falhou — timeout: OLX não expôs cards nem uma mensagem de busca vazia (página: \"melanger\" - Eletroportáteis Para Cozinha e Limpeza no Brasil)\n  Listagem incompleta; aguardando 30 s e tentando uma vez em nova aba.\n  Aviso: termo \"melanger\" em https://www.olx.com.br/comercio-e-escritorio/gastronomia falhou — page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.olx.com.br/comercio-e-escritorio/gastronomia?[redacted]\", waiting until \"domcontentloaded\"",
-          "OnePlus Buds Pro 3: Saiu com código 1: Listagem incompleta; aguardando 30 s e tentando uma vez em nova aba.\n  Aviso: termo \"buds pro 3\" em https://www.olx.com.br/brasil falhou — page.evaluate: Target page, context or browser has been closed\n  Aviso: termo \"buds 3 pro\" em https://www.olx.com.br/brasil falhou — page.goto: Target page, context or browser has been closed",
-          "Google Pixel Watch 4: Saiu com código 1: Aviso: coleta OLX falhou — Cloudflare: OLX em pausa até 2026-10-14T17:25:23.663Z; acesso recusado pelo site, sem verificação interativa disponível.",
-          "Google Pixel Watch 5: Saiu com código 1: Aviso: coleta OLX falhou — browserType.launchPersistentContext: Chromium distribution 'chrome' is not found at C:\\Users\\docra\\AppData\\Local\\Google\\Chrome\\Application\\chrome.exe\nRun \"npx playwright install chrome\""
         ],
         "pending_notifications": 0
       }
