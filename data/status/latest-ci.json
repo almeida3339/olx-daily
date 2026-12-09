@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T11:01:59.470Z",
+  "generated_at": "2026-12-09T19:01:24.327Z",
   "source": "ci",
   "delivery": {
     "email": "skipped",
@@ -44,7 +44,7 @@
       {
         "source": "enjoei-notebooks",
         "status": "success",
-        "completed_terms": 11,
+        "completed_terms": 13,
         "incomplete_terms": 0,
         "deferred_terms": 0,
         "pending_candidates": 0,
@@ -53,7 +53,7 @@
       {
         "source": "enjoei",
         "status": "partial",
-        "completed_terms": 8,
+        "completed_terms": 4,
         "incomplete_terms": 0,
         "deferred_terms": 0,
         "pending_candidates": 4,
@@ -196,12 +196,14 @@
       },
       {
         "source": "oled-monitores",
-        "status": "partial",
-        "completed_terms": 3,
+        "status": "deferred",
+        "completed_terms": 0,
         "incomplete_terms": 0,
-        "deferred_terms": 0,
+        "deferred_terms": 21,
         "pending_candidates": 1,
-        "reasons": []
+        "reasons": [
+          "OLX: consultas adiadas. Retomada suspensa após bloqueios repetidos. Aguarda verificação manual."
+        ]
       }
     ],
     "warnings": [
@@ -217,8 +219,10 @@
       },
       {
         "source": "oled-monitores",
-        "status": "partial",
-        "reasons": []
+        "status": "deferred",
+        "reasons": [
+          "OLX: consultas adiadas. Retomada suspensa após bloqueios repetidos. Aguarda verificação manual."
+        ]
       }
     ],
     "errors": []
@@ -446,13 +450,14 @@
     "0827c7a2-3d4d-4e2c-ab0a-a9d45eeb584c",
     "307e9bf4-a163-4804-aad0-106f239892d4",
     "d2eb7fb5-dcc2-49f7-9c18-f56f6a46ccdb",
-    "c3e4ed4c-97b7-46ee-ab69-435d98e02ad3"
+    "c3e4ed4c-97b7-46ee-ab69-435d98e02ad3",
+    "4b98d3b2-f608-4e80-ac21-0ce5621d3c44"
   ],
   "round_summary": {
     "schema_version": 1,
-    "run_id": "db1aa04f-adb2-4e86-8de6-71e9a59465f8",
-    "started_at": "2026-12-09T11:01:59.470Z",
-    "completed_at": "2026-12-09T11:02:05.735Z",
+    "run_id": "4588b272-bc4e-444d-9067-5d88eb02b5dc",
+    "started_at": "2026-12-09T19:01:24.327Z",
+    "completed_at": "2026-12-09T19:01:31.450Z",
     "execution": "success",
     "delivery": {
       "email": "skipped",
@@ -464,13 +469,13 @@
         "label": "Enjoei Notebooks",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-09T11:02:05.623Z",
+          "collected_at": "2026-12-09T19:01:31.337Z",
           "execution": "success",
           "issues": [],
           "coverage": {
             "status": "complete",
-            "scheduled": 11,
-            "completed": 11,
+            "scheduled": 13,
+            "completed": 13,
             "incomplete": 0,
             "deferred": 0,
             "pending_descriptions": 0,
@@ -494,13 +499,13 @@
         "label": "Enjoei Tênis 42",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-09T11:02:04.294Z",
+          "collected_at": "2026-12-09T19:01:27.696Z",
           "execution": "success",
           "issues": [],
           "coverage": {
             "status": "partial",
-            "scheduled": 8,
-            "completed": 8,
+            "scheduled": 4,
+            "completed": 4,
             "incomplete": 0,
             "deferred": 0,
             "pending_descriptions": 0,
@@ -528,7 +533,7 @@
         "label": "Enjoei Calças Zegna 40",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-09T11:01:59.821Z",
+          "collected_at": "2026-12-09T19:01:24.848Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -555,7 +560,7 @@
         "label": "Enjoei Jeans Ricardo Almeida 40",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-09T11:02:02.696Z",
+          "collected_at": "2026-12-09T19:01:24.870Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -585,7 +590,7 @@
         "label": "Enjoei Jeans Jacob Cohën 40",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-09T11:02:00.222Z",
+          "collected_at": "2026-12-09T19:01:24.824Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -615,7 +620,7 @@
         "label": "Enjoei Jeans Brunello Cucinelli 40",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-09T11:02:00.323Z",
+          "collected_at": "2026-12-09T19:01:24.848Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -645,7 +650,7 @@
         "label": "Enjoei Jeans Momotaro Jeans 40",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-09T11:02:00.178Z",
+          "collected_at": "2026-12-09T19:01:24.881Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -675,7 +680,7 @@
         "label": "Enjoei Jeans Pure Blue Japan (PBJ) 40",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-09T11:02:01.361Z",
+          "collected_at": "2026-12-09T19:01:26.144Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -705,7 +710,7 @@
         "label": "Enjoei Jeans The Strike Gold 40",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-09T11:02:01.916Z",
+          "collected_at": "2026-12-09T19:01:26.763Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -735,7 +740,7 @@
         "label": "Enjoei Jeans Kapital 40",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-09T11:02:02.459Z",
+          "collected_at": "2026-12-09T19:01:27.349Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -765,7 +770,7 @@
         "label": "Enjoei Jeans Fullcount 40",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-09T11:02:02.989Z",
+          "collected_at": "2026-12-09T19:01:27.947Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -795,7 +800,7 @@
         "label": "Enjoei Jeans OrSlow 40",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-09T11:02:04.034Z",
+          "collected_at": "2026-12-09T19:01:28.992Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -825,7 +830,7 @@
         "label": "Lifefactory",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-09T11:02:00.037Z",
+          "collected_at": "2026-12-09T19:01:26.473Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -855,7 +860,7 @@
         "label": "Tela Book3",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-09T11:02:00.575Z",
+          "collected_at": "2026-12-09T19:01:27.043Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -885,7 +890,7 @@
         "label": "Melanger",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-09T11:02:01.125Z",
+          "collected_at": "2026-12-09T19:01:27.553Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -915,7 +920,7 @@
         "label": "OnePlus Buds Pro 3",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-09T11:02:02.664Z",
+          "collected_at": "2026-12-09T19:01:29.138Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -945,7 +950,7 @@
         "label": "Google Pixel Watch 5",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-09T11:02:03.401Z",
+          "collected_at": "2026-12-09T19:01:29.613Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -975,15 +980,17 @@
         "label": "Monitores OLED",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-09T11:02:05.356Z",
+          "collected_at": "2026-12-09T19:01:29.904Z",
           "execution": "success",
-          "issues": [],
+          "issues": [
+            "OLX: consultas adiadas. Retomada suspensa após bloqueios repetidos. Aguarda verificação manual."
+          ],
           "coverage": {
-            "status": "partial",
-            "scheduled": 3,
-            "completed": 3,
+            "status": "deferred",
+            "scheduled": 0,
+            "completed": 0,
             "incomplete": 0,
-            "deferred": 0,
+            "deferred": 21,
             "pending_descriptions": 0,
             "pending_candidates": 1,
             "pending_details": 0,
