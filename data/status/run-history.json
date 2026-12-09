@@ -1,7 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T19:03:59.667Z",
+  "updated_at": "2026-12-09T10:03:30.926Z",
   "runs": [
+    {
+      "run_id": "54c04de3-f608-4937-87af-e5cb7330a8da",
+      "completed_at": "2026-12-09T10:03:30.920Z",
+      "outcome": "partial",
+      "partial": true,
+      "duration_ms": 200133,
+      "item_count": 2,
+      "quarantined_item_count": 0,
+      "metadata": {
+        "source": "local",
+        "monitor_errors": 0,
+        "monitor_failures": [],
+        "pending_notifications": 0
+      }
+    },
     {
       "run_id": "6b0c53ec-9ec2-40cf-8a86-6675d24ebf0c",
       "completed_at": "2026-12-08T19:03:59.665Z",
@@ -1839,23 +1854,6 @@
         "monitor_errors": 1,
         "monitor_failures": [
           "Google Pixel Watch 4: Saiu com código 1: Aviso: coleta OLX falhou — Cloudflare: OLX em pausa até 2026-10-15T23:57:05.867Z; acesso recusado pelo site, sem verificação interativa disponível."
-        ],
-        "pending_notifications": 0
-      }
-    },
-    {
-      "run_id": "079c460a-b90e-4e8f-a77f-906342bc1ba6",
-      "completed_at": "2026-10-14T19:53:39.318Z",
-      "outcome": "failed",
-      "partial": true,
-      "duration_ms": 3212399,
-      "item_count": 0,
-      "quarantined_item_count": 0,
-      "metadata": {
-        "source": "local",
-        "monitor_errors": 1,
-        "monitor_failures": [
-          "Google Pixel Watch 4: Saiu com código 1: Aviso: termo \"pixel watch 4\" em https://www.olx.com.br/brasil falhou — Cloudflare recusou o acesso à OLX; não há verificação interativa (Ray ID: a4a91f36897b1e65).\nOLX bloqueada; demais consultas da fonte interrompidas e anúncios anteriores preservados."
         ],
         "pending_notifications": 0
       }
