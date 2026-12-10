@@ -1,7 +1,23 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T11:01:23.137Z",
+  "updated_at": "2026-12-10T19:01:56.659Z",
   "runs": [
+    {
+      "run_id": "2026-12-10T19-01-56-192Z",
+      "committed_at": "2026-12-10T19:01:56.629Z",
+      "completed_at": "2026-12-10T19:01:56.604Z",
+      "outcome": "success",
+      "partial": false,
+      "duration_ms": 412,
+      "item_count": 2,
+      "quarantined_item_count": 0,
+      "metadata": {
+        "source": "lifefactory",
+        "label": "Lifefactory",
+        "collected_count": 1,
+        "quarantined_item_count": 0
+      }
+    },
     {
       "run_id": "2026-12-10T11-01-22-837Z",
       "committed_at": "2026-12-10T11:01:23.072Z",
@@ -10,12 +26,12 @@
       "partial": false,
       "duration_ms": 205,
       "item_count": 2,
-      "quarantined_item_count": 0,
       "metadata": {
         "source": "lifefactory",
         "label": "Lifefactory",
         "collected_count": 1,
-        "quarantined_item_count": 0
+        "quarantined_item_count": 0,
+        "in_progress": false
       }
     },
     {
@@ -1897,22 +1913,6 @@
       "outcome": "success",
       "partial": false,
       "duration_ms": 569,
-      "item_count": 2,
-      "metadata": {
-        "source": "lifefactory",
-        "label": "Lifefactory",
-        "collected_count": 1,
-        "quarantined_item_count": 0,
-        "in_progress": false
-      }
-    },
-    {
-      "run_id": "2026-11-10T11-01-15-383Z",
-      "committed_at": "2026-11-10T11:01:15.658Z",
-      "completed_at": "2026-11-10T11:01:15.626Z",
-      "outcome": "success",
-      "partial": false,
-      "duration_ms": 243,
       "item_count": 2,
       "metadata": {
         "source": "lifefactory",
