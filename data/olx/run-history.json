@@ -1,7 +1,30 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T19:02:36.029Z",
+  "updated_at": "2026-12-10T10:03:06.086Z",
   "runs": [
+    {
+      "run_id": "2026-12-10T10-03-05-142Z",
+      "committed_at": "2026-12-10T10:03:05.314Z",
+      "completed_at": "2026-12-10T10:03:05.142Z",
+      "outcome": "partial",
+      "partial": true,
+      "duration_ms": 167801,
+      "item_count": 464,
+      "quarantined_item_count": 0,
+      "metadata": {
+        "source": "olx-notebooks",
+        "transport": "cdp",
+        "collection_started_at": "2026-12-10T10:00:17.341Z",
+        "collected_count": 47,
+        "failed_term_count": 2,
+        "successful_term_count": 3,
+        "in_progress": false,
+        "validated_count": 4,
+        "pending_count": 18,
+        "rejected_count": 8,
+        "quarantined_item_count": 0
+      }
+    },
     {
       "run_id": "2026-12-09T19-02-35-281Z",
       "committed_at": "2026-12-09T19:02:35.377Z",
@@ -10,7 +33,6 @@
       "partial": true,
       "duration_ms": 138655,
       "item_count": 463,
-      "quarantined_item_count": 0,
       "metadata": {
         "source": "olx-notebooks",
         "transport": "cdp",
@@ -2617,28 +2639,6 @@
         "in_progress": true,
         "validated_count": 3,
         "pending_count": 5,
-        "rejected_count": 4,
-        "quarantined_item_count": 0
-      }
-    },
-    {
-      "run_id": "2026-10-12T19-01-43-900Z",
-      "committed_at": "2026-10-12T19:01:43.976Z",
-      "completed_at": "2026-10-12T19:01:43.900Z",
-      "outcome": "success",
-      "partial": false,
-      "duration_ms": 79185,
-      "item_count": 277,
-      "metadata": {
-        "source": "olx-notebooks",
-        "transport": "cdp",
-        "collection_started_at": "2026-10-12T19:00:24.715Z",
-        "collected_count": 10,
-        "failed_term_count": 0,
-        "successful_term_count": 6,
-        "in_progress": false,
-        "validated_count": 2,
-        "pending_count": 4,
         "rejected_count": 4,
         "quarantined_item_count": 0
       }
