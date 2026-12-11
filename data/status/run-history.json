@@ -1,7 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T10:03:24.199Z",
+  "updated_at": "2026-12-11T11:01:25.331Z",
   "runs": [
+    {
+      "run_id": "61238158-e64d-4bef-bc56-ab3d7654047d",
+      "completed_at": "2026-12-11T11:01:25.329Z",
+      "outcome": "partial",
+      "partial": true,
+      "duration_ms": 5601,
+      "item_count": 0,
+      "quarantined_item_count": 0,
+      "metadata": {
+        "source": "ci",
+        "monitor_errors": 0,
+        "monitor_failures": [],
+        "pending_notifications": 0
+      }
+    },
     {
       "run_id": "b6e3ff3e-caa8-43d0-bd44-4286ac7629a1",
       "completed_at": "2026-12-11T10:03:24.185Z",
@@ -1827,24 +1842,6 @@
         "monitor_failures": [
           "OLX: Saiu com código 1: Coleta OLX parcial: 1 falha(s). Dados coletados e anúncios dos termos sem cobertura foram preservados.\nMonitor OLX falhou com exit code 1.\r\nNo C:\\Users\\docra\\downloads\\olx-daily\\scripts\\run-olx-monitor.ps1:88 caractere:5\r\n+     throw \"Monitor OLX falhou com exit code $LASTEXITCODE.\"\r\n+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\r\n    + CategoryInfo          : OperationStopped: (Monitor OLX falhou com exit code 1.:String) [], RuntimeException\r\n    + FullyQualifiedErrorId : Monitor OLX falhou com exit code 1.",
           "Monitores OLED: Saiu com código 1: Aviso: termo \"aw2726dm\" em https://www.olx.com.br/brasil/informatica/monitores falhou — Cloudflare recusou o acesso à OLX; não há verificação interativa (Ray ID: a4be79cbff9d5f0f).\nOLX bloqueada; demais consultas da fonte interrompidas e anúncios anteriores preservados.\nColeta OLED parcial: 10 consulta(s) incompleta(s), 0 adiada(s).\nOLX:aw2726dm: Cloudflare recusou o acesso à OLX; não há verificação interativa (Ray ID: a4be79cbff9d5f0f).\nOLX:aw2725d: Consulta não executada após interrupção\nOLX:aw2725df: Consulta não executada após interrupção"
-        ],
-        "pending_notifications": 0
-      }
-    },
-    {
-      "run_id": "bb5b499a-2689-4b3d-ba39-13a4773f63bd",
-      "completed_at": "2026-10-16T19:03:23.000Z",
-      "outcome": "failed",
-      "partial": true,
-      "duration_ms": 194308,
-      "item_count": 0,
-      "quarantined_item_count": 0,
-      "metadata": {
-        "source": "local",
-        "monitor_errors": 2,
-        "monitor_failures": [
-          "OLX: Saiu com código 1: Coleta OLX parcial: 6 falha(s). Dados coletados e anúncios dos termos sem cobertura foram preservados.\nMonitor OLX falhou com exit code 1.\r\nNo C:\\Users\\docra\\downloads\\olx-daily\\scripts\\run-olx-monitor.ps1:88 caractere:5\r\n+     throw \"Monitor OLX falhou com exit code $LASTEXITCODE.\"\r\n+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\r\n    + CategoryInfo          : OperationStopped: (Monitor OLX falhou com exit code 1.:String) [], RuntimeException\r\n    + FullyQualifiedErrorId : Monitor OLX falhou com exit code 1.",
-          "Monitores OLED: Saiu com código 1"
         ],
         "pending_notifications": 0
       }
