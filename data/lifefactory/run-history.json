@@ -1,7 +1,23 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T19:03:42.349Z",
+  "updated_at": "2026-12-11T10:02:35.849Z",
   "runs": [
+    {
+      "run_id": "2026-12-11T10-02-34-019Z",
+      "committed_at": "2026-12-11T10:02:35.126Z",
+      "completed_at": "2026-12-11T10:02:35.118Z",
+      "outcome": "deferred",
+      "partial": true,
+      "duration_ms": 1099,
+      "item_count": 2,
+      "quarantined_item_count": 0,
+      "metadata": {
+        "source": "lifefactory",
+        "label": "Lifefactory",
+        "collected_count": 1,
+        "quarantined_item_count": 0
+      }
+    },
     {
       "run_id": "2026-12-10T19-03-40-275Z",
       "committed_at": "2026-12-10T19:03:41.767Z",
@@ -10,12 +26,44 @@
       "partial": true,
       "duration_ms": 1481,
       "item_count": 2,
-      "quarantined_item_count": 0,
       "metadata": {
         "source": "lifefactory",
         "label": "Lifefactory",
         "collected_count": 1,
-        "quarantined_item_count": 0
+        "quarantined_item_count": 0,
+        "in_progress": false
+      }
+    },
+    {
+      "run_id": "2026-12-10T19-01-56-192Z",
+      "committed_at": "2026-12-10T19:01:56.629Z",
+      "completed_at": "2026-12-10T19:01:56.604Z",
+      "outcome": "success",
+      "partial": false,
+      "duration_ms": 412,
+      "item_count": 2,
+      "metadata": {
+        "source": "lifefactory",
+        "label": "Lifefactory",
+        "collected_count": 1,
+        "quarantined_item_count": 0,
+        "in_progress": false
+      }
+    },
+    {
+      "run_id": "2026-12-10T11-01-22-837Z",
+      "committed_at": "2026-12-10T11:01:23.072Z",
+      "completed_at": "2026-12-10T11:01:23.042Z",
+      "outcome": "success",
+      "partial": false,
+      "duration_ms": 205,
+      "item_count": 2,
+      "metadata": {
+        "source": "lifefactory",
+        "label": "Lifefactory",
+        "collected_count": 1,
+        "quarantined_item_count": 0,
+        "in_progress": false
       }
     },
     {
@@ -1865,54 +1913,6 @@
       "outcome": "deferred",
       "partial": true,
       "duration_ms": 805,
-      "item_count": 2,
-      "metadata": {
-        "source": "lifefactory",
-        "label": "Lifefactory",
-        "collected_count": 1,
-        "quarantined_item_count": 0,
-        "in_progress": false
-      }
-    },
-    {
-      "run_id": "2026-11-10T19-02-17-633Z",
-      "committed_at": "2026-11-10T19:02:18.896Z",
-      "completed_at": "2026-11-10T19:02:18.889Z",
-      "outcome": "deferred",
-      "partial": true,
-      "duration_ms": 1256,
-      "item_count": 2,
-      "metadata": {
-        "source": "lifefactory",
-        "label": "Lifefactory",
-        "collected_count": 1,
-        "quarantined_item_count": 0,
-        "in_progress": false
-      }
-    },
-    {
-      "run_id": "2026-11-10T19-01-31-509Z",
-      "committed_at": "2026-11-10T19:01:32.102Z",
-      "completed_at": "2026-11-10T19:01:32.078Z",
-      "outcome": "success",
-      "partial": false,
-      "duration_ms": 569,
-      "item_count": 2,
-      "metadata": {
-        "source": "lifefactory",
-        "label": "Lifefactory",
-        "collected_count": 1,
-        "quarantined_item_count": 0,
-        "in_progress": false
-      }
-    },
-    {
-      "run_id": "2026-11-10T11-01-15-383Z",
-      "committed_at": "2026-11-10T11:01:15.658Z",
-      "completed_at": "2026-11-10T11:01:15.626Z",
-      "outcome": "success",
-      "partial": false,
-      "duration_ms": 243,
       "item_count": 2,
       "metadata": {
         "source": "lifefactory",
