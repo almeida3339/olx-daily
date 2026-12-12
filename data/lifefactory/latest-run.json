@@ -1,23 +1,21 @@
 {
   "schema_version": 1,
-  "run_id": "2026-12-12T10-02-39-604Z",
-  "committed_at": "2026-12-12T10:02:40.509Z",
-  "snapshot": "runs/2026-12-12T10-02-39-604Z/snapshot.json",
-  "report": "runs/2026-12-12T10-02-39-604Z/report.md",
+  "run_id": "2026-12-12T11-01-17-042Z",
+  "committed_at": "2026-12-12T11:01:17.279Z",
+  "snapshot": "runs/2026-12-12T11-01-17-042Z/snapshot.json",
+  "report": "runs/2026-12-12T11-01-17-042Z/report.md",
   "quarantine": null,
   "summary": {
     "schema_version": 1,
-    "collected_at": "2026-12-12T10:02:40.497Z",
+    "collected_at": "2026-12-12T11:01:17.247Z",
     "execution": "success",
-    "issues": [
-      "Consultas adiadas pela programação; as consultas executadas foram concluídas."
-    ],
+    "issues": [],
     "coverage": {
-      "status": "deferred",
+      "status": "complete",
       "scheduled": 1,
       "completed": 1,
       "incomplete": 0,
-      "deferred": 1,
+      "deferred": 0,
       "pending_descriptions": 0,
       "pending_candidates": 0,
       "pending_details": 0,
@@ -34,8 +32,8 @@
     }
   },
   "checksums": {
-    "snapshot_sha256": "1190a654f5ff5652952e1fd56e734aadfd414b9a1eff1740c1352413833fae0d",
-    "report_sha256": "01b848bef4a244fd3b98819c89895bb59002b9704b09464a95be43f64ec611a7"
+    "snapshot_sha256": "0d4dfecaac3e80c3dc554315dd3558478741869f86b1777a80da04be1a4d7375",
+    "report_sha256": "a8818e6a434034c89a2f7fe1250b6bebf1af344300fdb2226ec2a8f3b9f1e7af"
   },
   "metadata": {
     "source": "lifefactory",
