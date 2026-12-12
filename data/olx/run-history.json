@@ -1,7 +1,30 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T19:02:15.299Z",
+  "updated_at": "2026-12-12T10:02:37.954Z",
   "runs": [
+    {
+      "run_id": "2026-12-12T10-02-36-887Z",
+      "committed_at": "2026-12-12T10:02:37.049Z",
+      "completed_at": "2026-12-12T10:02:36.887Z",
+      "outcome": "partial",
+      "partial": true,
+      "duration_ms": 138152,
+      "item_count": 465,
+      "quarantined_item_count": 0,
+      "metadata": {
+        "source": "olx-notebooks",
+        "transport": "cdp",
+        "collection_started_at": "2026-12-12T10:00:18.735Z",
+        "collected_count": 15,
+        "failed_term_count": 0,
+        "successful_term_count": 7,
+        "in_progress": false,
+        "validated_count": 1,
+        "pending_count": 3,
+        "rejected_count": 2,
+        "quarantined_item_count": 0
+      }
+    },
     {
       "run_id": "2026-12-11T19-02-14-352Z",
       "committed_at": "2026-12-11T19:02:14.523Z",
@@ -10,7 +33,6 @@
       "partial": true,
       "duration_ms": 118431,
       "item_count": 465,
-      "quarantined_item_count": 0,
       "metadata": {
         "source": "olx-notebooks",
         "transport": "cdp",
@@ -2615,28 +2637,6 @@
         "failed_term_count": 0,
         "successful_term_count": 22,
         "in_progress": false,
-        "validated_count": 3,
-        "pending_count": 6,
-        "rejected_count": 4,
-        "quarantined_item_count": 0
-      }
-    },
-    {
-      "run_id": "2026-10-14T19-03-57-507Z",
-      "committed_at": "2026-10-14T19:03:57.603Z",
-      "completed_at": "2026-10-14T19:03:57.603Z",
-      "outcome": "partial",
-      "partial": true,
-      "duration_ms": 215056,
-      "item_count": 279,
-      "metadata": {
-        "source": "olx-notebooks",
-        "transport": "cdp",
-        "collection_started_at": "2026-10-14T19:00:22.547Z",
-        "collected_count": 13,
-        "failed_term_count": 0,
-        "successful_term_count": 15,
-        "in_progress": true,
         "validated_count": 3,
         "pending_count": 6,
         "rejected_count": 4,
