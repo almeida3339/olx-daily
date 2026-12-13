@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "selection_policy_version": 3,
-  "round": "2026-12-13T10:00:21.958Z",
+  "round": "2026-12-13T19:00:14.417Z",
   "queue": [
     {
       "key": "1559242341",
@@ -137,7 +137,7 @@
         "14900hx"
       ],
       "first_observed_at": "2026-11-23T19:00:50.130Z",
-      "last_observed_at": "2026-12-13T10:00:55.944Z",
+      "last_observed_at": "2026-12-13T19:01:22.600Z",
       "last_detail_attempt_at": "2026-11-23T19:00:56.102Z",
       "detail_attempts": 1,
       "last_reasons": [
@@ -518,6 +518,25 @@
       "retry_kind": "missing_configuration"
     },
     {
+      "key": "1559967491",
+      "card": {
+        "title": "Notebook Rog Strix G16",
+        "url": "https://sp.olx.com.br/sao-paulo-e-regiao/informatica/notebooks/notebook-rog-strix-g16-1559967491",
+        "price_brl": 7500,
+        "location": "Mogi das Cruzes, Jardim Marica",
+        "text": "Notebook Rog Strix G16\nEntrega Fácil\n\nBinho\n5.0\n\nR$ 7.500\nem até 3x de R$ 2.500,00 sem juros\n\nMogi das Cruzes, Jardim Marica\n\n10 de dez, 11:26\n\nSlide 1\nSlide 2\nSlide 3\nSlide 4\nSlide 5\nSlide 6\nAdicionar aos favoritos",
+        "ram_gb": null,
+        "storage_gb": null,
+        "cpu_term": "family:rog-strix-g16",
+        "description_discovery": true
+      },
+      "terms": [
+        "family:rog-strix-g16"
+      ],
+      "first_observed_at": "2026-12-13T19:01:51.069Z",
+      "last_observed_at": "2026-12-13T19:02:15.066Z"
+    },
+    {
       "key": "1559196337",
       "card": {
         "title": "Notebook Gamer - Predator Helios Neo 16",
@@ -554,25 +573,6 @@
       ],
       "first_observed_at": "2026-12-08T19:00:27.056Z",
       "last_observed_at": "2026-12-08T19:00:45.315Z"
-    },
-    {
-      "key": "1508342604",
-      "card": {
-        "title": "BLACK FRAUDE - Notebook Gamer Asus Rog Strix G16",
-        "url": "https://am.olx.com.br/regiao-de-manaus/informatica/notebooks/black-fraude-notebook-gamer-asus-rog-strix-g16-1508342604",
-        "price_brl": 7000,
-        "location": "Manaus, Tarumã-Açu",
-        "text": "",
-        "ram_gb": null,
-        "storage_gb": null,
-        "cpu_term": "family:rog-strix-g16",
-        "description_discovery": true
-      },
-      "terms": [
-        "family:rog-strix-g16"
-      ],
-      "first_observed_at": "2026-12-06T10:02:36.330Z",
-      "last_observed_at": "2026-12-06T10:02:54.590Z"
     },
     {
       "key": "1546924993",
@@ -1007,568 +1007,6 @@
     }
   ],
   "cache": [
-    {
-      "key": "1557001900",
-      "title": "Notebook Gamer Acer Predator Helios Neo 16 (i7-14700HX / RTX 4070 / 16GB / 512GB SSD)",
-      "price_brl": 7500,
-      "card_fingerprint": "[\"Notebook Gamer Acer Predator Helios Neo 16 (i7-14700HX / RTX 4070 / 16GB / 512GB SSD)\",7500,[\"14700hx\"],null,\"RTX 4070\"]",
-      "checked_at": "2026-12-10T10:00:32.932Z",
-      "item": {
-        "id": "1557001900",
-        "url": "https://ba.olx.com.br/regiao-de-feira-de-santana-e-alagoinhas/informatica/notebooks/notebook-gamer-acer-predator-helios-neo-16-i7-14700hx-rtx-4070-16gb-512gb-ssd-1557001900",
-        "title": "Notebook Gamer Acer Predator Helios Neo 16 (i7-14700HX / RTX 4070 / 16GB / 512GB SSD)",
-        "cpu_term": "14700hx",
-        "search_terms": [
-          "14700hx"
-        ],
-        "description_discovery": false,
-        "price_brl": 7500,
-        "price_tracking": false,
-        "ram_gb": 16,
-        "storage_gb": 512,
-        "gpu": "RTX 4070",
-        "location": null,
-        "condition": "novo",
-        "status": "active",
-        "first_seen": null,
-        "last_seen": null,
-        "notes": null,
-        "desc_checked": true,
-        "validation": {
-          "version": 2,
-          "state": "rejected",
-          "checked_at": "2026-12-10T10:00:32.919Z",
-          "reasons": [
-            "RAM abaixo do mínimo exigido",
-            "RAM abaixo do mínimo de 32 GB"
-          ],
-          "listing_price_brl": 7500,
-          "detail_price_brl": 7500,
-          "visible_price_brl": null,
-          "structured_price_brl": 7500,
-          "title_specs": {
-            "ram_gb": null,
-            "storage_gb": 512,
-            "gpu": "RTX 4070"
-          },
-          "description_specs": {
-            "ram_gb": 16,
-            "storage_gb": 512,
-            "gpu": "RTX 4070"
-          },
-          "cpu_confirmed": true,
-          "description_checked": true,
-          "detail_diagnostic": {
-            "state": "ready",
-            "http_status": 200,
-            "document_state": "interactive",
-            "description_found": true,
-            "price_found": true,
-            "structured_product_found": true,
-            "description_source": "structured",
-            "same_ad": true,
-            "body_length": 2811,
-            "wait_ms": 526,
-            "samples": 2
-          }
-        },
-        "description_evidence": "Vendo Notebook Gamer Acer Predator Helios Neo 16 (Modelo PHN16-72-74VX) em perfeito estado de conservação, com apenas 11 meses e meio de uso. Uma máquina impecável e de altíssimo desempenho, ideal para os jogos mais exigentes, edição de vídeo, renderização 3D e tarefas profissionais pesadas.?Na loja oficial, um modelo novo está saindo por cerca de R$ 13.000 ? estou vendendo por R$ 8.000 para saída rápida.?Especificações Técnicas:?Processador: Intel® Core? i7-14700HX (14ª Geração)?Placa de Vídeo: NVIDIA® GeForce® RTX 4070 (GDDR6)?Memória RAM: 16GB?Armazenamento: SSD 512GB NVMe de alta velocidade?Tela: 16 polegadas de alta definição e fluidez?Teclado: Retroiluminado RGB com teclado numérico dedicado?Sistema Operacional: Windows 11 Home original?Estado de conservação e itens inclusos:?Condição: Sem qualquer detalhe, sem riscos na tela ou na carcaça. Funcionando 100%, super bem cuidado e com a bateria perfeitamente saudável.?Tempo de uso: 11 meses e meio.?Acompanha: Carregador original e cabo de força.?Condições de venda:?Valor: R$ 8.000,00 (Pagamento via PIX à vista).?Entrega: Apenas entrega em mãos em local seguro e movimentado (como shoppings) para que você possa testar tudo com calma e verificar o excelente estado do notebook antes de fechar negócio.?Trocas: Somente venda, não tenho interesse em trocas.?Qualquer dúvida ou se quiser ver mais vídeos dele em funcionamento, é só me chamar no chat!",
-        "detail_title": "Notebook Gamer Acer Predator Helios Neo 16 (i7-14700HX / RTX 4070 / 16GB / 512GB SSD)",
-        "configuration_warnings": [],
-        "listing_observed_at": "2026-12-10T10:00:25.630Z"
-      }
-    },
-    {
-      "key": "1550208088",
-      "title": "Notebook Predador Helios 16  RAM RTX4070",
-      "price_brl": 7900,
-      "card_fingerprint": "[\"Notebook Predador Helios 16  RAM RTX4070\",7900,[],null,\"RTX 4070\"]",
-      "checked_at": "2026-12-10T10:00:44.658Z",
-      "item": {
-        "id": "1550208088",
-        "url": "https://sp.olx.com.br/sao-paulo-e-regiao/informatica/notebooks/notebook-predador-helios-16-ram-rtx4070-1550208088",
-        "title": "Notebook Predador Helios 16  RAM RTX4070",
-        "cpu_term": "14700hx",
-        "search_terms": [
-          "14700hx"
-        ],
-        "description_discovery": true,
-        "price_brl": 7900,
-        "price_tracking": false,
-        "ram_gb": 16,
-        "storage_gb": 512,
-        "gpu": "RTX 4070",
-        "location": null,
-        "condition": "novo",
-        "status": "active",
-        "first_seen": null,
-        "last_seen": null,
-        "notes": null,
-        "desc_checked": true,
-        "validation": {
-          "version": 2,
-          "state": "rejected",
-          "checked_at": "2026-12-10T10:00:44.655Z",
-          "reasons": [
-            "RAM abaixo do mínimo exigido",
-            "RAM abaixo do mínimo de 32 GB",
-            "CPU não confirmada no anúncio"
-          ],
-          "listing_price_brl": 7900,
-          "detail_price_brl": 7900,
-          "visible_price_brl": null,
-          "structured_price_brl": 7900,
-          "title_specs": {
-            "ram_gb": null,
-            "storage_gb": null,
-            "gpu": "RTX 4070"
-          },
-          "description_specs": {
-            "ram_gb": 16,
-            "storage_gb": 512,
-            "gpu": "RTX 4070"
-          },
-          "cpu_confirmed": false,
-          "description_checked": true,
-          "detail_diagnostic": {
-            "state": "ready",
-            "http_status": 200,
-            "document_state": "interactive",
-            "description_found": true,
-            "price_found": true,
-            "structured_product_found": true,
-            "description_source": "structured",
-            "same_ad": true,
-            "body_length": 1740,
-            "wait_ms": 681,
-            "samples": 2
-          }
-        },
-        "description_evidence": "Notebook em estado de novo. Aplicado película na tela desde novo.Processador I7 14700HXMemoria RAM 16gb DDR5Armazenamento 512gb SSD nNvmePlaca de vídeo dedicada GeForce RTX 4070 8GB GDDR6Tela 16 pol 2560x 1600 240hzVendendo pq está sem uso",
-        "detail_title": "Notebook Predador Helios 16  RAM RTX4070",
-        "configuration_warnings": [],
-        "listing_observed_at": "2026-12-10T10:00:25.630Z"
-      }
-    },
-    {
-      "key": "1559545005",
-      "title": "Laptop ASUS ROG Strix G16 | i9 | 32GB RAM | RTX4060 8GB | 1TB",
-      "price_brl": 7500,
-      "card_fingerprint": "[\"Laptop ASUS ROG Strix G16 | i9 | 32GB RAM | RTX4060 8GB | 1TB\",7500,[],32,\"RTX 4060\"]",
-      "checked_at": "2026-12-10T10:01:08.605Z",
-      "item": {
-        "id": "1559545005",
-        "url": "https://sp.olx.com.br/vale-do-paraiba-e-litoral-norte/informatica/notebooks/laptop-asus-rog-strix-g16-i9-32gb-ram-rtx4060-8gb-1tb-1559545005",
-        "title": "Laptop ASUS ROG Strix G16 | i9 | 32GB RAM | RTX4060 8GB | 1TB",
-        "cpu_term": "13980hx",
-        "search_terms": [
-          "13980hx"
-        ],
-        "description_discovery": true,
-        "price_brl": 7500,
-        "price_tracking": false,
-        "ram_gb": 32,
-        "storage_gb": 1024,
-        "gpu": "RTX 4060",
-        "location": null,
-        "condition": "Usado - Excelente",
-        "status": "active",
-        "first_seen": null,
-        "last_seen": null,
-        "notes": null,
-        "desc_checked": true,
-        "validation": {
-          "version": 2,
-          "state": "validated",
-          "checked_at": "2026-12-10T10:01:08.601Z",
-          "reasons": [],
-          "listing_price_brl": 7500,
-          "detail_price_brl": 7500,
-          "visible_price_brl": null,
-          "structured_price_brl": 7500,
-          "title_specs": {
-            "ram_gb": 32,
-            "storage_gb": 1024,
-            "gpu": "RTX 4060"
-          },
-          "description_specs": {
-            "ram_gb": 32,
-            "storage_gb": 1024,
-            "gpu": "RTX 4060"
-          },
-          "cpu_confirmed": true,
-          "description_checked": true,
-          "detail_diagnostic": {
-            "state": "ready",
-            "http_status": 200,
-            "document_state": "interactive",
-            "description_found": true,
-            "price_found": true,
-            "structured_product_found": true,
-            "description_source": "structured",
-            "same_ad": true,
-            "body_length": 2873,
-            "wait_ms": 605,
-            "samples": 2
-          }
-        },
-        "description_evidence": "Laptop Gamer/Edição de Vídeo ASUS ROG Strix G16- Intel Core i9-13980HX - 24 núcleos e - 32 threads- 32 GB de RAM DDR5- NVIDIA GeForce RTX 4060 - 8 GB- SSD NVMe de 1 TB- Tela de 16 polegadas- Windows 11 HomeEspecificações Técnicas Completas:Marca e Modelo:- Fabricante: ASUS- Linha: Republic of Gamers (ROG)- Modelo: Strix G16 G614JV- Geração: 2023- Categoria: Notebook Gamer de alto desempenhoProcessador- Intel Core i9-13980HX ? 13ª geração- 24 núcleos (8 de performance e 16 de eficiência)- 32 threads- Frequência base: 2,20 GHz- Frequência Turbo: até 5,60 GHz- Cache: 36 MBMemória RAM- Capacidade: 32 GB- Tecnologia: DDR5- Velocidade: 4800 MT/sPlaca de vídeo dedicada- NVIDIA GeForce RTX 4060 Laptop GPU- Memória dedicada: 8 GB GDDR6- Arquitetura NVIDIA Ada Lovelace- Suporte a Ray Tracing- Suporte a NVIDIA DLSS 3Placa de vídeo integrada- Intel UHD GraphicsArmazenamento- SSD de 1 TB- Tecnologia NVMe PCIeSistema operacional- Windows 11 Home- Versão 25H2- Arquitetura 64 bitsCaracterísticas da linha ROG Strix G16- Tela de 16 polegadas- Proporção de tela 16:10- Teclado retroiluminado RGB- Sistema de refrigeração ROG Intelligent Cooling- Refrigeração com três ventoinhas- Conectividade Wi-Fi 6E- Bluetooth 5.2- HDMI 2.1- Thunderbolt 4- USB-C- USB-A- Ethernet RJ45- Entrada para fone de ouvido e microfone",
-        "detail_title": "Laptop ASUS ROG Strix G16 | i9 | 32GB RAM | RTX4060 8GB | 1TB",
-        "configuration_warnings": [],
-        "listing_observed_at": "2026-12-10T10:01:01.365Z"
-      }
-    },
-    {
-      "key": "1559382894",
-      "title": "Notebook - Asus Rog Strix i9 14° Geração- 32 GB RAM - 1TB NVME SSD - RTX 4060 (8GB )",
-      "price_brl": 7999,
-      "card_fingerprint": "[\"Notebook - Asus Rog Strix i9 14° Geração- 32 GB RAM - 1TB NVME SSD - RTX 4060 (8GB )\",7999,[],32,\"RTX 4060\"]",
-      "checked_at": "2026-12-10T10:01:34.648Z",
-      "item": {
-        "id": "1559382894",
-        "url": "https://df.olx.com.br/distrito-federal-e-regiao/informatica/notebooks/notebook-asus-rog-strix-i9-14-geracao-32-gb-ram-1tb-nvme-ssd-rtx-4060-8gb-1559382894",
-        "title": "Notebook - Asus Rog Strix i9 14° Geração- 32 GB RAM - 1TB NVME SSD - RTX 4060 (8GB )",
-        "cpu_term": "14900hx",
-        "search_terms": [
-          "14900hx"
-        ],
-        "description_discovery": true,
-        "price_brl": 7999,
-        "price_tracking": false,
-        "ram_gb": 32,
-        "storage_gb": 1024,
-        "gpu": "RTX 4060",
-        "location": null,
-        "condition": "Usado - Excelente",
-        "status": "active",
-        "first_seen": null,
-        "last_seen": null,
-        "notes": null,
-        "desc_checked": true,
-        "validation": {
-          "version": 2,
-          "state": "validated",
-          "checked_at": "2026-12-10T10:01:34.646Z",
-          "reasons": [],
-          "listing_price_brl": 7999,
-          "detail_price_brl": 7999,
-          "visible_price_brl": null,
-          "structured_price_brl": 7999,
-          "title_specs": {
-            "ram_gb": 32,
-            "storage_gb": 1024,
-            "gpu": "RTX 4060"
-          },
-          "description_specs": {
-            "ram_gb": 32,
-            "storage_gb": 1024,
-            "gpu": "RTX 4060"
-          },
-          "cpu_confirmed": true,
-          "description_checked": true,
-          "detail_diagnostic": {
-            "state": "ready",
-            "http_status": 200,
-            "document_state": "interactive",
-            "description_found": true,
-            "price_found": true,
-            "structured_product_found": true,
-            "description_source": "structured",
-            "same_ad": true,
-            "body_length": 1628,
-            "wait_ms": 737,
-            "samples": 2
-          }
-        },
-        "description_evidence": "Notebook - Asus Rog Strix i9 14° Geração- 32 GB RAM - 1TB NVME SSD - RTX 4060 (8GB )Especificações Tela 16 Pol - Full HD 240Hz  i9 14900HX Geração  32 GB RAM DDR5 SSD 1 TB NVME  RTX 4060 - 8GBWi-Fi 6 e BluetoothTeclado americano Windows 11 instaladoNotebook de alta performance para usuários existentes. Bateria em ótimo estadoPronto para usarJá entregue com Office e programas instalados.Garantia de 90 diasParcelamos no cartão em até 12x (consulte taxas)R$ 7.999,99 à vista no PIX ou dinheiroEdifício Via import Centerloja 208 - 1 ° andar Ao lado da Feira dos Importados@castroinfor",
-        "detail_title": "Notebook - Asus Rog Strix i9 14° Geração- 32 GB RAM - 1TB NVME SSD - RTX 4060 (8GB ) ",
-        "configuration_warnings": [],
-        "listing_observed_at": "2026-12-10T10:01:28.291Z"
-      }
-    },
-    {
-      "key": "1558423725",
-      "title": "Notebook - Asus Rog Strix i9 14° Geração- 32 GB RAM - 1TB NVME SSD - RTX 4060 (8GB )",
-      "price_brl": 7999,
-      "card_fingerprint": "[\"Notebook - Asus Rog Strix i9 14° Geração- 32 GB RAM - 1TB NVME SSD - RTX 4060 (8GB )\",7999,[],32,\"RTX 4060\"]",
-      "checked_at": "2026-12-10T10:01:46.681Z",
-      "item": {
-        "id": "1558423725",
-        "url": "https://df.olx.com.br/distrito-federal-e-regiao/informatica/notebooks/notebook-asus-rog-strix-i9-14-geracao-32-gb-ram-1tb-nvme-ssd-rtx-4060-8gb-1558423725",
-        "title": "Notebook - Asus Rog Strix i9 14° Geração- 32 GB RAM - 1TB NVME SSD - RTX 4060 (8GB )",
-        "cpu_term": "14900hx",
-        "search_terms": [
-          "14900hx"
-        ],
-        "description_discovery": true,
-        "price_brl": 7999,
-        "price_tracking": false,
-        "ram_gb": 32,
-        "storage_gb": 1024,
-        "gpu": "RTX 4060",
-        "location": null,
-        "condition": "Usado - Excelente",
-        "status": "active",
-        "first_seen": null,
-        "last_seen": null,
-        "notes": null,
-        "desc_checked": true,
-        "validation": {
-          "version": 2,
-          "state": "validated",
-          "checked_at": "2026-12-10T10:01:46.678Z",
-          "reasons": [],
-          "listing_price_brl": 7999,
-          "detail_price_brl": 7999,
-          "visible_price_brl": null,
-          "structured_price_brl": 7999,
-          "title_specs": {
-            "ram_gb": 32,
-            "storage_gb": 1024,
-            "gpu": "RTX 4060"
-          },
-          "description_specs": {
-            "ram_gb": 32,
-            "storage_gb": 1024,
-            "gpu": "RTX 4060"
-          },
-          "cpu_confirmed": true,
-          "description_checked": true,
-          "detail_diagnostic": {
-            "state": "ready",
-            "http_status": 200,
-            "document_state": "interactive",
-            "description_found": true,
-            "price_found": true,
-            "structured_product_found": true,
-            "description_source": "structured",
-            "same_ad": true,
-            "body_length": 1643,
-            "wait_ms": 706,
-            "samples": 2
-          }
-        },
-        "description_evidence": "Notebook - Asus Rog Strix i9 14° Geração- 32 GB RAM - 1TB NVME SSD - RTX 4060 (8GB )Especificações Tela 16 Pol - Full HD 240Hz  i9 14900HX Geração  32 GB RAM DDR5 SSD 1 TB NVME  RTX 4060 - 8GBWi-Fi 6 e BluetoothTeclado americano Windows 11 instaladoNotebook de alta performance para usuários existentes. Bateria em ótimo estadoPronto para usarJá entregue com Office e programas instalados.Garantia de 90 diasParcelamos no cartão em até 12x (consulte taxas)R$ 7.999,99 à vista no PIX ou dinheiroEdifício Via import Centerloja 208 - 1 ° andar Ao lado da Feira dos Importados@castroinfor",
-        "detail_title": "Notebook - Asus Rog Strix i9 14° Geração- 32 GB RAM - 1TB NVME SSD - RTX 4060 (8GB )",
-        "configuration_warnings": [],
-        "listing_observed_at": "2026-12-10T10:01:28.291Z"
-      }
-    },
-    {
-      "key": "1548592870",
-      "title": "Notebook Gamer Avell Storm 450R Ryzen 7 RTX 4050 SSD 1TB + 512GB",
-      "price_brl": 5500,
-      "card_fingerprint": "[\"Notebook Gamer Avell Storm 450R Ryzen 7 RTX 4050 SSD 1TB + 512GB\",5500,[],null,\"RTX 4050\"]",
-      "checked_at": "2026-12-10T10:02:40.911Z",
-      "item": {
-        "id": "1548592870",
-        "url": "https://df.olx.com.br/distrito-federal-e-regiao/informatica/notebooks/notebook-gamer-avell-storm-450r-ryzen-7-rtx-4050-ssd-1tb-512gb-1548592870",
-        "title": "Notebook Gamer Avell Storm 450R Ryzen 7 RTX 4050 SSD 1TB + 512GB",
-        "cpu_term": "family:avell-storm",
-        "search_terms": [
-          "family:avell-storm"
-        ],
-        "description_discovery": true,
-        "price_brl": 5500,
-        "price_tracking": false,
-        "ram_gb": 16,
-        "storage_gb": 1024,
-        "gpu": "RTX 4050",
-        "location": null,
-        "condition": "Usado - Excelente",
-        "status": "active",
-        "first_seen": null,
-        "last_seen": null,
-        "notes": null,
-        "desc_checked": true,
-        "validation": {
-          "version": 2,
-          "state": "rejected",
-          "checked_at": "2026-12-10T10:02:40.910Z",
-          "reasons": [
-            "RAM abaixo do mínimo exigido",
-            "RAM abaixo do mínimo de 32 GB",
-            "CPU não confirmada no anúncio"
-          ],
-          "listing_price_brl": 5500,
-          "detail_price_brl": 5500,
-          "visible_price_brl": null,
-          "structured_price_brl": 5500,
-          "title_specs": {
-            "ram_gb": null,
-            "storage_gb": 1024,
-            "gpu": "RTX 4050"
-          },
-          "description_specs": {
-            "ram_gb": 16,
-            "storage_gb": 1024,
-            "gpu": "RTX 4050"
-          },
-          "cpu_confirmed": false,
-          "description_checked": true,
-          "detail_diagnostic": {
-            "state": "ready",
-            "http_status": 200,
-            "document_state": "interactive",
-            "description_found": true,
-            "price_found": true,
-            "structured_product_found": true,
-            "description_source": "structured",
-            "same_ad": true,
-            "body_length": 2172,
-            "wait_ms": 827,
-            "samples": 2
-          }
-        },
-        "description_evidence": "Vendo notebook gamer Avell Storm 450R com processador AMD Ryzen 7 7735HS, 8 núcleos e 16 threads, e placa de vídeo dedicada NVIDIA GeForce RTX 4050.Tela de 15,6 polegadas Full HD com taxa de atualização de até 165 Hz.Possui dois SSDs NVMe instalados: Kingston NV2 de 1 TB e FORESEE de 512 GB.Atualmente está com Linux BigLinux instalado.Processador AMD Ryzen 7 7735HS ? 8 núcleos e 16 threadsMemória RAM - 16 GB instalados¹Placa de vídeo dedicada - NVIDIA GeForce RTX 4050 LaptopVídeo integrado - AMD Radeon 680MSSD principal - FORESEE XP2000 NVMe de 512 GBSegundo SSD - Kingston NV2 NVMe de 1 TBArmazenamento total 1 TB + 512 GBTela - 15,6? Full HD, 1920 × 1080, até 165 HzWi-Fi - MediaTek MT7922 ? padrão Wi-Fi 6/6ERede cabeada - Gigabit EthernetSistema atual - BigLinux, baseado em Manjaro",
-        "detail_title": "Notebook Gamer Avell Storm 450R Ryzen 7 RTX 4050 SSD 1TB + 512GB",
-        "configuration_warnings": []
-      }
-    },
-    {
-      "key": "1545937266",
-      "title": "Notebook avell storm 450 rtx 4050 ryzen 7",
-      "price_brl": 7250,
-      "card_fingerprint": "[\"Notebook avell storm 450 rtx 4050 ryzen 7\",7250,[],null,\"RTX 4050\"]",
-      "checked_at": "2026-12-10T10:02:52.515Z",
-      "item": {
-        "id": "1545937266",
-        "url": "https://sp.olx.com.br/regiao-de-sorocaba/informatica/notebooks/notebook-avell-storm-450-rtx-4050-ryzen-7-1545937266",
-        "title": "Notebook avell storm 450 rtx 4050 ryzen 7",
-        "cpu_term": "family:avell-storm",
-        "search_terms": [
-          "family:avell-storm"
-        ],
-        "description_discovery": true,
-        "price_brl": 7250,
-        "price_tracking": false,
-        "ram_gb": 16,
-        "storage_gb": 1024,
-        "gpu": "RTX 4050",
-        "location": null,
-        "condition": "novo",
-        "status": "active",
-        "first_seen": null,
-        "last_seen": null,
-        "notes": null,
-        "desc_checked": true,
-        "validation": {
-          "version": 2,
-          "state": "rejected",
-          "checked_at": "2026-12-10T10:02:52.513Z",
-          "reasons": [
-            "RAM abaixo do mínimo exigido",
-            "RAM abaixo do mínimo de 32 GB",
-            "CPU não confirmada no anúncio"
-          ],
-          "listing_price_brl": 7250,
-          "detail_price_brl": 7250,
-          "visible_price_brl": null,
-          "structured_price_brl": 7250,
-          "title_specs": {
-            "ram_gb": null,
-            "storage_gb": null,
-            "gpu": "RTX 4050"
-          },
-          "description_specs": {
-            "ram_gb": 16,
-            "storage_gb": 1024,
-            "gpu": "RTX 4050"
-          },
-          "cpu_confirmed": false,
-          "description_checked": true,
-          "detail_diagnostic": {
-            "state": "ready",
-            "http_status": 200,
-            "document_state": "interactive",
-            "description_found": true,
-            "price_found": true,
-            "structured_product_found": true,
-            "description_source": "structured",
-            "same_ad": true,
-            "body_length": 2646,
-            "wait_ms": 519,
-            "samples": 2
-          }
-        },
-        "description_evidence": "Notebook Avell Storm Ryzen 7 + RTX 4050 | Apenas 9 meses de uso!Potencialize seus jogos, projetos e tarefas com o Avell Storm! Equipado com processador AMD Ryzen 7 e placa de vídeo NVIDIA GeForce RTX 4050, oferece excelente desempenho para jogos, desenvolvimento de games, edição e produtividade.ESPECIFICAÇÕES TÉCNICASProcessador: AMD Ryzen? 7 7435HS, 8 núcleos, cache de 16 MB e frequência de 3,1 GHz até 4,5 GHz Max BoostPlaca de vídeo: NVIDIA GeForce® RTX 4050 com 6 GB GDDR6Memória RAM: 16 GB DDR5 4800 MHz (2x 8 GB, Dual Channel)Armazenamento: SSD M.2 NVMe de 1 TB, geração 4, com velocidade de até 5.000 MB/sTela: 15,6\" Full HD (1920 x 1080), WVA, 165 Hz, acabamento Matte e 100% sRGBESTADO DE CONSERVAÇÃOApenas 9 meses de usoExtremamente bem cuidado e conservadoAinda na garantia do fabricante, conforme o prazo vigenteFuncionamento e desempenho excelentesSISTEMA OPERACIONALO notebook foi adquirido originalmente sem sistema operacional. Entrego formatado e com Windows instalado, pronto para uso.Uma excelente opção para quem busca um notebook gamer potente, com SSD de 1 TB, tela de 165 Hz e uma RTX 4050, sem precisar investir em um equipamento novo!Entre em contato para mais informações.",
-        "detail_title": "Notebook avell storm 450 rtx 4050 ryzen 7",
-        "configuration_warnings": []
-      }
-    },
-    {
-      "key": "1553078939",
-      "title": "Notebook Avell STORM BS i7",
-      "price_brl": 4000,
-      "card_fingerprint": "[\"Notebook Avell STORM BS i7\",4000,[],null,null]",
-      "checked_at": "2026-12-10T10:03:05.074Z",
-      "item": {
-        "id": "1553078939",
-        "url": "https://mg.olx.com.br/regiao-de-uberlandia-e-uberaba/informatica/notebooks/notebook-avell-storm-bs-i7-1553078939",
-        "title": "Notebook Avell STORM BS i7",
-        "cpu_term": "family:avell-storm",
-        "search_terms": [
-          "family:avell-storm"
-        ],
-        "description_discovery": true,
-        "price_brl": 4000,
-        "price_tracking": false,
-        "ram_gb": null,
-        "storage_gb": null,
-        "gpu": null,
-        "location": null,
-        "condition": "Usado - Excelente",
-        "status": "active",
-        "first_seen": null,
-        "last_seen": null,
-        "notes": null,
-        "desc_checked": true,
-        "validation": {
-          "version": 2,
-          "state": "pending",
-          "checked_at": "2026-12-10T10:03:05.072Z",
-          "reasons": [
-            "Especificação não confirmada: RAM",
-            "Especificação não confirmada: GPU",
-            "CPU não confirmada no anúncio"
-          ],
-          "listing_price_brl": 4000,
-          "detail_price_brl": 4000,
-          "visible_price_brl": null,
-          "structured_price_brl": 4000,
-          "title_specs": {
-            "ram_gb": null,
-            "storage_gb": null,
-            "gpu": null
-          },
-          "description_specs": {
-            "ram_gb": null,
-            "storage_gb": null,
-            "gpu": null
-          },
-          "cpu_confirmed": false,
-          "description_checked": true,
-          "detail_diagnostic": {
-            "state": "ready",
-            "http_status": 200,
-            "document_state": "interactive",
-            "description_found": true,
-            "price_found": true,
-            "structured_product_found": true,
-            "description_source": "structured",
-            "same_ad": true,
-            "body_length": 1353,
-            "wait_ms": 766,
-            "samples": 2
-          }
-        },
-        "description_evidence": "Potencialize seu dia a dia com o Notebook Avell STORM BS i7. Ideal para tarefas do cotidiano e multitarefas, ele oferece desempenho e confiabilidade para você ir mais longe.",
-        "detail_title": "Notebook Avell STORM BS i7 ",
-        "configuration_warnings": [
-          "Armazenamento não informado"
-        ]
-      }
-    },
     {
       "key": "1558139874",
       "title": "Notebook - Asus Rog Strix i9 14° Geração- 32 GB RAM - 1TB NVME SSD - RTX 4060 (8GB )",
@@ -2555,26 +1993,397 @@
         "configuration_warnings": [],
         "listing_observed_at": "2026-12-13T10:01:11.809Z"
       }
-    }
-  ],
-  "metrics": {
-    "extra_details": 1,
-    "total_details": 1,
-    "detail_ms": 947,
-    "recovered_validated": 1,
-    "cache_hits": 2,
-    "by_term": {
-      "13900hx": 1
     },
-    "detail_yield": {
-      "13900hx": {
-        "reads": 1,
-        "validated_offers": 1,
-        "read_keys": [
-          "1556582862"
+    {
+      "key": "1557001900",
+      "title": "Notebook Gamer Acer Predator Helios Neo 16 (i7-14700HX / RTX 4070 / 16GB / 512GB SSD)",
+      "price_brl": 7500,
+      "card_fingerprint": "[\"Notebook Gamer Acer Predator Helios Neo 16 (i7-14700HX / RTX 4070 / 16GB / 512GB SSD)\",7500,[\"14700hx\"],null,\"RTX 4070\"]",
+      "checked_at": "2026-12-13T19:00:29.462Z",
+      "item": {
+        "id": "1557001900",
+        "url": "https://ba.olx.com.br/regiao-de-feira-de-santana-e-alagoinhas/informatica/notebooks/notebook-gamer-acer-predator-helios-neo-16-i7-14700hx-rtx-4070-16gb-512gb-ssd-1557001900",
+        "title": "Notebook Gamer Acer Predator Helios Neo 16 (i7-14700HX / RTX 4070 / 16GB / 512GB SSD)",
+        "cpu_term": "14700hx",
+        "search_terms": [
+          "14700hx"
+        ],
+        "description_discovery": false,
+        "price_brl": 7500,
+        "price_tracking": false,
+        "ram_gb": 16,
+        "storage_gb": 512,
+        "gpu": "RTX 4070",
+        "location": null,
+        "condition": "novo",
+        "status": "active",
+        "first_seen": null,
+        "last_seen": null,
+        "notes": null,
+        "desc_checked": true,
+        "validation": {
+          "version": 2,
+          "state": "rejected",
+          "checked_at": "2026-12-13T19:00:29.459Z",
+          "reasons": [
+            "RAM abaixo do mínimo exigido",
+            "RAM abaixo do mínimo de 32 GB"
+          ],
+          "listing_price_brl": 7500,
+          "detail_price_brl": 7500,
+          "visible_price_brl": null,
+          "structured_price_brl": 7500,
+          "title_specs": {
+            "ram_gb": null,
+            "storage_gb": 512,
+            "gpu": "RTX 4070"
+          },
+          "description_specs": {
+            "ram_gb": 16,
+            "storage_gb": 512,
+            "gpu": "RTX 4070"
+          },
+          "cpu_confirmed": true,
+          "description_checked": true,
+          "detail_diagnostic": {
+            "state": "ready",
+            "http_status": 200,
+            "document_state": "interactive",
+            "description_found": true,
+            "price_found": true,
+            "structured_product_found": true,
+            "description_source": "structured",
+            "same_ad": true,
+            "body_length": 2811,
+            "wait_ms": 668,
+            "samples": 2
+          }
+        },
+        "description_evidence": "Vendo Notebook Gamer Acer Predator Helios Neo 16 (Modelo PHN16-72-74VX) em perfeito estado de conservação, com apenas 11 meses e meio de uso. Uma máquina impecável e de altíssimo desempenho, ideal para os jogos mais exigentes, edição de vídeo, renderização 3D e tarefas profissionais pesadas.?Na loja oficial, um modelo novo está saindo por cerca de R$ 13.000 ? estou vendendo por R$ 8.000 para saída rápida.?Especificações Técnicas:?Processador: Intel® Core? i7-14700HX (14ª Geração)?Placa de Vídeo: NVIDIA® GeForce® RTX 4070 (GDDR6)?Memória RAM: 16GB?Armazenamento: SSD 512GB NVMe de alta velocidade?Tela: 16 polegadas de alta definição e fluidez?Teclado: Retroiluminado RGB com teclado numérico dedicado?Sistema Operacional: Windows 11 Home original?Estado de conservação e itens inclusos:?Condição: Sem qualquer detalhe, sem riscos na tela ou na carcaça. Funcionando 100%, super bem cuidado e com a bateria perfeitamente saudável.?Tempo de uso: 11 meses e meio.?Acompanha: Carregador original e cabo de força.?Condições de venda:?Valor: R$ 8.000,00 (Pagamento via PIX à vista).?Entrega: Apenas entrega em mãos em local seguro e movimentado (como shoppings) para que você possa testar tudo com calma e verificar o excelente estado do notebook antes de fechar negócio.?Trocas: Somente venda, não tenho interesse em trocas.?Qualquer dúvida ou se quiser ver mais vídeos dele em funcionamento, é só me chamar no chat!",
+        "detail_title": "Notebook Gamer Acer Predator Helios Neo 16 (i7-14700HX / RTX 4070 / 16GB / 512GB SSD)",
+        "configuration_warnings": [],
+        "listing_observed_at": "2026-12-13T19:00:17.921Z"
+      }
+    },
+    {
+      "key": "1550208088",
+      "title": "Notebook Predador Helios 16  RAM RTX4070",
+      "price_brl": 7900,
+      "card_fingerprint": "[\"Notebook Predador Helios 16  RAM RTX4070\",7900,[],null,\"RTX 4070\"]",
+      "checked_at": "2026-12-13T19:00:41.758Z",
+      "item": {
+        "id": "1550208088",
+        "url": "https://sp.olx.com.br/sao-paulo-e-regiao/informatica/notebooks/notebook-predador-helios-16-ram-rtx4070-1550208088",
+        "title": "Notebook Predador Helios 16  RAM RTX4070",
+        "cpu_term": "14700hx",
+        "search_terms": [
+          "14700hx"
+        ],
+        "description_discovery": true,
+        "price_brl": 7900,
+        "price_tracking": false,
+        "ram_gb": 16,
+        "storage_gb": 512,
+        "gpu": "RTX 4070",
+        "location": null,
+        "condition": "novo",
+        "status": "active",
+        "first_seen": null,
+        "last_seen": null,
+        "notes": null,
+        "desc_checked": true,
+        "validation": {
+          "version": 2,
+          "state": "rejected",
+          "checked_at": "2026-12-13T19:00:41.756Z",
+          "reasons": [
+            "RAM abaixo do mínimo exigido",
+            "RAM abaixo do mínimo de 32 GB",
+            "CPU não confirmada no anúncio"
+          ],
+          "listing_price_brl": 7900,
+          "detail_price_brl": 7900,
+          "visible_price_brl": null,
+          "structured_price_brl": 7900,
+          "title_specs": {
+            "ram_gb": null,
+            "storage_gb": null,
+            "gpu": "RTX 4070"
+          },
+          "description_specs": {
+            "ram_gb": 16,
+            "storage_gb": 512,
+            "gpu": "RTX 4070"
+          },
+          "cpu_confirmed": false,
+          "description_checked": true,
+          "detail_diagnostic": {
+            "state": "ready",
+            "http_status": 200,
+            "document_state": "interactive",
+            "description_found": true,
+            "price_found": true,
+            "structured_product_found": true,
+            "description_source": "structured",
+            "same_ad": true,
+            "body_length": 1810,
+            "wait_ms": 547,
+            "samples": 2
+          }
+        },
+        "description_evidence": "Notebook em estado de novo. Aplicado película na tela desde novo.Processador I7 14700HXMemoria RAM 16gb DDR5Armazenamento 512gb SSD nNvmePlaca de vídeo dedicada GeForce RTX 4070 8GB GDDR6Tela 16 pol 2560x 1600 240hzVendendo pq está sem uso",
+        "detail_title": "Notebook Predador Helios 16  RAM RTX4070",
+        "configuration_warnings": [],
+        "listing_observed_at": "2026-12-13T19:00:17.921Z"
+      }
+    },
+    {
+      "key": "1560703781",
+      "title": "NOTEBOOK GAMER ACER PREDATOR HELIOS NEO 16 - RTX 4070",
+      "price_brl": 8000,
+      "card_fingerprint": "[\"NOTEBOOK GAMER ACER PREDATOR HELIOS NEO 16 - RTX 4070\",8000,[],null,\"RTX 4070\"]",
+      "checked_at": "2026-12-13T19:00:54.022Z",
+      "item": {
+        "id": "1560703781",
+        "url": "https://es.olx.com.br/norte-do-espirito-santo/informatica/notebooks/notebook-gamer-acer-predator-helios-neo-16-rtx-4070-1560703781",
+        "title": "NOTEBOOK GAMER ACER PREDATOR HELIOS NEO 16 - RTX 4070",
+        "cpu_term": "14700hx",
+        "search_terms": [
+          "14700hx"
+        ],
+        "description_discovery": true,
+        "price_brl": 8000,
+        "price_tracking": false,
+        "ram_gb": 16,
+        "storage_gb": null,
+        "gpu": "RTX 4070",
+        "location": null,
+        "condition": "Usado - Excelente",
+        "status": "active",
+        "first_seen": null,
+        "last_seen": null,
+        "notes": null,
+        "desc_checked": true,
+        "validation": {
+          "version": 2,
+          "state": "rejected",
+          "checked_at": "2026-12-13T19:00:54.020Z",
+          "reasons": [
+            "RAM abaixo do mínimo exigido",
+            "RAM abaixo do mínimo de 32 GB"
+          ],
+          "listing_price_brl": 8000,
+          "detail_price_brl": 8000,
+          "visible_price_brl": null,
+          "structured_price_brl": 8000,
+          "title_specs": {
+            "ram_gb": null,
+            "storage_gb": null,
+            "gpu": "RTX 4070"
+          },
+          "description_specs": {
+            "ram_gb": 16,
+            "storage_gb": null,
+            "gpu": "RTX 4070"
+          },
+          "cpu_confirmed": true,
+          "description_checked": true,
+          "detail_diagnostic": {
+            "state": "ready",
+            "http_status": 200,
+            "document_state": "interactive",
+            "description_found": true,
+            "price_found": true,
+            "structured_product_found": true,
+            "description_source": "structured",
+            "same_ad": true,
+            "body_length": 2337,
+            "wait_ms": 741,
+            "samples": 2
+          }
+        },
+        "description_evidence": "NOTEBOOK GAMER ACER PREDATOR HELIOS NEO 16 - RTX 4070Notebook gamer de alto desempenho, ideal para jogos, edição de vídeo, modelagem 3D, programação e trabalho pesado.CONFIGURAÇÃO:? Processador Intel Core i7-14700HX - 20 núcleos e 28 threads, até 5,5 GHz? Placa de vídeo NVIDIA GeForce RTX 4070 com 8 GB GDDR6? 16 GB de memória RAM DDR5 5600 MHz? SSD NVMe PCIe 4.0 de 512 GB? Tela IPS de 16 polegadas? Resolução WQXGA 2560 x 1600? Taxa de atualização de 240 Hz? Brilho de 500 nits e 100% DCI-P3? Windows 11 HomeCONECTIVIDADE E PORTAS:? Wi-Fi 6E? Bluetooth 5.3? Rede cabeada de 2,5 Gbps? 2 portas USB-C Thunderbolt 4? 3 portas USB-A? HDMI 2.1? Leitor de cartão microSD? Entrada para fone de ouvidoOUTROS DETALHES:? Teclado ABNT2 com iluminação RGB? Teclado numérico? Webcam HD? Bateria de 90 Wh? Fonte original de 330 W? Peso aproximado de 2,6 kg? Possibilidade de expandir a memória RAM e instalar um segundo SSDNotebook funcionando perfeitamente.",
+        "detail_title": "NOTEBOOK GAMER ACER PREDATOR HELIOS NEO 16 - RTX 4070",
+        "configuration_warnings": [
+          "Armazenamento não informado"
+        ],
+        "listing_observed_at": "2026-12-13T19:00:17.921Z"
+      }
+    },
+    {
+      "key": "1557659769",
+      "title": "(RESERVADO) Notebook GAMER Asus Rog Strix G16 I9 Rtx 4060",
+      "price_brl": 7500,
+      "card_fingerprint": "[\"(RESERVADO) Notebook GAMER Asus Rog Strix G16 I9 Rtx 4060\",7500,[],null,\"RTX 4060\"]",
+      "checked_at": "2026-12-13T19:02:02.952Z",
+      "item": {
+        "id": "1557659769",
+        "url": "https://sp.olx.com.br/sao-paulo-e-regiao/informatica/notebooks/reservado-notebook-gamer-asus-rog-strix-g16-i9-rtx-4060-1557659769",
+        "title": "(RESERVADO) Notebook GAMER Asus Rog Strix G16 I9 Rtx 4060",
+        "cpu_term": "13980hx",
+        "search_terms": [
+          "family:rog-strix-g16"
+        ],
+        "description_discovery": true,
+        "price_brl": 7500,
+        "price_tracking": false,
+        "ram_gb": 16,
+        "storage_gb": null,
+        "gpu": "RTX 4060",
+        "location": null,
+        "condition": "Usado - Bom",
+        "status": "active",
+        "first_seen": null,
+        "last_seen": null,
+        "notes": null,
+        "desc_checked": true,
+        "validation": {
+          "version": 2,
+          "state": "rejected",
+          "checked_at": "2026-12-13T19:02:02.948Z",
+          "reasons": [
+            "RAM abaixo do mínimo exigido",
+            "RAM abaixo do mínimo de 32 GB"
+          ],
+          "listing_price_brl": 7500,
+          "detail_price_brl": 7500,
+          "visible_price_brl": null,
+          "structured_price_brl": 7500,
+          "title_specs": {
+            "ram_gb": null,
+            "storage_gb": null,
+            "gpu": "RTX 4060"
+          },
+          "description_specs": {
+            "ram_gb": 16,
+            "storage_gb": null,
+            "gpu": "RTX 4060"
+          },
+          "cpu_confirmed": true,
+          "description_checked": true,
+          "detail_diagnostic": {
+            "state": "ready",
+            "http_status": 200,
+            "document_state": "interactive",
+            "description_found": true,
+            "price_found": true,
+            "structured_product_found": true,
+            "description_source": "structured",
+            "same_ad": true,
+            "body_length": 3751,
+            "wait_ms": 537,
+            "samples": 2
+          }
+        },
+        "description_evidence": "Motivo da venda: Antes eu não tinha espaço para montar um computador de mesa, por isso optei pela praticidade do notebook. Agora tenho um espaço dedicado e estou migrando para um desktop.Procedência e Estado de Conservação:Tempo de uso: 1 ano e 4 meses (compra em 17/07/2025).Acompanha: Caixa original, carregador original e cópia da Nota Fiscal em meu nome (com dados pessoais ocultados por segurança).Manutenção preventiva recente: Realizada em 19/11/2026, com limpeza interna completa e substituição da pasta térmica e do metal líquido.Condição: Funcionando 100%, sem defeitos ou detalhes ocultos ? apenas marcas normais de uso.Observação: Por ser um equipamento de alto desempenho, é necessário utilizá-lo conectado à tomada para extrair a potência máxima do Core i9 e da RTX 4060 em jogos e tarefas pesadas.--------------------------------------------------------------------------------IDEAL PARA GAMERS!O Notebook Gamer Asus ROG Strix G16 (modelo G614JV-N3094W) é uma máquina de alto desempenho, projetada para gamers exigentes e profissionais criativos. Equipado com o processador Intel Core i9-13980HX de 13ª geração, possui 24 núcleos (8 de performance e 16 de eficiência), oferecendo potência excepcional para multitarefas e jogos pesados.Sua placa de vídeo dedicada NVIDIA GeForce RTX 4060 com 8 GB de memória GDDR6, aliada à tecnologia DLSS 3, proporciona gráficos realistas e fluidez em títulos modernos. A tela de 16\" com resolução 1920x1200 (16:10) e taxa de atualização de 165 Hz garante imagens nítidas e suaves, ideais para jogos competitivos.Com 16 GB de RAM DDR5 a 4800 MHz e SSD de 512 GB, o notebook oferece desempenho rápido e amplo espaço para armazenamento. O sistema de áudio conta com tecnologia Dolby Atmos, microfones com cancelamento de ruído por IA e certificação Hi-Res, proporcionando uma experiência sonora imersiva.O design em alumínio na cor cinza confere robustez e elegância ao dispositivo, que pesa aproximadamente 2,5 kg. É ideal para quem busca potência, portabilidade e estilo em um único equipamento.Portas de conexão:1x conector de áudio 3,5 mm para fone/microfone1x HDMI 2.1 FRL2x USB 3.2 Geração 2 Tipo-A1x USB 3.2 Geração 2 Tipo-C® com suporte para DisplayPort? / Power Delivery / G-SYNC1x porta RJ451x Thunderbolt? 4 compatível com DisplayPort?",
+        "detail_title": "(RESERVADO) Notebook GAMER Asus Rog Strix G16 I9 Rtx 4060",
+        "configuration_warnings": [
+          "Armazenamento não informado"
         ]
       }
     },
-    "new_details": 1
+    {
+      "key": "1508342604",
+      "title": "BLACK FRAUDE - Notebook Gamer Asus Rog Strix G16",
+      "price_brl": 7000,
+      "card_fingerprint": "[\"BLACK FRAUDE - Notebook Gamer Asus Rog Strix G16\",7000,[],null,null]",
+      "checked_at": "2026-12-13T19:02:15.063Z",
+      "item": {
+        "id": "1508342604",
+        "url": "https://am.olx.com.br/regiao-de-manaus/informatica/notebooks/black-fraude-notebook-gamer-asus-rog-strix-g16-1508342604",
+        "title": "BLACK FRAUDE - Notebook Gamer Asus Rog Strix G16",
+        "cpu_term": "family:rog-strix-g16",
+        "search_terms": [
+          "family:rog-strix-g16"
+        ],
+        "description_discovery": true,
+        "price_brl": 7000,
+        "price_tracking": false,
+        "ram_gb": null,
+        "storage_gb": 4050,
+        "gpu": null,
+        "location": null,
+        "condition": "novo",
+        "status": "active",
+        "first_seen": null,
+        "last_seen": null,
+        "notes": null,
+        "desc_checked": true,
+        "validation": {
+          "version": 2,
+          "state": "rejected",
+          "checked_at": "2026-12-13T19:02:15.062Z",
+          "reasons": [
+            "Defeito ou avaria declarados no anúncio",
+            "Especificação não confirmada: RAM",
+            "Especificação não confirmada: GPU",
+            "CPU não confirmada no anúncio"
+          ],
+          "listing_price_brl": 7000,
+          "detail_price_brl": 7000,
+          "visible_price_brl": null,
+          "structured_price_brl": 7000,
+          "title_specs": {
+            "ram_gb": null,
+            "storage_gb": null,
+            "gpu": null
+          },
+          "description_specs": {
+            "ram_gb": null,
+            "storage_gb": 4050,
+            "gpu": null
+          },
+          "cpu_confirmed": false,
+          "description_checked": true,
+          "detail_diagnostic": {
+            "state": "ready",
+            "http_status": 200,
+            "document_state": "interactive",
+            "description_found": true,
+            "price_found": true,
+            "structured_product_found": true,
+            "description_source": "structured",
+            "same_ad": true,
+            "body_length": 2012,
+            "wait_ms": 522,
+            "samples": 2
+          }
+        },
+        "description_evidence": "Eleve sua experiência de jogo com este poderoso Notebook Gamer Asus Rog Strix G16! Projetado para performance e imersão, ele oferece gráficos incríveis e velocidade de ponta para dominar seus jogos favoritos. Com design moderno e recursos avançados, prepare-se para batalhas épicas e vitórias inesquecíveis. Jogue como nunca antes!Esse notebook é usado pelo homem-aranha em um novo dia. (Vide imagem)Acompanha caixa, nota fiscal.Não possui nenhuma marca de uso ou defeito.Motivo da venda: sem tempo para usá-lo. Processador: Intel i7 13650HX 2.6 GHzPlaca gráfica: RTX 4050SSD 512 GBRam: 16GB",
+        "detail_title": "BLACK FRAUDE - Notebook Gamer Asus Rog Strix G16",
+        "configuration_warnings": []
+      }
+    }
+  ],
+  "metrics": {
+    "extra_details": 4,
+    "total_details": 5,
+    "detail_ms": 4946,
+    "recovered_validated": 0,
+    "cache_hits": 1,
+    "by_term": {
+      "14700hx": 2,
+      "family:rog-strix-g16": 2
+    },
+    "detail_yield": {
+      "14700hx": {
+        "reads": 3,
+        "validated_offers": 0,
+        "read_keys": [
+          "1557001900",
+          "1550208088",
+          "1560703781"
+        ]
+      },
+      "family:rog-strix-g16": {
+        "reads": 2,
+        "validated_offers": 0,
+        "read_keys": [
+          "1557659769",
+          "1508342604"
+        ]
+      }
+    },
+    "new_details": 5
   }
 }
