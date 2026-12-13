@@ -1,7 +1,25 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T19:01:32.255Z",
+  "updated_at": "2026-12-13T11:01:37.083Z",
   "runs": [
+    {
+      "run_id": "2026-12-13T11-01-33-714Z",
+      "committed_at": "2026-12-13T11:01:37.016Z",
+      "completed_at": "2026-12-13T11:01:36.997Z",
+      "outcome": "success",
+      "partial": false,
+      "duration_ms": 3283,
+      "item_count": 5,
+      "quarantined_item_count": 0,
+      "metadata": {
+        "source": "enjoei-tenis",
+        "collected_count": 1,
+        "pending_count": 3,
+        "failed_term_count": 0,
+        "incomplete_term_count": 0,
+        "quarantined_item_count": 0
+      }
+    },
     {
       "run_id": "2026-12-12T19-01-28-223Z",
       "committed_at": "2026-12-12T19:01:32.183Z",
@@ -10,14 +28,14 @@
       "partial": false,
       "duration_ms": 3938,
       "item_count": 5,
-      "quarantined_item_count": 0,
       "metadata": {
         "source": "enjoei-tenis",
         "collected_count": 0,
         "pending_count": 3,
         "failed_term_count": 0,
         "incomplete_term_count": 0,
-        "quarantined_item_count": 0
+        "quarantined_item_count": 0,
+        "in_progress": false
       }
     },
     {
@@ -2119,21 +2137,6 @@
       "metadata": {
         "source": "enjoei-tenis",
         "collected_count": 5,
-        "quarantined_item_count": 0,
-        "in_progress": false
-      }
-    },
-    {
-      "run_id": "2026-10-12T13-06-00-752Z",
-      "committed_at": "2026-10-12T13:06:05.652Z",
-      "completed_at": "2026-10-12T13:06:05.652Z",
-      "outcome": "success",
-      "partial": false,
-      "duration_ms": null,
-      "item_count": 10,
-      "metadata": {
-        "source": "enjoei-tenis",
-        "collected_count": 6,
         "quarantined_item_count": 0,
         "in_progress": false
       }
