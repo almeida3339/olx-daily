@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "selection_policy_version": 3,
-  "round": "2026-12-12T19:00:22.059Z",
+  "round": "2026-12-13T10:00:21.958Z",
   "queue": [
     {
       "key": "1559242341",
@@ -137,7 +137,7 @@
         "14900hx"
       ],
       "first_observed_at": "2026-11-23T19:00:50.130Z",
-      "last_observed_at": "2026-12-12T19:00:57.409Z",
+      "last_observed_at": "2026-12-13T10:00:55.944Z",
       "last_detail_attempt_at": "2026-11-23T19:00:56.102Z",
       "detail_attempts": 1,
       "last_reasons": [
@@ -2493,7 +2493,7 @@
       "title": "Notebook Gamer Avell ION A65i i9 RTX 4060 32GB 1TB 165Hz",
       "price_brl": 7500,
       "card_fingerprint": "[\"Notebook Gamer Avell ION A65i i9 RTX 4060 32GB 1TB 165Hz\",7500,[],null,\"RTX 4060\"]",
-      "checked_at": "2026-12-12T10:01:50.590Z",
+      "checked_at": "2026-12-13T10:01:24.200Z",
       "item": {
         "id": "1556582862",
         "url": "https://pr.olx.com.br/regiao-de-curitiba-e-paranagua/informatica/notebooks/notebook-gamer-avell-ion-a65i-i9-rtx-4060-32gb-1tb-165hz-1556582862",
@@ -2518,7 +2518,7 @@
         "validation": {
           "version": 2,
           "state": "validated",
-          "checked_at": "2026-12-12T10:01:50.586Z",
+          "checked_at": "2026-12-13T10:01:24.196Z",
           "reasons": [],
           "listing_price_brl": 7500,
           "detail_price_brl": 7500,
@@ -2545,24 +2545,36 @@
             "structured_product_found": true,
             "description_source": "structured",
             "same_ad": true,
-            "body_length": 2110,
-            "wait_ms": 517,
+            "body_length": 2111,
+            "wait_ms": 591,
             "samples": 2
           }
         },
         "description_evidence": "Vendo notebook gamer Avell ION A65i, comprado em novembro/2025. Está em bom estado de conservação. Estou vendendo porque quase não uso.Vem com 32 GB de RAM e SSD de 1 TB, configuração acima da versão padrão do modelo.Configuração:? Processador Intel Core i9-13900HX (24 núcleos, até 5,4 GHz)? Placa de vídeo NVIDIA GeForce RTX 4060 8GB GDDR6? 32 GB de RAM DDR5 5600 MHz (2x16 GB, dual channel)? SSD NVMe de 1 TB? Tela de 16\" QHD+ (2560x1600), 165 Hz, 500 nits, 100% sRGB? Windows 11 Pro? Cor pretaRoda jogos pesados e programas profissionais como renderização 3D, edição de vídeo em 4K, AutoCAD e modelagem.Acompanha carregador original.",
         "detail_title": "Notebook Gamer Avell ION A65i i9 RTX 4060 32GB 1TB 165Hz",
         "configuration_warnings": [],
-        "listing_observed_at": "2026-12-12T10:01:37.872Z"
+        "listing_observed_at": "2026-12-13T10:01:11.809Z"
       }
     }
   ],
   "metrics": {
-    "extra_details": 0,
-    "total_details": 0,
-    "detail_ms": 0,
-    "recovered_validated": 0,
-    "cache_hits": 3,
-    "by_term": {}
+    "extra_details": 1,
+    "total_details": 1,
+    "detail_ms": 947,
+    "recovered_validated": 1,
+    "cache_hits": 2,
+    "by_term": {
+      "13900hx": 1
+    },
+    "detail_yield": {
+      "13900hx": {
+        "reads": 1,
+        "validated_offers": 1,
+        "read_keys": [
+          "1556582862"
+        ]
+      }
+    },
+    "new_details": 1
   }
 }

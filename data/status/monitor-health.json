@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-12T19:02:42.518Z",
+  "generated_at": "2026-12-13T10:04:26.194Z",
   "sources": [
     {
       "id": "enjoei-momotaro",
@@ -10,7 +10,7 @@
       "coverage_state": "healthy",
       "operational_status": "success",
       "updated_at": "2026-12-12T19:01:28.532Z",
-      "age_ms": 73986,
+      "age_ms": 54177662,
       "invalid_snapshots": 0,
       "history": {
         "sample": 10,
@@ -43,7 +43,7 @@
       "coverage_state": "healthy",
       "operational_status": "success",
       "updated_at": "2026-12-12T19:01:29.562Z",
-      "age_ms": 72956,
+      "age_ms": 54176632,
       "invalid_snapshots": 0,
       "history": {
         "sample": 10,
@@ -76,7 +76,7 @@
       "coverage_state": "healthy",
       "operational_status": "success",
       "updated_at": "2026-12-12T19:01:30.090Z",
-      "age_ms": 72428,
+      "age_ms": 54176104,
       "invalid_snapshots": 0,
       "history": {
         "sample": 10,
@@ -109,7 +109,7 @@
       "coverage_state": "healthy",
       "operational_status": "success",
       "updated_at": "2026-12-12T19:01:30.578Z",
-      "age_ms": 71940,
+      "age_ms": 54175616,
       "invalid_snapshots": 0,
       "history": {
         "sample": 10,
@@ -142,7 +142,7 @@
       "coverage_state": "healthy",
       "operational_status": "success",
       "updated_at": "2026-12-12T19:01:31.063Z",
-      "age_ms": 71455,
+      "age_ms": 54175131,
       "invalid_snapshots": 0,
       "history": {
         "sample": 10,
@@ -175,7 +175,7 @@
       "coverage_state": "healthy",
       "operational_status": "success",
       "updated_at": "2026-12-12T19:01:31.990Z",
-      "age_ms": 70528,
+      "age_ms": 54174204,
       "invalid_snapshots": 0,
       "history": {
         "sample": 10,
@@ -208,7 +208,7 @@
       "coverage_state": "healthy",
       "operational_status": "success",
       "updated_at": "2026-12-12T19:01:28.587Z",
-      "age_ms": 73931,
+      "age_ms": 54177607,
       "invalid_snapshots": 0,
       "history": {
         "sample": 10,
@@ -241,7 +241,7 @@
       "coverage_state": "healthy",
       "operational_status": "success",
       "updated_at": "2026-12-12T19:01:28.531Z",
-      "age_ms": 73987,
+      "age_ms": 54177663,
       "invalid_snapshots": 0,
       "history": {
         "sample": 10,
@@ -274,7 +274,7 @@
       "coverage_state": "healthy",
       "operational_status": "success",
       "updated_at": "2026-12-12T19:01:28.752Z",
-      "age_ms": 73766,
+      "age_ms": 54177442,
       "invalid_snapshots": 0,
       "history": {
         "sample": 10,
@@ -307,7 +307,7 @@
       "coverage_state": "healthy",
       "operational_status": "success",
       "updated_at": "2026-12-12T19:01:28.536Z",
-      "age_ms": 73982,
+      "age_ms": 54177658,
       "invalid_snapshots": 0,
       "history": {
         "sample": 10,
@@ -337,10 +337,10 @@
       "label": "OLX Notebooks",
       "state": "partial",
       "collection_state": "partial",
-      "coverage_state": "partial",
+      "coverage_state": "stale",
       "operational_status": "partial",
-      "updated_at": "2026-12-12T19:01:21.081Z",
-      "age_ms": 81437,
+      "updated_at": "2026-12-13T10:02:30.937Z",
+      "age_ms": 115257,
       "invalid_snapshots": 0,
       "history": {
         "sample": 10,
@@ -350,7 +350,7 @@
         "deferred": 0,
         "complete": 0,
         "success_rate": 0,
-        "median_duration_ms": 138655
+        "median_duration_ms": 138152
       },
       "marketplaces": [
         {
@@ -360,19 +360,19 @@
           "fresh_terms": 20,
           "checked_terms": 20,
           "warming_terms": 0,
-          "updated_at": "2026-12-12T19:01:21.081Z"
+          "updated_at": "2026-12-13T10:02:30.937Z"
         },
         {
           "label": "OLX modelos",
-          "state": "partial",
+          "state": "stale",
           "total_terms": 6,
           "fresh_terms": 3,
-          "checked_terms": 6,
+          "checked_terms": 4,
           "warming_terms": 0,
-          "updated_at": "2026-12-12T19:01:21.081Z"
+          "updated_at": "2026-12-13T10:02:30.937Z"
         }
       ],
-      "message": "OLX: Saudável (20/20 consultas recentes; 20/20 concluídas) · OLX modelos: Cobertura parcial (6/6 consultas recentes; 3/6 concluídas)"
+      "message": "OLX: Saudável (20/20 consultas recentes; 20/20 concluídas) · OLX modelos: Coleta desatualizada (4/6 consultas recentes; 3/6 concluídas)"
     },
     {
       "id": "enjoei-notebooks",
@@ -382,7 +382,7 @@
       "coverage_state": "healthy",
       "operational_status": "success",
       "updated_at": "2026-12-12T19:01:30.320Z",
-      "age_ms": 72198,
+      "age_ms": 54175874,
       "invalid_snapshots": 0,
       "history": {
         "sample": 10,
@@ -415,7 +415,7 @@
       "coverage_state": "healthy",
       "operational_status": "success",
       "updated_at": "2026-12-12T19:01:32.161Z",
-      "age_ms": 70357,
+      "age_ms": 54174033,
       "invalid_snapshots": 0,
       "history": {
         "sample": 10,
@@ -474,9 +474,9 @@
       "collection_state": "healthy",
       "coverage_state": "healthy",
       "operational_status": "success",
-      "updated_at": "2026-12-12T19:01:28.827Z",
-      "age_ms": 73691,
-      "invalid_snapshots": 1,
+      "updated_at": "2026-12-13T10:02:39.361Z",
+      "age_ms": 106833,
+      "invalid_snapshots": 0,
       "history": {
         "sample": 10,
         "partial": 0,
@@ -485,7 +485,7 @@
         "deferred": 5,
         "complete": 5,
         "success_rate": 0.5,
-        "median_duration_ms": 866
+        "median_duration_ms": 893
       },
       "marketplaces": [
         {
@@ -495,7 +495,7 @@
           "fresh_terms": 1,
           "checked_terms": 1,
           "warming_terms": 0,
-          "updated_at": "2026-12-12T19:01:28.827Z"
+          "updated_at": "2026-12-13T10:02:39.361Z"
         },
         {
           "label": "OLX",
@@ -504,7 +504,7 @@
           "fresh_terms": 1,
           "checked_terms": 1,
           "warming_terms": 0,
-          "updated_at": "2026-12-09T19:02:44.844Z"
+          "updated_at": "2026-12-13T10:02:39.361Z"
         }
       ],
       "message": "Enjoei: Saudável (1/1 consultas recentes; 1/1 concluídas) · OLX: Saudável (1/1 consultas recentes; 1/1 concluídas)"
@@ -516,9 +516,9 @@
       "collection_state": "healthy",
       "coverage_state": "healthy",
       "operational_status": "success",
-      "updated_at": "2026-12-12T19:01:29.290Z",
-      "age_ms": 73228,
-      "invalid_snapshots": 1,
+      "updated_at": "2026-12-13T10:02:56.123Z",
+      "age_ms": 90071,
+      "invalid_snapshots": 0,
       "history": {
         "sample": 10,
         "partial": 0,
@@ -527,7 +527,7 @@
         "deferred": 5,
         "complete": 5,
         "success_rate": 0.5,
-        "median_duration_ms": 834
+        "median_duration_ms": 838
       },
       "marketplaces": [
         {
@@ -537,7 +537,7 @@
           "fresh_terms": 1,
           "checked_terms": 1,
           "warming_terms": 0,
-          "updated_at": "2026-12-12T19:01:29.290Z"
+          "updated_at": "2026-12-13T10:02:56.123Z"
         },
         {
           "label": "OLX",
@@ -546,7 +546,7 @@
           "fresh_terms": 1,
           "checked_terms": 1,
           "warming_terms": 0,
-          "updated_at": "2026-12-09T19:02:56.526Z"
+          "updated_at": "2026-12-13T10:02:56.123Z"
         }
       ],
       "message": "Enjoei: Saudável (1/1 consultas recentes; 1/1 concluídas) · OLX: Saudável (1/1 consultas recentes; 1/1 concluídas)"
@@ -558,9 +558,9 @@
       "collection_state": "healthy",
       "coverage_state": "healthy",
       "operational_status": "success",
-      "updated_at": "2026-12-12T19:01:29.763Z",
-      "age_ms": 72755,
-      "invalid_snapshots": 1,
+      "updated_at": "2026-12-13T10:03:13.577Z",
+      "age_ms": 72617,
+      "invalid_snapshots": 0,
       "history": {
         "sample": 10,
         "partial": 0,
@@ -569,7 +569,7 @@
         "deferred": 0,
         "complete": 10,
         "success_rate": 1,
-        "median_duration_ms": 15224
+        "median_duration_ms": 16163
       },
       "marketplaces": [
         {
@@ -579,7 +579,7 @@
           "fresh_terms": 1,
           "checked_terms": 1,
           "warming_terms": 0,
-          "updated_at": "2026-12-12T19:01:47.933Z"
+          "updated_at": "2026-12-13T10:03:13.577Z"
         },
         {
           "label": "OLX",
@@ -588,7 +588,7 @@
           "fresh_terms": 1,
           "checked_terms": 1,
           "warming_terms": 0,
-          "updated_at": "2026-12-12T19:01:47.933Z"
+          "updated_at": "2026-12-13T10:03:13.577Z"
         }
       ],
       "message": "Enjoei: Saudável (1/1 consultas recentes; 1/1 concluídas) · OLX: Saudável (1/1 consultas recentes; 1/1 concluídas)"
@@ -596,13 +596,13 @@
     {
       "id": "oneplus-buds-pro-3",
       "label": "OnePlus Buds Pro 3",
-      "state": "partial",
+      "state": "healthy",
       "collection_state": "healthy",
-      "coverage_state": "stale",
-      "operational_status": "deferred",
-      "updated_at": "2026-12-12T19:02:03.822Z",
-      "age_ms": 38696,
-      "invalid_snapshots": 1,
+      "coverage_state": "healthy",
+      "operational_status": "success",
+      "updated_at": "2026-12-13T10:03:52.373Z",
+      "age_ms": 33821,
+      "invalid_snapshots": 0,
       "history": {
         "sample": 10,
         "partial": 0,
@@ -611,7 +611,7 @@
         "deferred": 5,
         "complete": 5,
         "success_rate": 0.5,
-        "median_duration_ms": 2068
+        "median_duration_ms": 2279
       },
       "marketplaces": [
         {
@@ -621,19 +621,19 @@
           "fresh_terms": 3,
           "checked_terms": 3,
           "warming_terms": 0,
-          "updated_at": "2026-12-12T19:02:03.822Z"
+          "updated_at": "2026-12-13T10:03:52.373Z"
         },
         {
           "label": "OLX",
-          "state": "stale",
+          "state": "healthy",
           "total_terms": 3,
-          "fresh_terms": 2,
-          "checked_terms": 2,
+          "fresh_terms": 3,
+          "checked_terms": 3,
           "warming_terms": 0,
-          "updated_at": "2026-12-09T19:03:58.018Z"
+          "updated_at": "2026-12-13T10:03:52.373Z"
         }
       ],
-      "message": "Enjoei: Saudável (3/3 consultas recentes; 3/3 concluídas) · OLX: Coleta desatualizada (2/3 consultas recentes; 2/3 concluídas)"
+      "message": "Enjoei: Saudável (3/3 consultas recentes; 3/3 concluídas) · OLX: Saudável (3/3 consultas recentes; 3/3 concluídas)"
     },
     {
       "id": "google-pixel-watch-5",
@@ -642,18 +642,18 @@
       "collection_state": "healthy",
       "coverage_state": "healthy",
       "operational_status": "deferred",
-      "updated_at": "2026-12-12T19:02:06.191Z",
-      "age_ms": 36327,
-      "invalid_snapshots": 1,
+      "updated_at": "2026-12-13T10:03:54.659Z",
+      "age_ms": 31535,
+      "invalid_snapshots": 0,
       "history": {
         "sample": 10,
         "partial": 0,
         "failed": 0,
         "blocked": 0,
-        "deferred": 4,
-        "complete": 6,
-        "success_rate": 0.6,
-        "median_duration_ms": 813
+        "deferred": 5,
+        "complete": 5,
+        "success_rate": 0.5,
+        "median_duration_ms": 867
       },
       "marketplaces": [
         {
@@ -663,7 +663,7 @@
           "fresh_terms": 1,
           "checked_terms": 1,
           "warming_terms": 0,
-          "updated_at": "2026-12-12T19:02:06.191Z"
+          "updated_at": "2026-12-13T10:03:54.659Z"
         },
         {
           "label": "OLX",
@@ -684,9 +684,9 @@
       "collection_state": "blocked",
       "coverage_state": "blocked",
       "operational_status": "deferred",
-      "updated_at": "2026-12-12T19:02:07.883Z",
-      "age_ms": 34635,
-      "invalid_snapshots": 1,
+      "updated_at": "2026-12-13T10:03:57.335Z",
+      "age_ms": 28859,
+      "invalid_snapshots": 0,
       "history": {
         "sample": 10,
         "partial": 0,
@@ -695,7 +695,7 @@
         "deferred": 10,
         "complete": 0,
         "success_rate": 0,
-        "median_duration_ms": 22
+        "median_duration_ms": 35
       },
       "marketplaces": [
         {
@@ -714,7 +714,7 @@
           "fresh_terms": 21,
           "checked_terms": 21,
           "warming_terms": 0,
-          "updated_at": "2026-12-12T10:03:07.988Z"
+          "updated_at": "2026-12-13T10:03:57.335Z"
         }
       ],
       "message": "OLX aguarda verificação manual após bloqueios repetidos. OLX recusou o acesso; sem CAPTCHA disponível. Cloudflare recusou o acesso à OLX; não há verificação interativa (Ray ID: a5a84912abcd566f)."
@@ -727,7 +727,7 @@
       "coverage_state": "stale",
       "operational_status": "partial",
       "updated_at": "2026-10-28T12:25:51.267Z",
-      "age_ms": 3911811251,
+      "age_ms": 3965914927,
       "invalid_snapshots": 0,
       "history": {
         "sample": 10,
@@ -760,7 +760,7 @@
       "coverage_state": "stale",
       "operational_status": "success",
       "updated_at": "2026-10-28T12:26:37.415Z",
-      "age_ms": 3911765103,
+      "age_ms": 3965868779,
       "invalid_snapshots": 0,
       "history": {
         "sample": 6,
@@ -793,7 +793,7 @@
       "coverage_state": "stale",
       "operational_status": "success",
       "updated_at": "2026-10-28T12:26:16.758Z",
-      "age_ms": 3911785760,
+      "age_ms": 3965889436,
       "invalid_snapshots": 0,
       "history": {
         "sample": 5,
@@ -826,7 +826,7 @@
       "coverage_state": "stale",
       "operational_status": "success",
       "updated_at": "2026-10-28T12:26:58.029Z",
-      "age_ms": 3911744489,
+      "age_ms": 3965848165,
       "invalid_snapshots": 0,
       "history": {
         "sample": 7,
@@ -859,7 +859,7 @@
       "coverage_state": "stale",
       "operational_status": "success",
       "updated_at": "2026-10-28T12:27:20.526Z",
-      "age_ms": 3911721992,
+      "age_ms": 3965825668,
       "invalid_snapshots": 0,
       "history": {
         "sample": 8,
@@ -892,7 +892,7 @@
       "coverage_state": "stale",
       "operational_status": "success",
       "updated_at": "2026-10-28T12:27:44.366Z",
-      "age_ms": 3911698152,
+      "age_ms": 3965801828,
       "invalid_snapshots": 0,
       "history": {
         "sample": 7,
@@ -925,7 +925,7 @@
       "coverage_state": "stale",
       "operational_status": "success",
       "updated_at": "2026-10-28T12:43:01.109Z",
-      "age_ms": 3910781409,
+      "age_ms": 3964885085,
       "invalid_snapshots": 0,
       "history": {
         "sample": 7,
@@ -958,7 +958,7 @@
       "coverage_state": "stale",
       "operational_status": "success",
       "updated_at": "2026-11-30T19:38:19.276Z",
-      "age_ms": 1034663242,
+      "age_ms": 1088766918,
       "invalid_snapshots": 0,
       "history": {
         "sample": 10,
@@ -981,7 +981,7 @@
           "updated_at": "2026-11-30T19:38:19.276Z"
         }
       ],
-      "message": "Sob demanda · última coleta há 11 dia(s) · ML: Coleta desatualizada (0/21 consultas recentes; 0/21 concluídas)"
+      "message": "Sob demanda · última coleta há 12 dia(s) · ML: Coleta desatualizada (0/21 consultas recentes; 0/21 concluídas)"
     },
     {
       "id": "notifications",
@@ -998,42 +998,6 @@
     "schema_version": 1,
     "tracking_started_at": "2026-10-17T23:55:24.817Z",
     "days": {
-      "2026-11-29": {
-        "search": 21,
-        "detail": 10,
-        "watchlists": {
-          "notebooks": {
-            "search": 12,
-            "detail": 10
-          },
-          "lifefactory": {
-            "search": 1,
-            "detail": 0
-          },
-          "tela-galaxybook3": {
-            "search": 1,
-            "detail": 0
-          },
-          "melanger": {
-            "search": 4,
-            "detail": 0
-          },
-          "oneplus-buds-pro-3": {
-            "search": 3,
-            "detail": 0
-          }
-        },
-        "rounds": {
-          "e605f545-9a82-4ebf-9f8e-4963e6d28579": {
-            "search": 13,
-            "detail": 5
-          },
-          "8568c8df-1ac3-41b6-9068-e6b73ce23909": {
-            "search": 8,
-            "detail": 5
-          }
-        }
-      },
       "2026-11-30": {
         "search": 19,
         "detail": 2,
@@ -1417,15 +1381,47 @@
             "detail": 0
           }
         }
+      },
+      "2026-12-13": {
+        "search": 14,
+        "detail": 1,
+        "watchlists": {
+          "notebooks": {
+            "search": 7,
+            "detail": 1
+          },
+          "lifefactory": {
+            "search": 1,
+            "detail": 0
+          },
+          "tela-galaxybook3": {
+            "search": 1,
+            "detail": 0
+          },
+          "melanger": {
+            "search": 2,
+            "detail": 0
+          },
+          "oneplus-buds-pro-3": {
+            "search": 3,
+            "detail": 0
+          }
+        },
+        "rounds": {
+          "faecb055-615c-4ebb-89ff-4773aa41fe34": {
+            "search": 14,
+            "detail": 1
+          }
+        }
       }
     },
     "queries": {
       "notebooks:14900hx": {
-        "last_attempt_at": "2026-12-12T19:00:47.170Z",
+        "last_attempt_at": "2026-12-13T10:00:55.316Z",
         "approved": 0,
         "interval_hours": 8,
-        "last_success_at": "2026-12-12T19:00:57.425Z",
-        "empty_runs": 17,
+        "last_success_at": "2026-12-13T10:00:55.958Z",
+        "empty_runs": 18,
         "prices": {},
         "listing_limit": 60,
         "listing_incomplete": false,
@@ -1452,28 +1448,28 @@
         "prices": {}
       },
       "lifefactory:lifefactory": {
-        "last_attempt_at": "2026-12-09T19:02:38.754Z",
+        "last_attempt_at": "2026-12-13T10:02:35.525Z",
         "approved": 0,
-        "last_success_at": "2026-12-09T19:02:44.119Z",
-        "empty_runs": 19,
+        "last_success_at": "2026-12-13T10:02:39.099Z",
+        "empty_runs": 20,
         "prices": {},
         "interval_hours": 72
       },
       "notebooks:14700hx": {
-        "last_attempt_at": "2026-12-12T19:00:25.221Z",
+        "last_attempt_at": "2026-12-13T10:00:24.775Z",
         "approved": 0,
-        "last_success_at": "2026-12-12T19:00:26.850Z",
-        "empty_runs": 74,
+        "last_success_at": "2026-12-13T10:00:26.723Z",
+        "empty_runs": 75,
         "prices": {},
         "interval_hours": 8,
         "listing_limit": 36,
         "listing_incomplete": false
       },
       "notebooks:13980hx": {
-        "last_attempt_at": "2026-12-12T19:00:44.504Z",
+        "last_attempt_at": "2026-12-13T10:00:38.891Z",
         "approved": 0,
-        "last_success_at": "2026-12-12T19:00:45.121Z",
-        "empty_runs": 5,
+        "last_success_at": "2026-12-13T10:00:39.447Z",
+        "empty_runs": 6,
         "prices": {},
         "interval_hours": 8,
         "listing_limit": 36,
@@ -1481,9 +1477,9 @@
         "last_change_at": "2026-12-09T19:00:48.879Z"
       },
       "notebooks:13900hx": {
-        "last_attempt_at": "2026-12-12T19:01:01.008Z",
+        "last_attempt_at": "2026-12-13T10:01:11.244Z",
         "approved": 1,
-        "last_success_at": "2026-12-12T19:01:09.164Z",
+        "last_success_at": "2026-12-13T10:01:24.205Z",
         "empty_runs": 0,
         "prices": {
           "1556582862": 7500
@@ -1494,10 +1490,10 @@
         "listing_incomplete": false
       },
       "notebooks:9955hx3d": {
-        "last_attempt_at": "2026-12-09T19:01:59.716Z",
+        "last_attempt_at": "2026-12-13T10:01:44.037Z",
         "approved": 0,
-        "last_success_at": "2026-12-09T19:02:05.530Z",
-        "empty_runs": 18,
+        "last_success_at": "2026-12-13T10:01:45.393Z",
+        "empty_runs": 19,
         "prices": {},
         "interval_hours": 72,
         "listing_limit": 12,
@@ -1541,17 +1537,17 @@
         "listing_incomplete": true
       },
       "tela-galaxybook3:BA96-08462A": {
-        "last_attempt_at": "2026-12-09T19:02:46.571Z",
+        "last_attempt_at": "2026-12-13T10:02:42.289Z",
         "approved": 0,
-        "last_success_at": "2026-12-09T19:02:56.251Z",
-        "empty_runs": 19,
+        "last_success_at": "2026-12-13T10:02:55.748Z",
+        "empty_runs": 20,
         "prices": {},
         "interval_hours": 72
       },
       "melanger:melanger@/eletro/eletroportateis-para-cozinha-e-limpeza": {
-        "last_attempt_at": "2026-12-12T19:01:29.694Z",
+        "last_attempt_at": "2026-12-13T10:02:58.137Z",
         "approved": 2,
-        "last_success_at": "2026-12-12T19:01:33.694Z",
+        "last_success_at": "2026-12-13T10:03:01.589Z",
         "empty_runs": 0,
         "prices": {
           "1552653187": 4500,
@@ -1561,9 +1557,9 @@
         "last_change_at": "2026-11-26T19:02:37.497Z"
       },
       "melanger:melanger@/comercio-e-escritorio/gastronomia": {
-        "last_attempt_at": "2026-12-12T19:01:33.699Z",
+        "last_attempt_at": "2026-12-13T10:03:01.594Z",
         "approved": 2,
-        "last_success_at": "2026-12-12T19:01:47.592Z",
+        "last_success_at": "2026-12-13T10:03:13.329Z",
         "empty_runs": 0,
         "prices": {
           "1552653187": 4500,
@@ -1573,40 +1569,40 @@
         "last_change_at": "2026-11-26T19:02:49.418Z"
       },
       "oneplus-buds-pro-3:oneplus buds pro 3": {
-        "last_attempt_at": "2026-12-09T19:03:23.508Z",
+        "last_attempt_at": "2026-12-13T10:03:16.939Z",
         "approved": 0,
         "last_change_at": "2026-11-04T19:11:08.286Z",
-        "last_success_at": "2026-12-09T19:03:31.095Z",
-        "empty_runs": 11,
+        "last_success_at": "2026-12-13T10:03:24.744Z",
+        "empty_runs": 12,
         "prices": {},
         "interval_hours": 72
       },
       "oneplus-buds-pro-3:buds pro 3": {
-        "last_attempt_at": "2026-12-09T19:03:31.098Z",
+        "last_attempt_at": "2026-12-13T10:03:24.750Z",
         "approved": 0,
         "last_change_at": "2026-10-18T10:02:50.931Z",
-        "last_success_at": "2026-12-09T19:03:46.171Z",
-        "empty_runs": 15,
+        "last_success_at": "2026-12-13T10:03:40.015Z",
+        "empty_runs": 16,
         "prices": {},
         "interval_hours": 72
       },
       "oneplus-buds-pro-3:buds 3 pro": {
-        "last_attempt_at": "2026-12-09T19:03:46.176Z",
+        "last_attempt_at": "2026-12-13T10:03:40.024Z",
         "approved": 0,
-        "last_success_at": "2026-12-09T19:03:57.703Z",
-        "empty_runs": 6,
+        "last_success_at": "2026-12-13T10:03:52.061Z",
+        "empty_runs": 7,
         "prices": {},
-        "interval_hours": 8,
+        "interval_hours": 72,
         "last_change_at": "2026-12-02T19:04:44.509Z"
       },
       "oled-monitores:aw2726dm": {
         "last_attempt_at": "2026-11-14T19:05:03.019Z"
       },
       "notebooks:255hx": {
-        "last_attempt_at": "2026-12-09T19:02:17.475Z",
+        "last_attempt_at": "2026-12-13T10:02:02.461Z",
         "approved": 0,
-        "last_success_at": "2026-12-09T19:02:23.694Z",
-        "empty_runs": 16,
+        "last_success_at": "2026-12-13T10:02:02.914Z",
+        "empty_runs": 17,
         "prices": {},
         "interval_hours": 72,
         "listing_limit": 36,
@@ -1747,10 +1743,10 @@
         "listing_incomplete": false
       },
       "notebooks:family:dell-g16": {
-        "last_attempt_at": "2026-12-09T19:02:28.606Z",
+        "last_attempt_at": "2026-12-13T10:02:17.738Z",
         "approved": 0,
-        "last_success_at": "2026-12-09T19:02:35.272Z",
-        "empty_runs": 16,
+        "last_success_at": "2026-12-13T10:02:30.928Z",
+        "empty_runs": 17,
         "prices": {},
         "interval_hours": 72,
         "listing_limit": 60,
@@ -1804,7 +1800,7 @@
         "last_attempt_at": "2026-11-11T19:05:01.822Z"
       }
     },
-    "updated_at": "2026-12-12T19:02:06.061Z",
+    "updated_at": "2026-12-13T10:03:54.540Z",
     "limits": {
       "daily": {
         "search": 40,
@@ -1815,7 +1811,7 @@
         "detail": 14
       }
     },
-    "last_access_slot_at": "2026-12-12T19:01:44.504Z",
+    "last_access_slot_at": "2026-12-13T10:03:47.525Z",
     "access_interval_ms": 12000
   }
 }
