@@ -1,7 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T19:02:59.465Z",
+  "updated_at": "2026-12-14T10:04:00.704Z",
   "runs": [
+    {
+      "run_id": "3299c009-ab04-4d20-81db-d4521338635a",
+      "completed_at": "2026-12-14T10:04:00.699Z",
+      "outcome": "partial",
+      "partial": true,
+      "duration_ms": 231287,
+      "item_count": 1,
+      "quarantined_item_count": 0,
+      "metadata": {
+        "source": "local",
+        "monitor_errors": 0,
+        "monitor_failures": [],
+        "pending_notifications": 0
+      }
+    },
     {
       "run_id": "9cdba51b-f8b1-4958-b864-8f9fb7741449",
       "completed_at": "2026-12-13T19:02:59.462Z",
@@ -1820,21 +1835,6 @@
         "monitor_failures": [
           "Monitores OLED: Saiu com código 4: Aviso: termo \"aw2725d\" em https://www.olx.com.br/brasil/informatica/monitores falhou — Cloudflare recusou o acesso à OLX; não há verificação interativa (Ray ID: a4cef4979b4c1fb4).\nOLX bloqueada; demais consultas da fonte interrompidas e anúncios anteriores preservados.\nColeta OLED parcial: 9 consulta(s) incompleta(s), 0 adiada(s).\nOLX:aw2725d: Cloudflare recusou o acesso à OLX; não há verificação interativa (Ray ID: a4cef4979b4c1fb4).\nOLX:aw2725df: Consulta não executada após interrupção\nOLX:odyssey oled g6: Consulta não executada após interrupção"
         ],
-        "pending_notifications": 0
-      }
-    },
-    {
-      "run_id": "6656dc36-72ae-4861-aa92-65b85c927db3",
-      "completed_at": "2026-10-19T00:53:02.661Z",
-      "outcome": "partial",
-      "partial": true,
-      "duration_ms": 12641,
-      "item_count": 0,
-      "quarantined_item_count": 0,
-      "metadata": {
-        "source": "ci",
-        "monitor_errors": 0,
-        "monitor_failures": [],
         "pending_notifications": 0
       }
     }
