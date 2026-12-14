@@ -1,7 +1,23 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T11:01:51.407Z",
+  "updated_at": "2026-12-14T19:02:01.103Z",
   "runs": [
+    {
+      "run_id": "2026-12-14T19-02-00-778Z",
+      "committed_at": "2026-12-14T19:02:01.058Z",
+      "completed_at": "2026-12-14T19:02:00.778Z",
+      "outcome": "success",
+      "partial": false,
+      "duration_ms": 290,
+      "item_count": 1,
+      "quarantined_item_count": 0,
+      "metadata": {
+        "source": "enjoei-zegna",
+        "collected_count": 0,
+        "failed_term_count": 0,
+        "quarantined_item_count": 0
+      }
+    },
     {
       "run_id": "2026-12-14T11-01-51-221Z",
       "committed_at": "2026-12-14T11:01:51.325Z",
@@ -10,12 +26,12 @@
       "partial": false,
       "duration_ms": 283,
       "item_count": 1,
-      "quarantined_item_count": 0,
       "metadata": {
         "source": "enjoei-zegna",
         "collected_count": 0,
         "failed_term_count": 0,
-        "quarantined_item_count": 0
+        "quarantined_item_count": 0,
+        "in_progress": false
       }
     },
     {
