@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "selection_policy_version": 3,
-  "round": "2026-12-14T10:00:18.276Z",
+  "round": "2026-12-14T19:00:15.863Z",
   "queue": [
     {
       "key": "1560740382",
       "card": {
         "title": "Notebook Gamer NAVE Estelar i7-14700HX RTX 4060 TELA 16\" 240hz - Semi Novo",
         "url": "https://mg.olx.com.br/regiao-de-montes-claros-e-diamantina/informatica/notebooks/notebook-gamer-nave-estelar-i7-14700hx-rtx-4060-tela-16-240hz-semi-novo-1560740382",
-        "price_brl": 7000,
+        "price_brl": 6500,
         "location": "Montes Claros, Centro",
-        "text": "Notebook Gamer NAVE Estelar i7-14700HX RTX 4060 TELA 16\" 240hz - Semi Novo\nFrete grátis\nAté 10x sem juros\n\nR$ 7.300\n\nR$ 7.000\nem até 10x de R$ 700,00 sem juros\n\nMontes Claros, Centro\n\nOntem, 17:21\n\nSlide 1\nSlide 2\nSlide 3\nSlide 4\nSlide 5\nSlide 6\nDestaque\nAdicionar aos favoritos",
+        "text": "Notebook Gamer NAVE Estelar i7-14700HX RTX 4060 TELA 16\" 240hz - Semi Novo\nFrete grátis\nAté 10x sem juros\n\nR$ 7.000\n\nR$ 6.500\nem até 10x de R$ 650,00 sem juros\n\nMontes Claros, Centro\n\nOntem, 17:21\n\nSlide 1\nSlide 2\nSlide 3\nSlide 4\nSlide 5\nSlide 6\nDestaque\nAdicionar aos favoritos",
         "ram_gb": null,
         "storage_gb": null,
         "cpu_term": "14700hx"
@@ -20,8 +20,8 @@
       ],
       "first_observed_at": "2026-12-14T10:00:33.122Z",
       "last_observed_at": "2026-12-14T10:00:33.122Z",
-      "last_detail_attempt_at": "2026-12-14T10:00:34.096Z",
       "detail_attempts": 1,
+      "last_detail_attempt_at": "2026-12-14T19:00:31.517Z",
       "last_reasons": [
         "Especificação não confirmada: RAM"
       ],
@@ -196,7 +196,7 @@
         "14900hx"
       ],
       "first_observed_at": "2026-11-23T19:00:50.130Z",
-      "last_observed_at": "2026-12-14T10:00:58.076Z",
+      "last_observed_at": "2026-12-14T19:00:54.303Z",
       "last_detail_attempt_at": "2026-11-23T19:00:56.102Z",
       "detail_attempts": 1,
       "last_reasons": [
@@ -547,44 +547,6 @@
       "retry_kind": "missing_configuration"
     },
     {
-      "key": "1557801769",
-      "card": {
-        "title": "Notebook Gamer Avell Storm 350",
-        "url": "https://pi.olx.com.br/regiao-de-teresina-e-parnaiba/informatica/notebooks/notebook-gamer-avell-storm-350-1557801769",
-        "price_brl": 5899,
-        "location": "Teresina, Água Mineral",
-        "text": "",
-        "ram_gb": null,
-        "storage_gb": null,
-        "cpu_term": "family:avell-storm",
-        "description_discovery": true
-      },
-      "terms": [
-        "family:avell-storm"
-      ],
-      "first_observed_at": "2026-12-14T10:02:22.793Z",
-      "last_observed_at": "2026-12-14T10:03:11.095Z"
-    },
-    {
-      "key": "1556191480",
-      "card": {
-        "title": "Notebook Avell Storm 350",
-        "url": "https://sp.olx.com.br/grande-campinas/informatica/notebooks/notebook-avell-storm-350-1556191480",
-        "price_brl": 6000,
-        "location": "Piracicaba, Piracicamirim",
-        "text": "",
-        "ram_gb": null,
-        "storage_gb": null,
-        "cpu_term": "family:avell-storm",
-        "description_discovery": true
-      },
-      "terms": [
-        "family:avell-storm"
-      ],
-      "first_observed_at": "2026-12-14T10:02:22.793Z",
-      "last_observed_at": "2026-12-14T10:03:11.101Z"
-    },
-    {
       "key": "1482428374",
       "card": {
         "title": "Notebook Avell 450 storm",
@@ -601,26 +563,20 @@
         "family:avell-storm"
       ],
       "first_observed_at": "2026-12-14T10:02:22.793Z",
-      "last_observed_at": "2026-12-14T10:03:11.108Z"
-    },
-    {
-      "key": "1548268436",
-      "card": {
-        "title": "Notebook Gamer Avell Storm Two",
-        "url": "https://mg.olx.com.br/belo-horizonte-e-regiao/informatica/notebooks/notebook-gamer-avell-storm-two-1548268436",
-        "price_brl": 7199,
-        "location": "Lagoa Santa, Sítio Bom Recanto",
-        "text": "",
-        "ram_gb": null,
-        "storage_gb": null,
-        "cpu_term": "family:avell-storm",
-        "description_discovery": true
-      },
-      "terms": [
-        "family:avell-storm"
+      "last_observed_at": "2026-12-14T10:03:11.108Z",
+      "last_detail_attempt_at": "2026-12-14T19:02:49.189Z",
+      "detail_attempts": 1,
+      "last_reasons": [
+        "Especificação não confirmada: RAM",
+        "Especificação não confirmada: GPU",
+        "CPU não confirmada no anúncio"
       ],
-      "first_observed_at": "2026-12-14T10:02:22.793Z",
-      "last_observed_at": "2026-12-14T10:03:11.115Z"
+      "last_evidence": {
+        "cpu_confirmed": false,
+        "ram_gb": null,
+        "gpu": null
+      },
+      "retry_kind": "missing_configuration"
     },
     {
       "key": "1559967491",
@@ -1111,140 +1067,6 @@
     }
   ],
   "cache": [
-    {
-      "key": "1556459129",
-      "title": "Notebook - Asus Rog Strix i9 14° Geração- 32 GB RAM - 1TB NVME SSD - RTX 4060 (8GB )",
-      "price_brl": 7999,
-      "card_fingerprint": "[\"Notebook - Asus Rog Strix i9 14° Geração- 32 GB RAM - 1TB NVME SSD - RTX 4060 (8GB )\",7999,[],32,\"RTX 4060\"]",
-      "checked_at": "2026-12-11T10:01:00.214Z",
-      "item": {
-        "id": "1556459129",
-        "url": "https://df.olx.com.br/distrito-federal-e-regiao/informatica/notebooks/notebook-asus-rog-strix-i9-14-geracao-32-gb-ram-1tb-nvme-ssd-rtx-4060-8gb-1556459129",
-        "title": "Notebook - Asus Rog Strix i9 14° Geração- 32 GB RAM - 1TB NVME SSD - RTX 4060 (8GB )",
-        "cpu_term": "14900hx",
-        "search_terms": [
-          "14900hx"
-        ],
-        "description_discovery": true,
-        "price_brl": 7999,
-        "price_tracking": false,
-        "ram_gb": 32,
-        "storage_gb": 1024,
-        "gpu": "RTX 4060",
-        "location": null,
-        "condition": "Usado - Excelente",
-        "status": "active",
-        "first_seen": null,
-        "last_seen": null,
-        "notes": null,
-        "desc_checked": true,
-        "validation": {
-          "version": 2,
-          "state": "validated",
-          "checked_at": "2026-12-11T10:01:00.208Z",
-          "reasons": [],
-          "listing_price_brl": 7999,
-          "detail_price_brl": 7999,
-          "visible_price_brl": null,
-          "structured_price_brl": 7999,
-          "title_specs": {
-            "ram_gb": 32,
-            "storage_gb": 1024,
-            "gpu": "RTX 4060"
-          },
-          "description_specs": {
-            "ram_gb": 32,
-            "storage_gb": 1024,
-            "gpu": "RTX 4060"
-          },
-          "cpu_confirmed": true,
-          "description_checked": true,
-          "detail_diagnostic": {
-            "state": "ready",
-            "http_status": 200,
-            "document_state": "interactive",
-            "description_found": true,
-            "price_found": true,
-            "structured_product_found": true,
-            "description_source": "structured",
-            "same_ad": true,
-            "body_length": 1637,
-            "wait_ms": 521,
-            "samples": 2
-          }
-        },
-        "description_evidence": "Notebook - Asus Rog Strix i9 14° Geração- 32 GB RAM - 1TB NVME SSD - RTX 4060 (8GB )Especificações Tela 16 Pol - Full HD 240Hz  i9 14900HX Geração  32 GB RAM DDR5 SSD 1 TB NVME  RTX 4060 - 8GBWi-Fi 6 e BluetoothTeclado americano Windows 11 instaladoNotebook de alta performance para usuários existentes. Bateria em ótimo estadoPronto para usarJá entregue com Office e programas instalados.Garantia de 90 diasParcelamos no cartão em até 12x (consulte taxas)R$ 7.999,99 à vista no PIX ou dinheiroEdifício Via import Centerloja 208 - 1 ° andar Ao lado da Feira dos Importados@castroinfor",
-        "detail_title": "Notebook - Asus Rog Strix i9 14° Geração- 32 GB RAM - 1TB NVME SSD - RTX 4060 (8GB )    ",
-        "configuration_warnings": []
-      }
-    },
-    {
-      "key": "1559664193",
-      "title": "Notebook - Asus Rog Strix i9 14° Geração- 32 GB RAM - 1TB NVME SSD - RTX 4060 (8GB )",
-      "price_brl": 7999,
-      "card_fingerprint": "[\"Notebook - Asus Rog Strix i9 14° Geração- 32 GB RAM - 1TB NVME SSD - RTX 4060 (8GB )\",7999,[],32,\"RTX 4060\"]",
-      "checked_at": "2026-12-11T10:01:12.006Z",
-      "item": {
-        "id": "1559664193",
-        "url": "https://df.olx.com.br/distrito-federal-e-regiao/informatica/notebooks/notebook-asus-rog-strix-i9-14-geracao-32-gb-ram-1tb-nvme-ssd-rtx-4060-8gb-1559664193",
-        "title": "Notebook - Asus Rog Strix i9 14° Geração- 32 GB RAM - 1TB NVME SSD - RTX 4060 (8GB )",
-        "cpu_term": "14900hx",
-        "search_terms": [
-          "14900hx"
-        ],
-        "description_discovery": true,
-        "price_brl": 7999,
-        "price_tracking": false,
-        "ram_gb": 32,
-        "storage_gb": 1024,
-        "gpu": "RTX 4060",
-        "location": null,
-        "condition": "Usado - Excelente",
-        "status": "active",
-        "first_seen": null,
-        "last_seen": null,
-        "notes": null,
-        "desc_checked": true,
-        "validation": {
-          "version": 2,
-          "state": "validated",
-          "checked_at": "2026-12-11T10:01:12.002Z",
-          "reasons": [],
-          "listing_price_brl": 7999,
-          "detail_price_brl": 7999,
-          "visible_price_brl": null,
-          "structured_price_brl": 7999,
-          "title_specs": {
-            "ram_gb": 32,
-            "storage_gb": 1024,
-            "gpu": "RTX 4060"
-          },
-          "description_specs": {
-            "ram_gb": 32,
-            "storage_gb": 1024,
-            "gpu": "RTX 4060"
-          },
-          "cpu_confirmed": true,
-          "description_checked": true,
-          "detail_diagnostic": {
-            "state": "ready",
-            "http_status": 200,
-            "document_state": "interactive",
-            "description_found": true,
-            "price_found": true,
-            "structured_product_found": true,
-            "description_source": "structured",
-            "same_ad": true,
-            "body_length": 1628,
-            "wait_ms": 773,
-            "samples": 2
-          }
-        },
-        "description_evidence": "Notebook - Asus Rog Strix i9 14° Geração- 32 GB RAM - 1TB NVME SSD - RTX 4060 (8GB )Especificações Tela 16 Pol - Full HD 240Hz  i9 14900HX Geração  32 GB RAM DDR5 SSD 1 TB NVME  RTX 4060 - 8GBWi-Fi 6 e BluetoothTeclado americano Windows 11 instaladoNotebook de alta performance para usuários existentes. Bateria em ótimo estadoPronto para usarJá entregue com Office e programas instalados.Garantia de 90 diasParcelamos no cartão em até 12x (consulte taxas)R$ 7.999,99 à vista no PIX ou dinheiroEdifício Via import Centerloja 208 - 1 ° andar Ao lado da Feira dos Importados@castroinfor",
-        "detail_title": "Notebook - Asus Rog Strix i9 14° Geração- 32 GB RAM - 1TB NVME SSD - RTX 4060 (8GB )  ",
-        "configuration_warnings": []
-      }
-    },
     {
       "key": "1559097773",
       "title": "Notebook - Asus Rog Strix i9 14° Geração- 32 GB RAM - 1TB NVME SSD - RTX 4060 (8GB )",
@@ -1966,78 +1788,6 @@
       }
     },
     {
-      "key": "1560740382",
-      "title": "Notebook Gamer NAVE Estelar i7-14700HX RTX 4060 TELA 16\" 240hz - Semi Novo",
-      "price_brl": 7000,
-      "card_fingerprint": "[\"Notebook Gamer NAVE Estelar i7-14700HX RTX 4060 TELA 16\\\" 240hz - Semi Novo\",7000,[\"14700hx\"],null,\"RTX 4060\"]",
-      "checked_at": "2026-12-14T10:00:34.096Z",
-      "item": {
-        "id": "1560740382",
-        "url": "https://mg.olx.com.br/regiao-de-montes-claros-e-diamantina/informatica/notebooks/notebook-gamer-nave-estelar-i7-14700hx-rtx-4060-tela-16-240hz-semi-novo-1560740382",
-        "title": "Notebook Gamer NAVE Estelar i7-14700HX RTX 4060 TELA 16\" 240hz - Semi Novo",
-        "cpu_term": "14700hx",
-        "search_terms": [
-          "14700hx"
-        ],
-        "description_discovery": false,
-        "price_brl": 7000,
-        "price_tracking": false,
-        "ram_gb": null,
-        "storage_gb": null,
-        "gpu": "RTX 4060",
-        "location": null,
-        "condition": "Novo",
-        "status": "active",
-        "first_seen": null,
-        "last_seen": null,
-        "notes": null,
-        "desc_checked": true,
-        "validation": {
-          "version": 2,
-          "state": "pending",
-          "checked_at": "2026-12-14T10:00:34.092Z",
-          "reasons": [
-            "Especificação não confirmada: RAM"
-          ],
-          "listing_price_brl": 7000,
-          "detail_price_brl": 7000,
-          "visible_price_brl": null,
-          "structured_price_brl": 7000,
-          "title_specs": {
-            "ram_gb": null,
-            "storage_gb": null,
-            "gpu": "RTX 4060"
-          },
-          "description_specs": {
-            "ram_gb": null,
-            "storage_gb": null,
-            "gpu": "RTX 4060"
-          },
-          "cpu_confirmed": true,
-          "description_checked": true,
-          "detail_diagnostic": {
-            "state": "ready",
-            "http_status": 200,
-            "document_state": "interactive",
-            "description_found": true,
-            "price_found": true,
-            "structured_product_found": true,
-            "description_source": "structured",
-            "same_ad": true,
-            "body_length": 1916,
-            "wait_ms": 606,
-            "samples": 2
-          }
-        },
-        "description_evidence": "Notebook Gamer NAVE Estelar, em perfeitas condições, pouquíssimo tempo de uso, não possui um arranhão sequer. Processador i7-14700HX, placa de vídeo RTX 4060 e 16gb de RAM DDR5, este notebook oferece desempenho excepcional para os jogos mais exigentes. Tela de 16 polegadas com taxa de atualização de 240 hz, ótimo para jogos competitivos, contendo muita fluidez e brilho ótimos. Contém caixa e todo o conteúdo de um notebook novo",
-        "detail_title": "Notebook Gamer NAVE Estelar i7-14700HX RTX 4060 TELA 16\" 240hz - Semi Novo",
-        "configuration_warnings": [
-          "Armazenamento não informado"
-        ],
-        "listing_observed_at": "2026-12-14T10:00:22.339Z"
-      }
-    },
-    {
       "key": "1560298381",
       "title": "Avell Storm Two  i7 32GB DDR5 3070Ti",
       "price_brl": 6499,
@@ -2321,12 +2071,373 @@
         "detail_title": "Notebook avell storm 450 rtx 4050 ryzen 7",
         "configuration_warnings": []
       }
+    },
+    {
+      "key": "1560740382",
+      "title": "Notebook Gamer NAVE Estelar i7-14700HX RTX 4060 TELA 16\" 240hz - Semi Novo",
+      "price_brl": 6500,
+      "card_fingerprint": "[\"Notebook Gamer NAVE Estelar i7-14700HX RTX 4060 TELA 16\\\" 240hz - Semi Novo\",6500,[\"14700hx\"],null,\"RTX 4060\"]",
+      "checked_at": "2026-12-14T19:00:31.517Z",
+      "item": {
+        "id": "1560740382",
+        "url": "https://mg.olx.com.br/regiao-de-montes-claros-e-diamantina/informatica/notebooks/notebook-gamer-nave-estelar-i7-14700hx-rtx-4060-tela-16-240hz-semi-novo-1560740382",
+        "title": "Notebook Gamer NAVE Estelar i7-14700HX RTX 4060 TELA 16\" 240hz - Semi Novo",
+        "cpu_term": "14700hx",
+        "search_terms": [
+          "14700hx"
+        ],
+        "description_discovery": false,
+        "price_brl": 6500,
+        "price_tracking": false,
+        "ram_gb": null,
+        "storage_gb": null,
+        "gpu": "RTX 4060",
+        "location": null,
+        "condition": "Novo",
+        "status": "active",
+        "first_seen": null,
+        "last_seen": null,
+        "notes": null,
+        "desc_checked": true,
+        "validation": {
+          "version": 2,
+          "state": "pending",
+          "checked_at": "2026-12-14T19:00:31.513Z",
+          "reasons": [
+            "Especificação não confirmada: RAM"
+          ],
+          "listing_price_brl": 6500,
+          "detail_price_brl": 6500,
+          "visible_price_brl": null,
+          "structured_price_brl": 6500,
+          "title_specs": {
+            "ram_gb": null,
+            "storage_gb": null,
+            "gpu": "RTX 4060"
+          },
+          "description_specs": {
+            "ram_gb": null,
+            "storage_gb": null,
+            "gpu": "RTX 4060"
+          },
+          "cpu_confirmed": true,
+          "description_checked": true,
+          "detail_diagnostic": {
+            "state": "ready",
+            "http_status": 200,
+            "document_state": "interactive",
+            "description_found": true,
+            "price_found": true,
+            "structured_product_found": true,
+            "description_source": "structured",
+            "same_ad": true,
+            "body_length": 2070,
+            "wait_ms": 1035,
+            "samples": 3
+          }
+        },
+        "description_evidence": "Notebook Gamer NAVE Estelar, em perfeitas condições, pouquíssimo tempo de uso, não possui um arranhão sequer. Processador i7-14700HX, placa de vídeo RTX 4060 e 16gb de RAM DDR5, este notebook oferece desempenho excepcional para os jogos mais exigentes. Tela de 16 polegadas com taxa de atualização de 240 hz, ótimo para jogos competitivos, contendo muita fluidez e brilho ótimos. Contém caixa e todo o conteúdo de um notebook novo",
+        "detail_title": "Notebook Gamer NAVE Estelar i7-14700HX RTX 4060 TELA 16\" 240hz - Semi Novo",
+        "configuration_warnings": [
+          "Armazenamento não informado"
+        ],
+        "listing_observed_at": "2026-12-14T19:00:18.817Z"
+      }
+    },
+    {
+      "key": "1557801769",
+      "title": "Notebook Gamer Avell Storm 350",
+      "price_brl": 5899,
+      "card_fingerprint": "[\"Notebook Gamer Avell Storm 350\",5899,[],null,null]",
+      "checked_at": "2026-12-14T19:02:25.448Z",
+      "item": {
+        "id": "1557801769",
+        "url": "https://pi.olx.com.br/regiao-de-teresina-e-parnaiba/informatica/notebooks/notebook-gamer-avell-storm-350-1557801769",
+        "title": "Notebook Gamer Avell Storm 350",
+        "cpu_term": "family:avell-storm",
+        "search_terms": [
+          "family:avell-storm"
+        ],
+        "description_discovery": true,
+        "price_brl": 5899,
+        "price_tracking": false,
+        "ram_gb": 32,
+        "storage_gb": 1024,
+        "gpu": "RTX 3050",
+        "location": null,
+        "condition": "Usado - Excelente",
+        "status": "active",
+        "first_seen": null,
+        "last_seen": null,
+        "notes": null,
+        "desc_checked": true,
+        "validation": {
+          "version": 2,
+          "state": "rejected",
+          "checked_at": "2026-12-14T19:02:25.446Z",
+          "reasons": [
+            "CPU fora da busca",
+            "CPU não confirmada no anúncio"
+          ],
+          "listing_price_brl": 5899,
+          "detail_price_brl": 5899,
+          "visible_price_brl": null,
+          "structured_price_brl": 5899,
+          "title_specs": {
+            "ram_gb": null,
+            "storage_gb": null,
+            "gpu": null
+          },
+          "description_specs": {
+            "ram_gb": 32,
+            "storage_gb": 1024,
+            "gpu": "RTX 3050"
+          },
+          "cpu_confirmed": false,
+          "description_checked": true,
+          "detail_diagnostic": {
+            "state": "ready",
+            "http_status": 200,
+            "document_state": "interactive",
+            "description_found": true,
+            "price_found": true,
+            "structured_product_found": true,
+            "description_source": "structured",
+            "same_ad": true,
+            "body_length": 2526,
+            "wait_ms": 542,
+            "samples": 2
+          }
+        },
+        "description_evidence": "Notebook Gamer e também para edições/trabalhos/estudos.Um ano de uso e muito conservado.Notebook Avell Storm 350! Equipado com processador Intel Core i7 e placa gráfica NVIDIA GeForce RTX 3050 6GB, ele oferece desempenho excepcional para jogos e tarefas exigentes. Seu teclado retroiluminado com iluminação RGB.- Processador (CPU): Intel Core i7-13620H (13ª geração, até 4,9 GHz Turbo Boost, 24 MB de cache).- Placa de vídeo dedicada (GPU): NVIDIA GeForce RTX 3050 com 6 GB GDDR6 (com suporte a Ray Tracing e DLSS).- Memória RAM: 32 GB.- Armazenamento: 1 TB.- Tela: 15,6 polegadas Full HD (1920 x 1080), painel WVA/IPS antirreflexo (Matte), taxa de atualização de 144 Hz.- Teclado e áudio: Teclado padrão ABNT2 com teclado numérico e retroiluminação RGB; áudio com suporte a software Sound Blaster.- Conectividade sem fio: Wi-Fi (Dual Band) e Bluetooth 5.2.- Portas e conexões USB-A (3.2 e 2.0), USB-C, saída HDMI, rede RJ45 (Ethernet), leitor de cartão SD e conectores de áudio (fone/microfone).- Sistema operacional: Windows 11 já formatado conforme imagem.- Vai com acessório de mini DisplayPort para HDMI.",
+        "detail_title": "Notebook Gamer Avell Storm 350",
+        "configuration_warnings": []
+      }
+    },
+    {
+      "key": "1556191480",
+      "title": "Notebook Avell Storm 350",
+      "price_brl": 6000,
+      "card_fingerprint": "[\"Notebook Avell Storm 350\",6000,[],null,null]",
+      "checked_at": "2026-12-14T19:02:37.046Z",
+      "item": {
+        "id": "1556191480",
+        "url": "https://sp.olx.com.br/grande-campinas/informatica/notebooks/notebook-avell-storm-350-1556191480",
+        "title": "Notebook Avell Storm 350",
+        "cpu_term": "family:avell-storm",
+        "search_terms": [
+          "family:avell-storm"
+        ],
+        "description_discovery": true,
+        "price_brl": 6000,
+        "price_tracking": false,
+        "ram_gb": null,
+        "storage_gb": null,
+        "gpu": "RTX 3050",
+        "location": null,
+        "condition": "Usado - Excelente",
+        "status": "active",
+        "first_seen": null,
+        "last_seen": null,
+        "notes": null,
+        "desc_checked": true,
+        "validation": {
+          "version": 2,
+          "state": "rejected",
+          "checked_at": "2026-12-14T19:02:37.044Z",
+          "reasons": [
+            "CPU fora da busca",
+            "Especificação não confirmada: RAM",
+            "CPU não confirmada no anúncio"
+          ],
+          "listing_price_brl": 6000,
+          "detail_price_brl": 6000,
+          "visible_price_brl": null,
+          "structured_price_brl": 6000,
+          "title_specs": {
+            "ram_gb": null,
+            "storage_gb": null,
+            "gpu": null
+          },
+          "description_specs": {
+            "ram_gb": null,
+            "storage_gb": null,
+            "gpu": "RTX 3050"
+          },
+          "cpu_confirmed": false,
+          "description_checked": true,
+          "detail_diagnostic": {
+            "state": "ready",
+            "http_status": 200,
+            "document_state": "interactive",
+            "description_found": true,
+            "price_found": true,
+            "structured_product_found": true,
+            "description_source": "structured",
+            "same_ad": true,
+            "body_length": 2391,
+            "wait_ms": 529,
+            "samples": 2
+          }
+        },
+        "description_evidence": "?Aceito PS5 na troca?Notebook Avell Storm 350Vai na caixa original do produto!CONFIGURAÇÕES:CPU CHIPSET: IntegradoIntel®? Core i7-13620H (24MB cache, 2.4GHz-4.9GHz Turbo Boost Max 3.0)TDP Máximo suportado: 45WPLACA DE VIDEO INTEGRADA:Intel®? UHD Graphics dor 13th Gen Intel®? ProcessorFrequência dinâmica máxima da placa gráfica: 1.50 GHz | Compatível com Direct X121| Suporte para OpenGL: 4.6 Mecanismos de Codec Multiformatos: 1 Intel Quick Sync Video | Tecnologia de Alta Definição Intel Clear Video | Suporte a OpenCL: 3.0PLACA DE VIDEO DEDICADA:NVIDIA GeForce®? RTX 3050 196 bits-6GB GDDRS)(TGP maximo suportado: 95W) NVIDIA DLSS, Reflex, GPU BOOST e G SYNC | Microsoft DirectX 12 Ultimate Vulkan RT API, OpenGL 4.6 PC Express de la Geração Resizanle BAR VR Ready2 SODIMM Slots:Suporte Dual Channel para memaria DDRS de até 5200Mhz Suporte para até 64GB com 2x 32GB SO-DIMMARMAZENAMENTO:1 Slot NVMe PCIE X4(Gen4) 1 Siot NVMe PCIE X4 (Gen4)SUPORTA RAID 0/1",
+        "detail_title": "Notebook Avell Storm 350",
+        "configuration_warnings": [
+          "Armazenamento não informado"
+        ]
+      }
+    },
+    {
+      "key": "1482428374",
+      "title": "Notebook Avell 450 storm",
+      "price_brl": 6199,
+      "card_fingerprint": "[\"Notebook Avell 450 storm\",6199,[],null,null]",
+      "checked_at": "2026-12-14T19:02:49.189Z",
+      "item": {
+        "id": "1482428374",
+        "url": "https://ba.olx.com.br/regiao-de-feira-de-santana-e-alagoinhas/informatica/notebooks/notebook-avell-450-storm-1482428374",
+        "title": "Notebook Avell 450 storm",
+        "cpu_term": "family:avell-storm",
+        "search_terms": [
+          "family:avell-storm"
+        ],
+        "description_discovery": true,
+        "price_brl": 6199,
+        "price_tracking": false,
+        "ram_gb": null,
+        "storage_gb": null,
+        "gpu": null,
+        "location": null,
+        "condition": "Usado - Excelente",
+        "status": "active",
+        "first_seen": null,
+        "last_seen": null,
+        "notes": null,
+        "desc_checked": true,
+        "validation": {
+          "version": 2,
+          "state": "pending",
+          "checked_at": "2026-12-14T19:02:49.187Z",
+          "reasons": [
+            "Especificação não confirmada: RAM",
+            "Especificação não confirmada: GPU",
+            "CPU não confirmada no anúncio"
+          ],
+          "listing_price_brl": 6199,
+          "detail_price_brl": 6199,
+          "visible_price_brl": null,
+          "structured_price_brl": 6199,
+          "title_specs": {
+            "ram_gb": null,
+            "storage_gb": null,
+            "gpu": null
+          },
+          "description_specs": {
+            "ram_gb": null,
+            "storage_gb": null,
+            "gpu": null
+          },
+          "cpu_confirmed": false,
+          "description_checked": true,
+          "detail_diagnostic": {
+            "state": "ready",
+            "http_status": 200,
+            "document_state": "interactive",
+            "description_found": true,
+            "price_found": true,
+            "structured_product_found": true,
+            "description_source": "structured",
+            "same_ad": true,
+            "body_length": 1644,
+            "wait_ms": 526,
+            "samples": 2
+          }
+        },
+        "description_evidence": "Desfrute de desempenho excepcional com o Notebook Avell 450 Storm! Equipado com processador Intel Core i7 de 13ª geração, este notebook oferece velocidade e eficiência para suas tarefas diárias e jogos. Experimente uma nova dimensão em tecnologia!PRODUTO EXTREMAMENTE CONSERVADO.MOTIVO DA VENDA, USO MUITO POUCO E MUITO POUCO PARA JOGOS.",
+        "detail_title": "Notebook Avell 450 storm",
+        "configuration_warnings": [
+          "Armazenamento não informado"
+        ]
+      }
+    },
+    {
+      "key": "1548268436",
+      "title": "Notebook Gamer Avell Storm Two",
+      "price_brl": 7199,
+      "card_fingerprint": "[\"Notebook Gamer Avell Storm Two\",7199,[],null,null]",
+      "checked_at": "2026-12-14T19:03:01.433Z",
+      "item": {
+        "id": "1548268436",
+        "url": "https://mg.olx.com.br/belo-horizonte-e-regiao/informatica/notebooks/notebook-gamer-avell-storm-two-1548268436",
+        "title": "Notebook Gamer Avell Storm Two",
+        "cpu_term": "family:avell-storm",
+        "search_terms": [
+          "family:avell-storm"
+        ],
+        "description_discovery": true,
+        "price_brl": 7199,
+        "price_tracking": false,
+        "ram_gb": null,
+        "storage_gb": null,
+        "gpu": "RTX 3070 TI",
+        "location": null,
+        "condition": "Usado - Excelente",
+        "status": "active",
+        "first_seen": null,
+        "last_seen": null,
+        "notes": null,
+        "desc_checked": true,
+        "validation": {
+          "version": 2,
+          "state": "rejected",
+          "checked_at": "2026-12-14T19:03:01.432Z",
+          "reasons": [
+            "CPU fora da busca",
+            "Especificação não confirmada: RAM",
+            "CPU não confirmada no anúncio"
+          ],
+          "listing_price_brl": 7199,
+          "detail_price_brl": 7199,
+          "visible_price_brl": null,
+          "structured_price_brl": 7199,
+          "title_specs": {
+            "ram_gb": null,
+            "storage_gb": null,
+            "gpu": null
+          },
+          "description_specs": {
+            "ram_gb": null,
+            "storage_gb": null,
+            "gpu": "RTX 3070 TI"
+          },
+          "cpu_confirmed": false,
+          "description_checked": true,
+          "detail_diagnostic": {
+            "state": "ready",
+            "http_status": 200,
+            "document_state": "interactive",
+            "description_found": true,
+            "price_found": true,
+            "structured_product_found": true,
+            "description_source": "structured",
+            "same_ad": true,
+            "body_length": 1660,
+            "wait_ms": 531,
+            "samples": 2
+          }
+        },
+        "description_evidence": "Notebook Gamer Avell Storm TwoIntel Core i7 12700H 2.3GHz16gb memória RAMSSD 1tbVídeo NVidia RTX 3070ti 8gbMonitor 15.6 FHD IPSTeclado retroiluminadoFonte/carregador originalCom caixaCom nota fiscal",
+        "detail_title": "Notebook Gamer Avell Storm Two",
+        "configuration_warnings": [
+          "Armazenamento não informado"
+        ]
+      }
     }
   ],
   "metrics": {
     "extra_details": 4,
     "total_details": 5,
-    "detail_ms": 4702,
+    "detail_ms": 5221,
     "recovered_validated": 0,
     "cache_hits": 3,
     "by_term": {
@@ -2344,10 +2455,10 @@
         "reads": 4,
         "validated_offers": 0,
         "read_keys": [
-          "1560298381",
-          "1560602246",
-          "1548592870",
-          "1545937266"
+          "1557801769",
+          "1556191480",
+          "1482428374",
+          "1548268436"
         ]
       }
     },
