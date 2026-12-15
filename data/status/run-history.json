@@ -1,32 +1,17 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T19:02:17.234Z",
+  "updated_at": "2026-12-15T19:02:39.828Z",
   "runs": [
     {
-      "run_id": "0352f906-af07-485c-a2a6-cf846755512a",
-      "completed_at": "2026-12-15T19:02:17.233Z",
+      "run_id": "b54d0dc0-7f54-49be-b95e-6f70b1eed6a0",
+      "completed_at": "2026-12-15T19:02:39.826Z",
       "outcome": "partial",
       "partial": true,
-      "duration_ms": 10175,
-      "item_count": 1,
-      "quarantined_item_count": 0,
-      "metadata": {
-        "source": "ci",
-        "monitor_errors": 0,
-        "monitor_failures": [],
-        "pending_notifications": 0
-      }
-    },
-    {
-      "run_id": "4d9ce54a-cb11-4f97-8a51-ed29749bb36b",
-      "completed_at": "2026-12-15T11:01:29.962Z",
-      "outcome": "partial",
-      "partial": true,
-      "duration_ms": 6552,
+      "duration_ms": 150698,
       "item_count": 0,
       "quarantined_item_count": 0,
       "metadata": {
-        "source": "ci",
+        "source": "local",
         "monitor_errors": 0,
         "monitor_failures": [],
         "pending_notifications": 0
@@ -1831,6 +1816,21 @@
         "monitor_failures": [
           "Monitores OLED: Saiu com código 4: Aviso: termo \"aw2725d\" em https://www.olx.com.br/brasil/informatica/monitores falhou — Cloudflare recusou o acesso à OLX; não há verificação interativa (Ray ID: a4e011969d14dfda).\nOLX bloqueada; demais consultas da fonte interrompidas e anúncios anteriores preservados.\nColeta OLED parcial: 10 consulta(s) incompleta(s), 0 adiada(s).\nOLX:aw2725d: Cloudflare recusou o acesso à OLX; não há verificação interativa (Ray ID: a4e011969d14dfda).\nOLX:aw2726dm: Consulta não executada após interrupção\nOLX:aw2725df: Consulta não executada após interrupção"
         ],
+        "pending_notifications": 0
+      }
+    },
+    {
+      "run_id": "a6125742-6eee-4ccf-814c-d0de2d6936d6",
+      "completed_at": "2026-10-20T19:02:21.345Z",
+      "outcome": "partial",
+      "partial": true,
+      "duration_ms": 132385,
+      "item_count": 0,
+      "quarantined_item_count": 0,
+      "metadata": {
+        "source": "local",
+        "monitor_errors": 0,
+        "monitor_failures": [],
         "pending_notifications": 0
       }
     }
