@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "selection_policy_version": 3,
-  "round": "2026-12-14T19:00:15.863Z",
+  "round": "2026-12-15T10:00:19.966Z",
   "queue": [
     {
       "key": "1560740382",
@@ -547,38 +547,6 @@
       "retry_kind": "missing_configuration"
     },
     {
-      "key": "1482428374",
-      "card": {
-        "title": "Notebook Avell 450 storm",
-        "url": "https://ba.olx.com.br/regiao-de-feira-de-santana-e-alagoinhas/informatica/notebooks/notebook-avell-450-storm-1482428374",
-        "price_brl": 6199,
-        "location": "Valença",
-        "text": "",
-        "ram_gb": null,
-        "storage_gb": null,
-        "cpu_term": "family:avell-storm",
-        "description_discovery": true
-      },
-      "terms": [
-        "family:avell-storm"
-      ],
-      "first_observed_at": "2026-12-14T10:02:22.793Z",
-      "last_observed_at": "2026-12-14T10:03:11.108Z",
-      "last_detail_attempt_at": "2026-12-14T19:02:49.189Z",
-      "detail_attempts": 1,
-      "last_reasons": [
-        "Especificação não confirmada: RAM",
-        "Especificação não confirmada: GPU",
-        "CPU não confirmada no anúncio"
-      ],
-      "last_evidence": {
-        "cpu_confirmed": false,
-        "ram_gb": null,
-        "gpu": null
-      },
-      "retry_kind": "missing_configuration"
-    },
-    {
       "key": "1559967491",
       "card": {
         "title": "Notebook Rog Strix G16",
@@ -781,6 +749,38 @@
         "cpu_confirmed": false,
         "ram_gb": null,
         "gpu": "RTX 4070"
+      },
+      "retry_kind": "missing_configuration"
+    },
+    {
+      "key": "1482428374",
+      "card": {
+        "title": "Notebook Avell 450 storm",
+        "url": "https://ba.olx.com.br/regiao-de-feira-de-santana-e-alagoinhas/informatica/notebooks/notebook-avell-450-storm-1482428374",
+        "price_brl": 6199,
+        "location": "Valença",
+        "text": "",
+        "ram_gb": null,
+        "storage_gb": null,
+        "cpu_term": "family:avell-storm",
+        "description_discovery": true
+      },
+      "terms": [
+        "family:avell-storm"
+      ],
+      "first_observed_at": "2026-12-14T10:02:22.793Z",
+      "last_observed_at": "2026-12-14T10:03:11.108Z",
+      "last_detail_attempt_at": "2026-12-14T19:02:49.189Z",
+      "detail_attempts": 1,
+      "last_reasons": [
+        "Especificação não confirmada: RAM",
+        "Especificação não confirmada: GPU",
+        "CPU não confirmada no anúncio"
+      ],
+      "last_evidence": {
+        "cpu_confirmed": false,
+        "ram_gb": null,
+        "gpu": null
       },
       "retry_kind": "missing_configuration"
     },
@@ -1067,152 +1067,6 @@
     }
   ],
   "cache": [
-    {
-      "key": "1559097773",
-      "title": "Notebook - Asus Rog Strix i9 14° Geração- 32 GB RAM - 1TB NVME SSD - RTX 4060 (8GB )",
-      "price_brl": 7999,
-      "card_fingerprint": "[\"Notebook - Asus Rog Strix i9 14° Geração- 32 GB RAM - 1TB NVME SSD - RTX 4060 (8GB )\",7999,[],32,\"RTX 4060\"]",
-      "checked_at": "2026-12-11T19:00:56.514Z",
-      "item": {
-        "id": "1559097773",
-        "url": "https://df.olx.com.br/distrito-federal-e-regiao/informatica/notebooks/notebook-asus-rog-strix-i9-14-geracao-32-gb-ram-1tb-nvme-ssd-rtx-4060-8gb-1559097773",
-        "title": "Notebook - Asus Rog Strix i9 14° Geração- 32 GB RAM - 1TB NVME SSD - RTX 4060 (8GB )",
-        "cpu_term": "14900hx",
-        "search_terms": [
-          "14900hx"
-        ],
-        "description_discovery": true,
-        "price_brl": 7999,
-        "price_tracking": false,
-        "ram_gb": 32,
-        "storage_gb": 1024,
-        "gpu": "RTX 4060",
-        "location": null,
-        "condition": null,
-        "status": "active",
-        "first_seen": null,
-        "last_seen": null,
-        "notes": null,
-        "desc_checked": false,
-        "validation": {
-          "version": 2,
-          "state": "pending",
-          "checked_at": "2026-12-11T19:00:56.510Z",
-          "reasons": [
-            "Anúncio indisponível na página de detalhe",
-            "Descrição do anúncio não localizada",
-            "Preço integral do anúncio não localizado",
-            "CPU não confirmada no anúncio"
-          ],
-          "listing_price_brl": 7999,
-          "detail_price_brl": null,
-          "visible_price_brl": null,
-          "structured_price_brl": null,
-          "title_specs": {
-            "ram_gb": 32,
-            "storage_gb": 1024,
-            "gpu": "RTX 4060"
-          },
-          "description_specs": {
-            "ram_gb": null,
-            "storage_gb": null,
-            "gpu": null
-          },
-          "cpu_confirmed": false,
-          "description_checked": false,
-          "detail_diagnostic": {
-            "state": "unavailable",
-            "http_status": 410,
-            "document_state": "loading",
-            "description_found": false,
-            "price_found": false,
-            "structured_product_found": false,
-            "description_source": null,
-            "same_ad": true,
-            "body_length": 0,
-            "wait_ms": 20,
-            "samples": 1
-          }
-        },
-        "description_evidence": "",
-        "detail_title": "",
-        "configuration_warnings": []
-      },
-      "unavailable_round": "2026-12-11T19:00:15.921Z"
-    },
-    {
-      "key": "1558678120",
-      "title": "Notebook - Asus Rog Strix i9 14° Geração- 32 GB RAM - 1TB NVME SSD - RTX 4060 (8GB )",
-      "price_brl": 7999,
-      "card_fingerprint": "[\"Notebook - Asus Rog Strix i9 14° Geração- 32 GB RAM - 1TB NVME SSD - RTX 4060 (8GB )\",7999,[],32,\"RTX 4060\"]",
-      "checked_at": "2026-12-11T19:01:08.153Z",
-      "item": {
-        "id": "1558678120",
-        "url": "https://df.olx.com.br/distrito-federal-e-regiao/informatica/notebooks/notebook-asus-rog-strix-i9-14-geracao-32-gb-ram-1tb-nvme-ssd-rtx-4060-8gb-1558678120",
-        "title": "Notebook - Asus Rog Strix i9 14° Geração- 32 GB RAM - 1TB NVME SSD - RTX 4060 (8GB )",
-        "cpu_term": "14900hx",
-        "search_terms": [
-          "14900hx"
-        ],
-        "description_discovery": true,
-        "price_brl": 7999,
-        "price_tracking": false,
-        "ram_gb": 32,
-        "storage_gb": 1024,
-        "gpu": "RTX 4060",
-        "location": null,
-        "condition": null,
-        "status": "active",
-        "first_seen": null,
-        "last_seen": null,
-        "notes": null,
-        "desc_checked": false,
-        "validation": {
-          "version": 2,
-          "state": "pending",
-          "checked_at": "2026-12-11T19:01:08.151Z",
-          "reasons": [
-            "Anúncio indisponível na página de detalhe",
-            "Descrição do anúncio não localizada",
-            "Preço integral do anúncio não localizado",
-            "CPU não confirmada no anúncio"
-          ],
-          "listing_price_brl": 7999,
-          "detail_price_brl": null,
-          "visible_price_brl": null,
-          "structured_price_brl": null,
-          "title_specs": {
-            "ram_gb": 32,
-            "storage_gb": 1024,
-            "gpu": "RTX 4060"
-          },
-          "description_specs": {
-            "ram_gb": null,
-            "storage_gb": null,
-            "gpu": null
-          },
-          "cpu_confirmed": false,
-          "description_checked": false,
-          "detail_diagnostic": {
-            "state": "unavailable",
-            "http_status": 410,
-            "document_state": "loading",
-            "description_found": false,
-            "price_found": false,
-            "structured_product_found": false,
-            "description_source": null,
-            "same_ad": true,
-            "body_length": 0,
-            "wait_ms": 18,
-            "samples": 1
-          }
-        },
-        "description_evidence": "",
-        "detail_title": "",
-        "configuration_warnings": []
-      },
-      "unavailable_round": "2026-12-11T19:00:15.921Z"
-    },
     {
       "key": "1554335445",
       "title": "Notebook - Asus Rog Strix i9 14° Geração- 32 GB RAM - 1TB NVME SSD - RTX 4060 (8GB )",
@@ -2435,33 +2289,11 @@
     }
   ],
   "metrics": {
-    "extra_details": 4,
-    "total_details": 5,
-    "detail_ms": 5221,
+    "extra_details": 0,
+    "total_details": 0,
+    "detail_ms": 0,
     "recovered_validated": 0,
     "cache_hits": 3,
-    "by_term": {
-      "family:avell-storm": 4
-    },
-    "detail_yield": {
-      "14700hx": {
-        "reads": 1,
-        "validated_offers": 0,
-        "read_keys": [
-          "1560740382"
-        ]
-      },
-      "family:avell-storm": {
-        "reads": 4,
-        "validated_offers": 0,
-        "read_keys": [
-          "1557801769",
-          "1556191480",
-          "1482428374",
-          "1548268436"
-        ]
-      }
-    },
-    "new_details": 5
+    "by_term": {}
   }
 }
