@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T19:00:09.128Z",
+  "generated_at": "2026-12-16T10:00:11.672Z",
   "source": "local",
   "delivery": {
     "email": "skipped",
@@ -44,11 +44,13 @@
       {
         "source": "olx",
         "status": "partial",
-        "completed_terms": 7,
-        "incomplete_terms": 0,
+        "completed_terms": 4,
+        "incomplete_terms": 1,
         "deferred_terms": 0,
-        "pending_candidates": 37,
-        "reasons": []
+        "pending_candidates": 39,
+        "reasons": [
+          "Listagem incompleta: limite de 90 cards ou próxima página pendente; 2 ficha(s) aguardando leitura dentro dos limites da rodada; 6 candidato(s) fora da fila pelo limite da família"
+        ]
       },
       {
         "source": "lifefactory",
@@ -106,7 +108,7 @@
       {
         "source": "oled-monitores",
         "status": "deferred",
-        "completed_terms": 1,
+        "completed_terms": 4,
         "incomplete_terms": 0,
         "deferred_terms": 10,
         "pending_candidates": 1,
@@ -119,7 +121,9 @@
       {
         "source": "olx",
         "status": "partial",
-        "reasons": []
+        "reasons": [
+          "Listagem incompleta: limite de 90 cards ou próxima página pendente; 2 ficha(s) aguardando leitura dentro dos limites da rodada; 6 candidato(s) fora da fila pelo limite da família"
+        ]
       },
       {
         "source": "lifefactory",
@@ -406,13 +410,16 @@
     "43cf012f-6836-4525-a42d-1e31e5884653",
     "2e873c4a-b288-4e81-9357-f43600e6e176",
     "7665aabc-edba-4dd2-b609-d27e17b49fc3",
-    "90c85166-f0c0-4417-b0bb-f0e04c874c42"
+    "90c85166-f0c0-4417-b0bb-f0e04c874c42",
+    "dd09f051-f88e-4d81-adc0-6abc2ab66159",
+    "a9ee8429-4c9f-4d83-b23f-11f5488d07e7",
+    "56bce185-d0a4-4134-9e75-6528e310f0d4"
   ],
   "round_summary": {
     "schema_version": 1,
-    "run_id": "b54d0dc0-7f54-49be-b95e-6f70b1eed6a0",
-    "started_at": "2026-12-15T19:00:09.128Z",
-    "completed_at": "2026-12-15T19:02:38.878Z",
+    "run_id": "66adba14-eed5-4290-aff4-da83bdd35c02",
+    "started_at": "2026-12-16T10:00:11.672Z",
+    "completed_at": "2026-12-16T10:02:44.974Z",
     "execution": "success",
     "delivery": {
       "email": "skipped",
@@ -424,17 +431,19 @@
         "label": "OLX Notebooks",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-15T19:01:50.420Z",
+          "collected_at": "2026-12-16T10:01:53.721Z",
           "execution": "success",
-          "issues": [],
+          "issues": [
+            "Listagem incompleta: limite de 90 cards ou próxima página pendente; 2 ficha(s) aguardando leitura dentro dos limites da rodada; 6 candidato(s) fora da fila pelo limite da família"
+          ],
           "coverage": {
             "status": "partial",
-            "scheduled": 7,
-            "completed": 7,
-            "incomplete": 0,
+            "scheduled": 5,
+            "completed": 4,
+            "incomplete": 1,
             "deferred": 0,
-            "pending_descriptions": 36,
-            "pending_candidates": 37,
+            "pending_descriptions": 37,
+            "pending_candidates": 39,
             "pending_details": 0,
             "heuristic_stops": [],
             "heuristic_reasons": {},
@@ -444,38 +453,37 @@
                 "min_price_brl": 2000,
                 "max_price_brl": 8000,
                 "scheduled_terms": [
+                  "family:helios-neo-16",
                   "14700hx",
                   "13980hx",
                   "14900hx",
-                  "13900hx",
-                  "290hx",
-                  "9955hx",
-                  "aimax395"
+                  "13900hx"
                 ],
                 "completed_terms": [
                   "14700hx",
                   "13980hx",
                   "14900hx",
-                  "13900hx",
-                  "290hx",
-                  "9955hx",
-                  "aimax395"
+                  "13900hx"
                 ],
-                "incomplete_terms": [],
-                "pending_details": 0,
-                "queued_candidates": 36,
-                "pending_candidates": 37,
-                "scheduled": 7,
-                "completed": 7,
-                "incomplete": 0,
+                "incomplete_terms": [
+                  "family:helios-neo-16"
+                ],
+                "pending_details": 2,
+                "excluded_from_detail_queue": 6,
+                "queued_candidates": 37,
+                "pending_candidates": 39,
+                "scheduled": 5,
+                "completed": 4,
+                "incomplete": 1,
                 "status": "partial",
-                "waiting_for_configuration": 33,
+                "waiting_for_configuration": 34,
                 "ready_for_detail": 3
               },
               "tracking": {
                 "min_price_brl": 8000,
                 "max_price_brl": 10000,
                 "scheduled_terms": [
+                  "family:helios-neo-16",
                   "14700hx",
                   "13980hx",
                   "14900hx",
@@ -487,25 +495,38 @@
                   "14900hx",
                   "13900hx"
                 ],
-                "incomplete_terms": [],
+                "incomplete_terms": [
+                  "family:helios-neo-16"
+                ],
                 "pending_details": 0,
                 "min_price_exclusive": true,
                 "queued_candidates": 0,
                 "pending_candidates": 0,
-                "scheduled": 4,
+                "scheduled": 5,
                 "completed": 4,
-                "incomplete": 0,
-                "status": "complete",
+                "incomplete": 1,
+                "status": "partial",
                 "listing_items": 13
               }
             }
           },
           "findings": {
-            "new_items": [],
+            "new_items": [
+              {
+                "id": "1561299269",
+                "title": "Acer Nitro V16 AN16-73 Rtx 4060 - i7-14700HX - 32GB DDR5",
+                "url": "https://sp.olx.com.br/baixada-santista-e-litoral-sul/informatica/notebooks/acer-nitro-v16-an16-73-rtx-4060-i7-14700hx-32gb-ddr5-1561299269",
+                "price_brl": 6800,
+                "price_labels": [
+                  "Atende aos filtros",
+                  "Comparáveis insuficientes"
+                ]
+              }
+            ],
             "price_changes": [],
-            "active_count": 0,
-            "pending_count": 37,
-            "new_count": 0,
+            "active_count": 1,
+            "pending_count": 39,
+            "new_count": 1,
             "price_count": 0
           }
         }
@@ -515,7 +536,7 @@
         "label": "Lifefactory",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-15T19:01:53.675Z",
+          "collected_at": "2026-12-16T10:01:57.631Z",
           "execution": "success",
           "issues": [
             "Consultas adiadas pela programação; as consultas executadas foram concluídas."
@@ -547,7 +568,7 @@
         "label": "Tela Book3",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-15T19:01:56.747Z",
+          "collected_at": "2026-12-16T10:01:59.819Z",
           "execution": "success",
           "issues": [
             "Consultas adiadas pela programação; as consultas executadas foram concluídas."
@@ -579,7 +600,7 @@
         "label": "Melanger",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-15T19:02:15.802Z",
+          "collected_at": "2026-12-16T10:02:19.019Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -609,7 +630,7 @@
         "label": "OnePlus Buds Pro 3",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-15T19:02:20.053Z",
+          "collected_at": "2026-12-16T10:02:22.529Z",
           "execution": "success",
           "issues": [
             "Consultas adiadas pela programação; as consultas executadas foram concluídas."
@@ -641,7 +662,7 @@
         "label": "Google Pixel Watch 5",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-15T19:02:22.499Z",
+          "collected_at": "2026-12-16T10:02:24.802Z",
           "execution": "success",
           "issues": [
             "Consultas adiadas pela programação; as consultas executadas foram concluídas."
@@ -673,15 +694,15 @@
         "label": "Monitores OLED",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-15T19:02:25.121Z",
+          "collected_at": "2026-12-16T10:02:28.465Z",
           "execution": "success",
           "issues": [
             "OLX: consultas adiadas. Retomada suspensa após bloqueios repetidos. Aguarda verificação manual."
           ],
           "coverage": {
             "status": "deferred",
-            "scheduled": 1,
-            "completed": 1,
+            "scheduled": 4,
+            "completed": 4,
             "incomplete": 0,
             "deferred": 10,
             "pending_descriptions": 0,
