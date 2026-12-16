@@ -1,7 +1,7 @@
 import { filterNotebookReportRam } from './lib/notebook-policy.mjs';
 import { filterMercadoLivreShoeReport, isApprovedMercadoLivreShoe } from './lib/mercadolivre-shoes.mjs';
 import { staleEnjoeiJobs } from './lib/enjoei-recovery.mjs';
-import { buildCollectionSummary, collectionSummaryLine, collectionOutcome, roundSummaryLine } from './lib/collection-summary.mjs';
+import { buildCollectionSummary, collectionSummaryLine, collectionOutcome, roundSummaryLine, summarizeRound } from './lib/collection-summary.mjs';
 import { buildMonitorHealth, collectionHealthAlerts } from './lib/monitor-health.mjs';
 import { filterOledReport } from './lib/oled-monitor-scope.mjs';
 import { filterBarefootReport } from './lib/shoe-search-rules.mjs';
@@ -20,7 +20,6 @@ import {
   mergeAcks
 } from "./lib/notification-status.mjs";
 import { createMonitorLogger } from "./lib/monitor-logger.mjs";
-import { classifyMonitorError } from "./lib/monitor-errors.mjs";
 import { runMonitorProcess } from "./lib/monitor-process.mjs";
 import { appendMonitorHistory } from "./lib/monitor-history.mjs";
 import {
@@ -440,9 +439,10 @@ export async function main({
 
   const subject     = buildSubject(sources, errors);
   const body        = (priorNote ? `> ${priorNote}\n\n` : "") + roundSummaryLine(roundSummary) + '\n' + roundSummary.sources.map(collectionSummaryLine).join('\n') + '\n\n' + buildBody(sources, errors);
-  const whatsappMsg = (priorNote ? `${priorNote}\n\n` : "") + buildWhatsAppMessage(sources, errors, roundSummary);
+  const whatsappMsg = (priorNote ? `${priorNote}\n\n` : "") + buildWhatsAppMessage(sources, errors, roundSummary, nowFn());
 
-  // WhatsApp sempre (heartbeat de execução).
+  // Alerta do celular em toda rodada: não há opção de silêncio para "nada novo".
+  // O e-mail é que fica quieto quando não há achados nem erros.
   // Email quando há novos itens, alterações de preço ou erros (evita caixa cheia com confirmações vazias).
   // NOTIFY_EMAIL_DISABLED corta o canal inteiro, mesmo com --force-email.
   const emailDisabled = emailNotificationsDisabled();
@@ -816,56 +816,102 @@ function buildBody(sources, errors) {
   return sections.join("\n\n---\n\n");
 }
 
-function buildWhatsAppMessage(sources, errors, roundSummary) {
+const ALERT_DETAILS_URL = 'https://almeida3339.github.io/olx-daily/';
+const ALERT_CHAR_BUDGET = 1500;
+const ALERT_TRUNCATION_NOTE = '… há mais achados no painel.';
+const ALERT_TRUST_WARNING = 'Aviso: coleta incompleta nesta rodada.';
+
+export function buildWhatsAppMessage(sources, errors, roundSummary, now = new Date()) {
   // Fixa o fuso em BRT: o monitor Enjoei roda no GitHub Actions (UTC), entao
   // sem timeZone o horario saia 3h adiantado (ex.: 16:01 BRT aparecia "19:01").
-  const date = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo", day: "2-digit", month: "2-digit" });
-  const time = new Date().toLocaleTimeString("pt-BR", { timeZone: "America/Sao_Paulo", hour: "2-digit", minute: "2-digit" });
-  const lines = [`Monitor ${date} ${time}`];
-  let coverageLines = [];
-  if (roundSummary?.sources.length) {
-    lines.push(roundSummaryLine(roundSummary));
-    const partial = roundSummary.sources.filter(source => source.summary?.coverage?.status !== 'complete' || source.summary?.execution !== 'success');
-    lines.push(`${roundSummary.sources.length} fontes com resultados; ${partial.length} com limitações ou pendências.`);
-    coverageLines = roundSummary.sources.filter(source => source.id === 'olx' || partial.includes(source)).map(collectionSummaryLine);
-  }
-
-  if (errors.length) lines.push(`Erros: ${errors.map((error) => {
-    const label = String(error).split(':')[0].slice(0, 70);
-    const kind = classifyMonitorError(error).kind;
-    const message = { challenge: 'verificação ou bloqueio de acesso', authentication: 'login necessário', rate_limited: 'limite de acessos', transient: 'falha temporária de rede/navegação' }[kind] ?? 'coleta incompleta';
-    return `${label}: ${message}`;
-  }).join('; ')}`);
-
+  const date = now.toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo", day: "2-digit", month: "2-digit" });
+  const time = now.toLocaleTimeString("pt-BR", { timeZone: "America/Sao_Paulo", hour: "2-digit", minute: "2-digit", hourCycle: "h23" });
   const totalNew   = sources.reduce((sum, s) => sum + s.newCount, 0);
   const totalPrice = sources.reduce((sum, s) => sum + s.priceCount, 0);
-
-  if (totalNew === 0 && totalPrice === 0) {
-    lines.push(...coverageLines);
-    lines.push(errors.length
-      ? "Coleta incompleta; nenhum novo item ou alteração de preço confirmado nesta rodada."
-      : "Nenhum novo item ou alteração de preço confirmado na cobertura desta rodada.");
-    lines.push('Detalhes completos: https://almeida3339.github.io/olx-daily/');
-    return capByWholeLines(lines, 1500);
+  const warning = collectionTrustWarning(errors, roundSummary);
+  const lines = [totalNew === 0 && totalPrice === 0
+    ? `📦 OLX ${date} ${time} — nada novo.`
+    : `📦 OLX ${date} ${time}`];
+  if (warning) lines.push(warning);
+  if (totalNew > 0 || totalPrice > 0) {
+    let first = true;
+    for (const source of sources) {
+      const itemLines = sourceFindingLines(source);
+      if (!itemLines.length) continue;
+      if (!first) lines.push('');
+      first = false;
+      lines.push(source.label, ...itemLines);
+    }
   }
+  lines.push(`Detalhes completos: ${ALERT_DETAILS_URL}`);
+  return capByWholeLines(lines, ALERT_CHAR_BUDGET);
+}
 
-  for (const s of sources) {
-    if (s.newCount === 0 && s.priceCount === 0) continue;
-    const tags = [];
-    if (s.newCount > 0)   tags.push(`${s.newCount} novo(s)`);
-    if (s.priceCount > 0) tags.push(`${s.priceCount} preço(s)`);
-    lines.push(`\n${s.label}: ${tags.join(", ")}`);
-    const itemLines = items => items.slice(0, 2).map(item =>
-      [item.title, `R$ ${Number(item.price_brl).toLocaleString('pt-BR')}`, ...(item.price_labels ?? []), item.url].join(' · '));
-    if (s.newCount > 0) lines.push(...(s.summary?.findings?.new_items ? itemLines(s.summary.findings.new_items) : extractNewItems(s.report, s.newSec).slice(0, 2)));
-    if (s.priceCount > 0) lines.push(...(s.summary?.findings?.price_changes ? itemLines(s.summary.findings.price_changes) : extractNewItems(s.report, s.priceSec).slice(0, 2)));
-  }
+// Uma linha só, e apenas quando "nada novo" (ou a lista de achados) não é confiável.
+// Consultas adiadas de propósito, candidatos e fichas pendentes ficam no painel.
+function collectionTrustWarning(errors, roundSummary) {
+  const summaries = roundSummary?.sources ?? [];
+  const failed = (errors?.length ?? 0) > 0
+    || (roundSummary?.execution && roundSummary.execution !== 'success')
+    || summaries.some(source => ['failed', 'blocked'].includes(source.summary?.execution));
+  const facts = summaries.some(source => source.summary) ? summarizeRound(roundSummary) : null;
+  const mostlyIncomplete = Boolean(facts) && (
+    (facts.scheduled > 0 && facts.completed * 2 < facts.scheduled)
+    || (facts.completed === 0 && (facts.deferred > 0 || facts.incomplete > 0))
+  );
+  return failed || mostlyIncomplete ? ALERT_TRUST_WARNING : null;
+}
 
-  lines.push(...coverageLines);
-  lines.push(emailNotificationsDisabled()
-    ? "\nDetalhes completos: https://almeida3339.github.io/olx-daily/"
-    : "\nDetalhes completos por email.");
-  return capByWholeLines(lines, 1500);
+function sourceFindingLines(source) {
+  if ((source.newCount ?? 0) === 0 && (source.priceCount ?? 0) === 0) return [];
+  const findings = source.summary?.findings;
+  const structuredNew = Array.isArray(findings?.new_items) ? findings.new_items : [];
+  const structuredPrice = Array.isArray(findings?.price_changes) ? findings.price_changes : [];
+  const structured = findings && !findings.legacy_report && structuredNew.length + structuredPrice.length > 0;
+  const lines = structured
+    ? [...structuredNew.map(item => formatStructuredFinding(item, false)), ...structuredPrice.map(item => formatStructuredFinding(item, true))]
+    : [
+      ...((source.newCount ?? 0) > 0 ? extractReportLines(source.report, source.newSec).map(reportFindingLine) : []),
+      ...((source.priceCount ?? 0) > 0 ? extractReportLines(source.report, source.priceSec).map(reportFindingLine) : []),
+    ];
+  if (lines.length) return lines;
+  return ['Achados nesta fonte; abra o painel para a lista.'];
+}
+
+function formatStructuredFinding(item, priceChange) {
+  const current = formatBrl(item.price_brl);
+  const previous = formatBrl(item.previous_price_brl);
+  const price = priceChange && previous && current ? `${previous} → ${current}` : (current ?? 'preço n/d');
+  return formatFindingLine(item.title, price, item.url ?? '');
+}
+
+function reportFindingLine(raw) {
+  const line = String(raw).replace(/^- /, '').trim();
+  const url = line.match(/https?:\/\/\S+/)?.[0] ?? '';
+  const withoutUrl = (url ? line.slice(0, line.indexOf(url)) : line).trim();
+  const priceMatch = withoutUrl.match(/R\$\s*[\d.]+(?:,\d{2})?(?:\s*→\s*R\$\s*[\d.]+(?:,\d{2})?)?/);
+  const price = priceMatch?.[0]?.replace(/\s+/g, ' ') ?? 'preço n/d';
+  const remainder = priceMatch
+    ? `${withoutUrl.slice(0, priceMatch.index)} ${withoutUrl.slice(priceMatch.index + priceMatch[0].length)}`
+    : withoutUrl;
+  const title = remainder.replace(/^[—–\-:|\s]+/, '').trim().split(/\s+—\s+/)[0].trim();
+  return formatFindingLine(title, price, url);
+}
+
+function formatFindingLine(title, price, url) {
+  const head = `${clipTitle(title)} — ${price}`;
+  return url ? `${head} — ${url}` : head;
+}
+
+function clipTitle(title) {
+  const clean = String(title ?? '').replace(/\s+/g, ' ').trim() || 'Anúncio';
+  return clean.length > 90 ? `${clean.slice(0, 89)}…` : clean;
+}
+
+function formatBrl(value) {
+  const number = Number(value);
+  if (!Number.isFinite(number)) return null;
+  return `R$ ${number.toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
 }
 
 function mercadoLivreReportErrors(label, report) {
@@ -889,40 +935,40 @@ function mercadoLivreReportErrors(label, report) {
 // Limita o tamanho da mensagem sem cortar uma linha (e sua URL) no meio: vai
 // somando linhas inteiras até o orçamento e descarta o excedente como um todo.
 function capByWholeLines(lines, max) {
-  const out = [];
-  let used = 0;
   const footer = /Detalhes completos/.test(lines.at(-1) ?? '') ? lines.at(-1) : null;
+  const body = footer ? lines.slice(0, -1) : [...lines];
   const budget = footer ? max - footer.length - 1 : max;
-  for (const line of footer ? lines.slice(0, -1) : lines) {
-    const add = (out.length ? 1 : 0) + line.length; // +1 do "\n"
-    if (used + add > budget) break;
+  const out = [];
+  for (const line of body) {
+    const next = out.concat(line);
+    if (joinedLength(next) > budget) break;
     out.push(line);
-    used += add;
+  }
+  const truncated = out.length < body.length;
+  if (truncated) {
+    while (out.length > 1 && isOrphanAlertLine(out.at(-1))) out.pop();
+    const withNote = out.concat(ALERT_TRUNCATION_NOTE);
+    if (joinedLength(withNote) <= budget) out.push(ALERT_TRUNCATION_NOTE);
   }
   if (footer) out.push(footer);
   return out.join("\n");
 }
 
-function extractNewItems(report, sectionHeader) {
-  if (!report) return [];
+function joinedLength(lines) {
+  return lines.reduce((sum, line, index) => sum + line.length + (index ? 1 : 0), 0);
+}
+
+function isOrphanAlertLine(line) {
+  return line === '' || !/https?:\/\/|—|Aviso:|📦|há mais achados/.test(line);
+}
+
+function extractReportLines(report, sectionHeader) {
+  if (!report || !sectionHeader) return [];
   const start = report.indexOf(sectionHeader);
   if (start === -1) return [];
   const end = report.indexOf("\n##", start + 1);
   const section = end === -1 ? report.slice(start) : report.slice(start, end);
-  return section.split("\n")
-    .filter((l) => l.startsWith("- ") && !l.includes("Nenhum"))
-    .map(shortenKeepingUrl);
-}
-
-// Encurta a linha sem mutilar o link: trunca só o trecho ANTES da URL (preço +
-// título) e mantém a URL inteira, que é a parte clicável do alerta de WhatsApp.
-function shortenKeepingUrl(line, maxPrefix = 150) {
-  const idx = line.search(/https?:\/\//);
-  if (idx === -1) return line.length > maxPrefix ? line.slice(0, maxPrefix - 1) + "…" : line;
-  const prefix = line.slice(0, idx);
-  const url = line.slice(idx).trim();
-  const head = prefix.length > maxPrefix ? prefix.slice(0, maxPrefix - 1) + "… " : prefix;
-  return head + url;
+  return section.split("\n").filter((line) => line.startsWith("- ") && !line.includes("Nenhum"));
 }
 
 // ── email / WhatsApp ──────────────────────────────────────────────────────────

@@ -204,7 +204,7 @@ usam `OLX_DAILY_REPO` quando definido; caso contrário, assumem
     - Galaxy Buds4 Pro
     - Oura Ring 5
     - Monitores OLED
-5. **Notifica**: e-mail + WhatsApp se totais > 0 ou errors presentes
+5. **Notifica**: alerta no celular em toda rodada (inclusive “nada novo”). E-mail só se houver achados ou erros
 6. **Loop de publicação** (até 4 tentativas):
    - `git fetch origin`
    - `git rebase -X theirs origin/main` (resolve conflito de `index.html` automaticamente)
@@ -602,7 +602,7 @@ Cada coleta nova e promovida por `latest-run.json` apenas depois de snapshot, re
 - Uma página reconhecida como busca sem resultados conclui o termo com zero
   anúncios. Falta de cards sem essa indicação continua sendo falha de coleta.
 - Falha na coleta do Mercado Livre gera código de saída diferente de zero mesmo quando os dados parciais foram publicados; `-NoPush` não envia notificações.
-- O resumo e o WhatsApp incluem as falhas registradas nos relatorios da rodada. Uma fila impedida por verificacao ou login tambem retorna erro, mesmo sem relatorio novo. Termos nao consultados depois de uma interrupcao mantem seu estado anterior.
+- O resumo no terminal, no e-mail e no painel inclui as falhas registradas nos relatórios da rodada. O alerta do celular não lista essas falhas: quando a rodada falhou ou a maior parte das consultas não terminou, entra uma única linha de aviso. Uma fila impedida por verificação ou login também retorna erro, mesmo sem relatório novo. Termos não consultados depois de uma interrupção mantêm seu estado anterior.
 - A publicacao seleciona todas as pastas ML do registry, inclusive no Windows PowerShell 5.1. Snapshot, relatorio, manifesto e historico sao publicados juntos.
 - A publicação manual inclui também `mercadolivre-oled-monitores`.
 - No GitHub Actions o Mercado Livre permanece desativado por não haver perfil autenticado.
@@ -685,11 +685,11 @@ A recuperação local usa trava de processo, respeita filtros e orçamentos e gr
 
 ### Resumo único e paginação por relevância
 
-Novas coletas gravam os achados estruturados em `run.findings` e os fatos de execução/cobertura em `run.collection_summary`, também conferidos no manifesto. Console, WhatsApp e o painel **Últimas rodadas** usam esse mesmo resumo: buscas previstas/concluídas, descrições/candidatos pendentes, itens novos e alterações de preço. Relatórios antigos mantêm compatibilidade; uma fonte executada sem relatório novo legível passa a sinalizar falha, em vez de sucesso vazio. Entrega do WhatsApp é apresentada separadamente da cobertura.
+Novas coletas gravam os achados estruturados em `run.findings` e os fatos de execução/cobertura em `run.collection_summary`, também conferidos no manifesto. Console e o painel **Últimas rodadas** usam esse resumo: buscas previstas/concluídas, descrições/candidatos pendentes, itens novos e alterações de preço. O alerta do celular lista só anúncios novos e mudanças de preço (título, preço e link), agrupados por fonte; os contadores de busca ficam no painel. Relatórios antigos mantêm compatibilidade; uma fonte executada sem relatório novo legível passa a sinalizar falha, em vez de sucesso vazio. Entrega do alerta é apresentada separadamente da cobertura.
 
 As consultas `fot`, `fot walka/lito/noga/voet/bruk` exigem candidato no tamanho 42, até R$ 500 e compatível com os modelos selecionados na primeira página. Se faltar identificar o modelo, uma ficha pode ser consultada antes de liberar a continuação, dentro do orçamento de detalhes existente. Sem candidato confirmado, a consulta termina por relevância; incertezas continuam pendentes. Cada ciclo desses aliases usa no máximo duas páginas, com `exhaustive: false` quando encerrado por política. Isso não comprova ausência de anúncios depois. As buscas principais por Fiber e Feet of Tomorrow continuam independentes. Cursores da política anterior são reiniciados.
 
-Terminal, painel e WhatsApp compartilham os totais da rodada: execução técnica, consultas completas/programadas e candidatos pendentes. Consultas secundárias incompletas também sinalizam cobertura parcial; pendências de produto não se tornam erros técnicos.
+Terminal e painel compartilham os totais da rodada: execução técnica, consultas completas/programadas e candidatos pendentes. O alerta do celular não repete esses contadores. Consultas secundárias incompletas também sinalizam cobertura parcial no painel; pendências de produto não se tornam erros técnicos.
 
 A saúde separa `collection_state` (execução e idade da coleta) de `coverage_state` (atualização das consultas). Uma coleta recente com família de modelos atrasada fica parcial, mantendo o grupo atrasado visível; isso não produz erro de coletor parado. Snapshot ausente ou antigo, falha técnica e bloqueio continuam sinalizados. `node scripts/refresh-round-summaries.mjs` reconcilia resumos salvos sem renovar a coleta nem reenviar notificações.
 
