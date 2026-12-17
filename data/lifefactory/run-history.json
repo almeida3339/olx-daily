@@ -1,7 +1,23 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T19:01:51.217Z",
+  "updated_at": "2026-12-17T10:02:21.464Z",
   "runs": [
+    {
+      "run_id": "2026-12-17T10-02-19-566Z",
+      "committed_at": "2026-12-17T10:02:20.837Z",
+      "completed_at": "2026-12-17T10:02:20.811Z",
+      "outcome": "deferred",
+      "partial": true,
+      "duration_ms": 1245,
+      "item_count": 2,
+      "quarantined_item_count": 0,
+      "metadata": {
+        "source": "lifefactory",
+        "label": "Lifefactory",
+        "collected_count": 1,
+        "quarantined_item_count": 0
+      }
+    },
     {
       "run_id": "2026-12-16T19-01-39-570Z",
       "committed_at": "2026-12-16T19:01:50.824Z",
@@ -10,12 +26,28 @@
       "partial": false,
       "duration_ms": 11244,
       "item_count": 2,
-      "quarantined_item_count": 0,
       "metadata": {
         "source": "lifefactory",
         "label": "Lifefactory",
         "collected_count": 1,
-        "quarantined_item_count": 0
+        "quarantined_item_count": 0,
+        "in_progress": false
+      }
+    },
+    {
+      "run_id": "2026-12-16T19-01-40-954Z",
+      "committed_at": "2026-12-16T19:01:41.200Z",
+      "completed_at": "2026-12-16T19:01:41.185Z",
+      "outcome": "success",
+      "partial": false,
+      "duration_ms": 231,
+      "item_count": 2,
+      "metadata": {
+        "source": "lifefactory",
+        "label": "Lifefactory",
+        "collected_count": 1,
+        "quarantined_item_count": 0,
+        "in_progress": false
       }
     },
     {
@@ -1881,38 +1913,6 @@
       "outcome": "success",
       "partial": false,
       "duration_ms": 197,
-      "item_count": 2,
-      "metadata": {
-        "source": "lifefactory",
-        "label": "Lifefactory",
-        "collected_count": 1,
-        "quarantined_item_count": 0,
-        "in_progress": false
-      }
-    },
-    {
-      "run_id": "2026-11-16T19-01-53-719Z",
-      "committed_at": "2026-11-16T19:01:54.876Z",
-      "completed_at": "2026-11-16T19:01:54.863Z",
-      "outcome": "deferred",
-      "partial": true,
-      "duration_ms": 1144,
-      "item_count": 2,
-      "metadata": {
-        "source": "lifefactory",
-        "label": "Lifefactory",
-        "collected_count": 1,
-        "quarantined_item_count": 0,
-        "in_progress": false
-      }
-    },
-    {
-      "run_id": "2026-11-16T11-01-43-315Z",
-      "committed_at": "2026-11-16T11:01:43.745Z",
-      "completed_at": "2026-11-16T11:01:43.730Z",
-      "outcome": "success",
-      "partial": false,
-      "duration_ms": 415,
       "item_count": 2,
       "metadata": {
         "source": "lifefactory",

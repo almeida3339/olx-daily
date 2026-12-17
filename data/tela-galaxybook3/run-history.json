@@ -1,7 +1,23 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T19:02:04.043Z",
+  "updated_at": "2026-12-17T10:02:24.190Z",
   "runs": [
+    {
+      "run_id": "2026-12-17T10-02-23-158Z",
+      "committed_at": "2026-12-17T10:02:23.865Z",
+      "completed_at": "2026-12-17T10:02:23.858Z",
+      "outcome": "deferred",
+      "partial": true,
+      "duration_ms": 700,
+      "item_count": 0,
+      "quarantined_item_count": 0,
+      "metadata": {
+        "source": "tela-galaxy-book3",
+        "label": "Tela Galaxy Book3",
+        "collected_count": 0,
+        "quarantined_item_count": 0
+      }
+    },
     {
       "run_id": "2026-12-16T19-01-51-998Z",
       "committed_at": "2026-12-16T19:02:03.569Z",
@@ -10,12 +26,28 @@
       "partial": false,
       "duration_ms": 11559,
       "item_count": 0,
-      "quarantined_item_count": 0,
       "metadata": {
         "source": "tela-galaxy-book3",
         "label": "Tela Galaxy Book3",
         "collected_count": 0,
-        "quarantined_item_count": 0
+        "quarantined_item_count": 0,
+        "in_progress": false
+      }
+    },
+    {
+      "run_id": "2026-12-16T19-01-41-433Z",
+      "committed_at": "2026-12-16T19:01:41.657Z",
+      "completed_at": "2026-12-16T19:01:41.642Z",
+      "outcome": "success",
+      "partial": false,
+      "duration_ms": 209,
+      "item_count": 0,
+      "metadata": {
+        "source": "tela-galaxy-book3",
+        "label": "Tela Galaxy Book3",
+        "collected_count": 0,
+        "quarantined_item_count": 0,
+        "in_progress": false
       }
     },
     {
@@ -1881,38 +1913,6 @@
       "outcome": "success",
       "partial": false,
       "duration_ms": 168,
-      "item_count": 0,
-      "metadata": {
-        "source": "tela-galaxy-book3",
-        "label": "Tela Galaxy Book3",
-        "collected_count": 0,
-        "quarantined_item_count": 0,
-        "in_progress": false
-      }
-    },
-    {
-      "run_id": "2026-11-16T19-01-56-074Z",
-      "committed_at": "2026-11-16T19:01:57.166Z",
-      "completed_at": "2026-11-16T19:01:57.155Z",
-      "outcome": "deferred",
-      "partial": true,
-      "duration_ms": 1081,
-      "item_count": 0,
-      "metadata": {
-        "source": "tela-galaxy-book3",
-        "label": "Tela Galaxy Book3",
-        "collected_count": 0,
-        "quarantined_item_count": 0,
-        "in_progress": false
-      }
-    },
-    {
-      "run_id": "2026-11-16T11-01-43-994Z",
-      "committed_at": "2026-11-16T11:01:44.168Z",
-      "completed_at": "2026-11-16T11:01:44.145Z",
-      "outcome": "success",
-      "partial": false,
-      "duration_ms": 151,
       "item_count": 0,
       "metadata": {
         "source": "tela-galaxy-book3",
