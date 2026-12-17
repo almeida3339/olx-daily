@@ -1,32 +1,17 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T19:02:02.118Z",
+  "updated_at": "2026-12-17T19:04:25.145Z",
   "runs": [
     {
-      "run_id": "c14f8c02-5cef-418e-9163-6db4df8e305c",
-      "completed_at": "2026-12-17T19:02:02.117Z",
+      "run_id": "4d21b932-5870-4aa2-9c7f-25d700fd38de",
+      "completed_at": "2026-12-17T19:04:25.141Z",
       "outcome": "partial",
       "partial": true,
-      "duration_ms": 4816,
+      "duration_ms": 232085,
       "item_count": 0,
       "quarantined_item_count": 0,
       "metadata": {
-        "source": "ci",
-        "monitor_errors": 0,
-        "monitor_failures": [],
-        "pending_notifications": 0
-      }
-    },
-    {
-      "run_id": "ae670f2d-509a-4590-840f-b1cbd4e69b2a",
-      "completed_at": "2026-12-17T11:01:31.718Z",
-      "outcome": "partial",
-      "partial": true,
-      "duration_ms": 11303,
-      "item_count": 0,
-      "quarantined_item_count": 0,
-      "metadata": {
-        "source": "ci",
+        "source": "local",
         "monitor_errors": 0,
         "monitor_failures": [],
         "pending_notifications": 0
@@ -1827,6 +1812,23 @@
         "source": "local",
         "monitor_errors": 0,
         "monitor_failures": [],
+        "pending_notifications": 0
+      }
+    },
+    {
+      "run_id": "514c29b3-fdce-42df-b95e-e83019b85d39",
+      "completed_at": "2026-10-22T19:03:13.105Z",
+      "outcome": "blocked",
+      "partial": true,
+      "duration_ms": 184347,
+      "item_count": 0,
+      "quarantined_item_count": 0,
+      "metadata": {
+        "source": "local",
+        "monitor_errors": 1,
+        "monitor_failures": [
+          "Monitores OLED: Saiu com código 4: {\"event\":\"olx_access_blocked\",\"id\":\"olx-access-2026-10-22T19-03-10-736Z-f305485c\",\"at\":\"2026-10-22T19:03:10.736Z\",\"stage\":\"listing\",\"query\":\"aw2726dm\",\"url\":\"https://www.olx.com.br/brasil/informatica/monitores?[redacted]\",\"final_url\":\"https://www.olx.com.br/brasil/informatica/monitores?[redacted]\",\"http_status\":403,\"title\":\"Attention Required! | Cloudflare\",\"kind\":\"hard_denial\",\"ray_id\":\"a4eac2b30f8e0ad0\",\"message\":\"Cloudflare recusou o acesso à OLX; não há verificação interativa (Ray ID: a4eac2b30f8e0ad0).\"}\n  Aviso: termo \"aw2726dm\" em https://www.olx.com.br/brasil/informatica/monitores falhou — Cloudflare recusou o acesso à OLX; não há verificação interativa (Ray ID: a4eac2b30f8e0ad0).\nOLX bloqueada; demais consultas da fonte interrompidas e anúncios anteriores preservados.\nColeta OLED parcial: 1 consulta(s) incompleta(s), 9 adiada(s).\nOLX:aw2726dm: Cloudflare recusou o acesso à OLX; não há verificação interativa (Ray ID: a4eac2b30f8e0ad0).\nOLX: consultas adiadas…"
+        ],
         "pending_notifications": 0
       }
     }

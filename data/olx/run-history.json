@@ -1,7 +1,30 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T10:02:18.244Z",
+  "updated_at": "2026-12-17T19:03:24.701Z",
   "runs": [
+    {
+      "run_id": "2026-12-17T19-03-23-680Z",
+      "committed_at": "2026-12-17T19:03:23.842Z",
+      "completed_at": "2026-12-17T19:03:23.680Z",
+      "outcome": "partial",
+      "partial": true,
+      "duration_ms": 163606,
+      "item_count": 483,
+      "quarantined_item_count": 0,
+      "metadata": {
+        "source": "olx-notebooks",
+        "transport": "cdp",
+        "collection_started_at": "2026-12-17T19:00:40.074Z",
+        "collected_count": 26,
+        "failed_term_count": 1,
+        "successful_term_count": 8,
+        "in_progress": false,
+        "validated_count": 1,
+        "pending_count": 6,
+        "rejected_count": 8,
+        "quarantined_item_count": 0
+      }
+    },
     {
       "run_id": "2026-12-17T10-02-17-479Z",
       "committed_at": "2026-12-17T10:02:17.576Z",
@@ -10,7 +33,6 @@
       "partial": true,
       "duration_ms": 120268,
       "item_count": 481,
-      "quarantined_item_count": 0,
       "metadata": {
         "source": "olx-notebooks",
         "transport": "cdp",
@@ -2617,28 +2639,6 @@
         "in_progress": false,
         "validated_count": 2,
         "pending_count": 3,
-        "rejected_count": 3,
-        "quarantined_item_count": 0
-      }
-    },
-    {
-      "run_id": "2026-10-18T19-02-26-800Z",
-      "committed_at": "2026-10-18T19:02:26.831Z",
-      "completed_at": "2026-10-18T19:02:26.800Z",
-      "outcome": "partial",
-      "partial": true,
-      "duration_ms": 119286,
-      "item_count": 301,
-      "metadata": {
-        "source": "olx-notebooks",
-        "transport": "cdp",
-        "collection_started_at": "2026-10-18T19:00:27.514Z",
-        "collected_count": 8,
-        "failed_term_count": 2,
-        "successful_term_count": 7,
-        "in_progress": false,
-        "validated_count": 1,
-        "pending_count": 4,
         "rejected_count": 3,
         "quarantined_item_count": 0
       }
