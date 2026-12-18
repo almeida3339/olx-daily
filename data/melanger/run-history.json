@@ -1,7 +1,23 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T10:03:35.033Z",
+  "updated_at": "2026-12-18T11:01:33.303Z",
   "runs": [
+    {
+      "run_id": "2026-12-18T11-01-33-063Z",
+      "committed_at": "2026-12-18T11:01:33.232Z",
+      "completed_at": "2026-12-18T11:01:33.211Z",
+      "outcome": "success",
+      "partial": false,
+      "duration_ms": 148,
+      "item_count": 10,
+      "quarantined_item_count": 0,
+      "metadata": {
+        "source": "melanger",
+        "label": "Melanger",
+        "collected_count": 0,
+        "quarantined_item_count": 0
+      }
+    },
     {
       "run_id": "2026-12-18T10-03-16-641Z",
       "committed_at": "2026-12-18T10:03:34.661Z",
@@ -10,12 +26,12 @@
       "partial": false,
       "duration_ms": 18011,
       "item_count": 10,
-      "quarantined_item_count": 0,
       "metadata": {
         "source": "melanger",
         "label": "Melanger",
         "collected_count": 1,
-        "quarantined_item_count": 0
+        "quarantined_item_count": 0,
+        "in_progress": false
       }
     },
     {
@@ -1897,22 +1913,6 @@
       "outcome": "success",
       "partial": false,
       "duration_ms": 18644,
-      "item_count": 8,
-      "metadata": {
-        "source": "melanger",
-        "label": "Melanger",
-        "collected_count": 2,
-        "quarantined_item_count": 0,
-        "in_progress": false
-      }
-    },
-    {
-      "run_id": "2026-11-17T19-10-20-443Z",
-      "committed_at": "2026-11-17T19:10:36.968Z",
-      "completed_at": "2026-11-17T19:10:36.957Z",
-      "outcome": "success",
-      "partial": false,
-      "duration_ms": 16514,
       "item_count": 8,
       "metadata": {
         "source": "melanger",
