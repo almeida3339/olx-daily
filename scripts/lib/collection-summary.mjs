@@ -68,7 +68,8 @@ export function collectionSummaryLine(source) {
   return `${source.label}: ${parts.join('; ')}`;
 }
 
-// Every surface uses these same totals; pending products never become technical errors.
+// Console and the GitHub Pages round list share these totals. The phone alert
+// lists findings only. Pending products never become technical errors.
 export function summarizeRound(round) {
   const summaries = (round.sources ?? []).map(source => source.summary).filter(Boolean);
   const sum = key => summaries.reduce((total, source) => total + (source.coverage?.[key] ?? 0), 0);

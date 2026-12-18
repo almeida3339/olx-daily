@@ -140,6 +140,11 @@ test.describe("Orquestrador - Integração e Propagação de Erros", () => {
     assert.ok(localWrite, "Devia ter gravado o status local");
     assert.equal(localWrite.json.source, "local");
     assert.equal(process.exitCode, undefined, "Sem falhas, exitCode deve ficar limpo");
+    assert.equal(sendWhatsAppFn.mock.calls.length, 1, "rodada sem achados ainda envia o alerta curto");
+    const alert = String(sendWhatsAppFn.mock.calls[0].arguments[0]);
+    assert.match(alert, /📦 OLX \d{2}\/\d{2} \d{2}:\d{2} — nada novo\./);
+    assert.match(alert, /https:\/\/almeida3339\.github\.io\/olx-daily\//);
+    assert.doesNotMatch(alert, /consultas|candidatos|fichas|adiad/);
   });
 
   test("modo somente Mercado Livre não executa os outros monitores", async () => {
