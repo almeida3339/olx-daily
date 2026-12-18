@@ -1,7 +1,23 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T11:01:34.808Z",
+  "updated_at": "2026-12-18T19:01:30.890Z",
   "runs": [
+    {
+      "run_id": "2026-12-18T19-01-29-403Z",
+      "committed_at": "2026-12-18T19:01:30.838Z",
+      "completed_at": "2026-12-18T19:01:30.819Z",
+      "outcome": "success",
+      "partial": false,
+      "duration_ms": 1416,
+      "item_count": 3,
+      "quarantined_item_count": 0,
+      "metadata": {
+        "source": "oneplus-buds-pro-3",
+        "label": "OnePlus Buds Pro 3",
+        "collected_count": 0,
+        "quarantined_item_count": 0
+      }
+    },
     {
       "run_id": "2026-12-18T11-01-33-652Z",
       "committed_at": "2026-12-18T11:01:34.739Z",
@@ -10,12 +26,12 @@
       "partial": false,
       "duration_ms": 1067,
       "item_count": 3,
-      "quarantined_item_count": 0,
       "metadata": {
         "source": "oneplus-buds-pro-3",
         "label": "OnePlus Buds Pro 3",
         "collected_count": 0,
-        "quarantined_item_count": 0
+        "quarantined_item_count": 0,
+        "in_progress": false
       }
     },
     {
@@ -1897,22 +1913,6 @@
       "outcome": "success",
       "partial": false,
       "duration_ms": 1086,
-      "item_count": 2,
-      "metadata": {
-        "source": "oneplus-buds-pro-3",
-        "label": "OnePlus Buds Pro 3",
-        "collected_count": 0,
-        "quarantined_item_count": 0,
-        "in_progress": false
-      }
-    },
-    {
-      "run_id": "2026-11-18T10-02-14-839Z",
-      "committed_at": "2026-11-18T10:02:17.336Z",
-      "completed_at": "2026-11-18T10:02:17.324Z",
-      "outcome": "deferred",
-      "partial": true,
-      "duration_ms": 2485,
       "item_count": 2,
       "metadata": {
         "source": "oneplus-buds-pro-3",

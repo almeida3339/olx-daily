@@ -1,7 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T11:01:42.694Z",
+  "updated_at": "2026-12-18T19:01:32.482Z",
   "runs": [
+    {
+      "run_id": "ad210049-ab8b-4823-bc7a-a1b0169ad303",
+      "completed_at": "2026-12-18T19:01:32.481Z",
+      "outcome": "partial",
+      "partial": true,
+      "duration_ms": 5410,
+      "item_count": 0,
+      "quarantined_item_count": 0,
+      "metadata": {
+        "source": "ci",
+        "monitor_errors": 0,
+        "monitor_failures": [],
+        "pending_notifications": 0
+      }
+    },
     {
       "run_id": "cdf748ab-fcea-4276-b1b4-1d08ddc51297",
       "completed_at": "2026-12-18T11:01:42.693Z",
@@ -1812,21 +1827,6 @@
         "monitor_failures": [
           "Monitores OLED: Saiu com código 4: {\"event\":\"olx_access_blocked\",\"id\":\"olx-access-2026-10-24T19-04-29-092Z-05ce99a5\",\"at\":\"2026-10-24T19:04:29.092Z\",\"stage\":\"listing\",\"query\":\"aw2725d\",\"url\":\"https://www.olx.com.br/brasil/informatica/monitores?[redacted]\",\"final_url\":\"https://www.olx.com.br/brasil/informatica/monitores?[redacted]\",\"http_status\":403,\"title\":\"Attention Required! | Cloudflare\",\"kind\":\"hard_denial\",\"ray_id\":\"a4fb3f5cfd2a7a2f\",\"message\":\"Cloudflare recusou o acesso à OLX; não há verificação interativa (Ray ID: a4fb3f5cfd2a7a2f).\"}\n  Aviso: termo \"aw2725d\" em https://www.olx.com.br/brasil/informatica/monitores falhou — Cloudflare recusou o acesso à OLX; não há verificação interativa (Ray ID: a4fb3f5cfd2a7a2f).\nOLX bloqueada; demais consultas da fonte interrompidas e anúncios anteriores preservados.\nColeta OLED parcial: 1 consulta(s) incompleta(s), 9 adiada(s).\nOLX:aw2725d: Cloudflare recusou o acesso à OLX; não há verificação interativa (Ray ID: a4fb3f5cfd2a7a2f).\nOLX: consultas adiadas ap…"
         ],
-        "pending_notifications": 0
-      }
-    },
-    {
-      "run_id": "463f25f5-53a9-443c-b0c4-fc949b3a1c1b",
-      "completed_at": "2026-10-23T19:03:59.570Z",
-      "outcome": "partial",
-      "partial": true,
-      "duration_ms": 231013,
-      "item_count": 0,
-      "quarantined_item_count": 0,
-      "metadata": {
-        "source": "local",
-        "monitor_errors": 0,
-        "monitor_failures": [],
         "pending_notifications": 0
       }
     }
