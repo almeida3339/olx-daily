@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-20T19-01-02-615Z",
+  "committed_at": "2026-12-20T19:01:02.623Z",
+  "snapshot": "runs/2026-12-20T19-01-02-615Z/snapshot.json",
+  "report": "runs/2026-12-20T19-01-02-615Z/report.md",
+  "quarantine": null,
+  "summary": {
+    "schema_version": 1,
+    "collected_at": "2026-12-20T19:01:02.615Z",
+    "execution": "success",
+    "issues": [],
+    "coverage": {
+      "status": "partial",
+      "scheduled": 1,
+      "completed": 1,
+      "incomplete": 0,
+      "deferred": 0,
+      "pending_descriptions": 0,
+      "pending_candidates": 1,
+      "pending_details": 0,
+      "heuristic_stops": [],
+      "heuristic_reasons": {}
+    },
+    "findings": {
+      "new_items": [],
+      "price_changes": [
+        {
+          "id": "enjoei-155352000",
+          "title": "calça jeans ricardo almeida masculina 40",
+          "url": "https://www.enjoei.com.br/p/calca-jeans-ricardo-almeida-masculina-40-155352000",
+          "price_brl": 71,
+          "previous_price_brl": 74
+        }
+      ],
+      "active_count": 4,
+      "pending_count": 1,
+      "new_count": 0,
+      "price_count": 1
+    }
+  },
+  "checksums": {
+    "snapshot_sha256": "773aeedfe3ec6bb72bb88ea82deed2345619c11f7ec5f3a68393d550354f8141",
+    "report_sha256": "e81a875d01d5fe6dc5603dfcf9de8efe866a37bb7a2b80160a2738b195ba7b10"
+  },
+  "metadata": {
+    "source": "enjoei-ricardo-almeida",
+    "collected_count": 4,
+    "pending_count": 1,
+    "failed_term_count": 0,
+    "quarantined_item_count": 0
+  }
+}
