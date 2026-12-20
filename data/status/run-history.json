@@ -1,7 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T19:01:43.623Z",
+  "updated_at": "2026-12-20T11:01:18.025Z",
   "runs": [
+    {
+      "run_id": "e424d2c3-4f8c-4d41-999e-96b20d69065e",
+      "completed_at": "2026-12-20T11:01:18.024Z",
+      "outcome": "partial",
+      "partial": true,
+      "duration_ms": 6939,
+      "item_count": 0,
+      "quarantined_item_count": 0,
+      "metadata": {
+        "source": "ci",
+        "monitor_errors": 0,
+        "monitor_failures": [],
+        "pending_notifications": 0
+      }
+    },
     {
       "run_id": "de279259-7bb3-4528-9e74-82ba55741cf3",
       "completed_at": "2026-12-19T19:01:43.623Z",
@@ -1804,21 +1819,6 @@
       "outcome": "deferred",
       "partial": true,
       "duration_ms": 286132,
-      "item_count": 0,
-      "quarantined_item_count": 0,
-      "metadata": {
-        "source": "local",
-        "monitor_errors": 0,
-        "monitor_failures": [],
-        "pending_notifications": 0
-      }
-    },
-    {
-      "run_id": "238705ff-36a9-445e-aeae-e013235f9eee",
-      "completed_at": "2026-10-25T19:03:20.822Z",
-      "outcome": "partial",
-      "partial": true,
-      "duration_ms": 191158,
       "item_count": 0,
       "quarantined_item_count": 0,
       "metadata": {
