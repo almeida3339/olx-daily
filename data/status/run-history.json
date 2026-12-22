@@ -1,7 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T19:01:26.761Z",
+  "updated_at": "2026-12-22T11:01:19.467Z",
   "runs": [
+    {
+      "run_id": "13894ec1-30b6-4be0-9b74-92dace2d5c45",
+      "completed_at": "2026-12-22T11:01:19.465Z",
+      "outcome": "partial",
+      "partial": true,
+      "duration_ms": 6725,
+      "item_count": 0,
+      "quarantined_item_count": 0,
+      "metadata": {
+        "source": "ci",
+        "monitor_errors": 0,
+        "monitor_failures": [],
+        "pending_notifications": 0
+      }
+    },
     {
       "run_id": "147e67f3-f20f-4e50-aa61-da285a8c1403",
       "completed_at": "2026-12-21T19:01:26.760Z",
@@ -1808,23 +1823,6 @@
         "source": "local",
         "monitor_errors": 0,
         "monitor_failures": [],
-        "pending_notifications": 0
-      }
-    },
-    {
-      "run_id": "e6f0c667-b754-4145-b7b7-6a1bb2ac654e",
-      "completed_at": "2026-10-27T19:04:38.907Z",
-      "outcome": "blocked",
-      "partial": true,
-      "duration_ms": 268307,
-      "item_count": 0,
-      "quarantined_item_count": 0,
-      "metadata": {
-        "source": "local",
-        "monitor_errors": 1,
-        "monitor_failures": [
-          "Monitores OLED: Saiu com código 4: {\"event\":\"olx_access_blocked\",\"id\":\"olx-access-2026-10-27T19-04-30-322Z-a943b747\",\"at\":\"2026-10-27T19:04:30.322Z\",\"stage\":\"listing\",\"query\":\"aw2725df\",\"url\":\"https://www.olx.com.br/brasil/informatica/monitores?[redacted]\",\"final_url\":\"https://www.olx.com.br/brasil/informatica/monitores?[redacted]\",\"http_status\":403,\"title\":\"Attention Required! | Cloudflare\",\"kind\":\"hard_denial\",\"ray_id\":\"a513f783d9829872\",\"message\":\"Cloudflare recusou o acesso à OLX; não há verificação interativa (Ray ID: a513f783d9829872).\"}\n  Aviso: termo \"aw2725df\" em https://www.olx.com.br/brasil/informatica/monitores falhou — Cloudflare recusou o acesso à OLX; não há verificação interativa (Ray ID: a513f783d9829872).\nOLX bloqueada; demais consultas da fonte interrompidas e anúncios anteriores preservados.\nColeta OLED parcial: 1 consulta(s) incompleta(s), 9 adiada(s).\nOLX:aw2725df: Cloudflare recusou o acesso à OLX; não há verificação interativa (Ray ID: a513f783d9829872).\nOLX: consultas adiadas…"
-        ],
         "pending_notifications": 0
       }
     }
