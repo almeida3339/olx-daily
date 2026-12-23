@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-23T11-01-16-171Z",
+  "committed_at": "2026-12-23T11:01:16.351Z",
+  "snapshot": "runs/2026-12-23T11-01-16-171Z/snapshot.json",
+  "report": "runs/2026-12-23T11-01-16-171Z/report.md",
+  "quarantine": null,
+  "summary": {
+    "schema_version": 1,
+    "collected_at": "2026-12-23T11:01:16.327Z",
+    "execution": "success",
+    "issues": [],
+    "coverage": {
+      "status": "complete",
+      "scheduled": 1,
+      "completed": 1,
+      "incomplete": 0,
+      "deferred": 0,
+      "pending_descriptions": 0,
+      "pending_candidates": 0,
+      "pending_details": 0,
+      "heuristic_stops": [],
+      "heuristic_reasons": {}
+    },
+    "findings": {
+      "new_items": [],
+      "price_changes": [],
+      "active_count": 1,
+      "pending_count": 0,
+      "new_count": 0,
+      "price_count": 0
+    }
+  },
+  "checksums": {
+    "snapshot_sha256": "a10a0bef21a0e71a4041d6e951325d2cc705c2c8680128967c5fa234cecb93fe",
+    "report_sha256": "0f61a76f588a5d918d3174266ac5bb1bad1460648262f6ee2a27f3ff6d1f6c24"
+  },
+  "metadata": {
+    "source": "lifefactory",
+    "label": "Lifefactory",
+    "collected_count": 1,
+    "quarantined_item_count": 0
+  }
+}

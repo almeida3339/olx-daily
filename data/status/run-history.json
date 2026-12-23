@@ -1,7 +1,27 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T19:01:31.730Z",
+  "updated_at": "2026-12-23T11:01:47.968Z",
   "runs": [
+    {
+      "run_id": "9b424619-d455-426f-af82-1d94bce571ac",
+      "completed_at": "2026-12-23T11:01:47.967Z",
+      "outcome": "failed",
+      "partial": true,
+      "duration_ms": 32198,
+      "item_count": 0,
+      "quarantined_item_count": 0,
+      "metadata": {
+        "source": "ci",
+        "monitor_errors": 4,
+        "monitor_failures": [
+          "Enjoei tênis: Saiu com código 1",
+          "Enjoei Zegna: Saiu com código 1: The operation was aborted due to timeout",
+          "Enjoei Jeans japoneses: Saiu com código 1: The operation was aborted due to timeout",
+          "Monitores OLED: Saiu com código 1: Coleta OLED parcial: 1 consulta(s) incompleta(s), 0 adiada(s).\nEnjoei:monitor oled: The operation was aborted due to timeout"
+        ],
+        "pending_notifications": 0
+      }
+    },
     {
       "run_id": "0ef925d7-0866-493c-af56-0fdcf829ae56",
       "completed_at": "2026-12-22T19:01:31.729Z",
@@ -1809,21 +1829,6 @@
         "monitor_failures": [],
         "pending_notifications": 0,
         "status_reclassified_at": "2026-10-28T13:57:47.575Z"
-      }
-    },
-    {
-      "run_id": "9557fc95-96fd-4ba0-aa1c-bcbecf85475b",
-      "completed_at": "2026-10-28T11:35:26.892Z",
-      "outcome": "partial",
-      "partial": true,
-      "duration_ms": 6506,
-      "item_count": 0,
-      "quarantined_item_count": 0,
-      "metadata": {
-        "source": "ci",
-        "monitor_errors": 0,
-        "monitor_failures": [],
-        "pending_notifications": 0
       }
     }
   ]
