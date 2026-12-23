@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T11:01:15.769Z",
+  "generated_at": "2026-12-23T19:02:55.118Z",
   "source": "ci",
   "delivery": {
     "email": "skipped",
@@ -39,40 +39,12 @@
   "monitoring": {
     "scope": "local-watchlists",
     "partial": true,
-    "status": "failed",
+    "status": "partial",
     "outcomes": [
-      {
-        "source": "enjoei-tenis",
-        "status": "failed",
-        "reasons": [
-          "Saiu com código 1"
-        ]
-      },
-      {
-        "source": "enjoei-zegna",
-        "status": "failed",
-        "reasons": [
-          "Saiu com código 1: The operation was aborted due to timeout"
-        ]
-      },
-      {
-        "source": "enjoei-japanese-jeans",
-        "status": "failed",
-        "reasons": [
-          "Saiu com código 1: The operation was aborted due to timeout"
-        ]
-      },
-      {
-        "source": "oled-monitores",
-        "status": "failed",
-        "reasons": [
-          "Saiu com código 1: Coleta OLED parcial: 1 consulta(s) incompleta(s), 0 adiada(s).\nEnjoei:monitor oled: The operation was aborted due to timeout"
-        ]
-      },
       {
         "source": "enjoei-notebooks",
         "status": "success",
-        "completed_terms": 4,
+        "completed_terms": 20,
         "incomplete_terms": 0,
         "deferred_terms": 0,
         "pending_candidates": 0,
@@ -80,15 +52,21 @@
       },
       {
         "source": "enjoei",
-        "status": "failed",
-        "completed_terms": 3,
-        "incomplete_terms": 1,
+        "status": "partial",
+        "completed_terms": 6,
+        "incomplete_terms": 0,
         "deferred_terms": 0,
         "pending_candidates": 5,
-        "reasons": [
-          "feet of tomorrow: The operation was aborted due to timeout",
-          "feet of tomorrow"
-        ]
+        "reasons": []
+      },
+      {
+        "source": "enjoei-zegna",
+        "status": "success",
+        "completed_terms": 1,
+        "incomplete_terms": 0,
+        "deferred_terms": 0,
+        "pending_candidates": 0,
+        "reasons": []
       },
       {
         "source": "enjoei-ricardo-almeida",
@@ -119,14 +97,12 @@
       },
       {
         "source": "enjoei-momotaro",
-        "status": "failed",
-        "completed_terms": 0,
-        "incomplete_terms": 1,
+        "status": "success",
+        "completed_terms": 1,
+        "incomplete_terms": 0,
         "deferred_terms": 0,
         "pending_candidates": 0,
-        "reasons": [
-          "The operation was aborted due to timeout"
-        ]
+        "reasons": []
       },
       {
         "source": "enjoei-pure-blue-japan",
@@ -217,21 +193,35 @@
         "deferred_terms": 0,
         "pending_candidates": 0,
         "reasons": []
+      },
+      {
+        "source": "oled-monitores",
+        "status": "partial",
+        "completed_terms": 1,
+        "incomplete_terms": 0,
+        "deferred_terms": 0,
+        "pending_candidates": 1,
+        "reasons": []
       }
     ],
     "warnings": [
       {
+        "source": "enjoei",
+        "status": "partial",
+        "reasons": []
+      },
+      {
         "source": "enjoei-ricardo-almeida",
+        "status": "partial",
+        "reasons": []
+      },
+      {
+        "source": "oled-monitores",
         "status": "partial",
         "reasons": []
       }
     ],
-    "errors": [
-      "Enjoei tênis: Saiu com código 1",
-      "Enjoei Zegna: Saiu com código 1: The operation was aborted due to timeout",
-      "Enjoei Jeans japoneses: Saiu com código 1: The operation was aborted due to timeout",
-      "Monitores OLED: Saiu com código 1: Coleta OLED parcial: 1 consulta(s) incompleta(s), 0 adiada(s).\nEnjoei:monitor oled: The operation was aborted due to timeout"
-    ]
+    "errors": []
   },
   "notification_sent_ids": [
     "ba389d82-208c-40a7-ada6-a22a454a4618",
@@ -501,14 +491,15 @@
     "10919b8a-7e84-42be-90c0-10d73f7a7028",
     "bb78fa8e-d8c9-4902-9e13-23ae7b33364e",
     "bb832938-1d40-42c7-a7fc-2acc9208ee0e",
-    "d1713ba2-f731-4b86-9f2b-3a3f876f3128"
+    "d1713ba2-f731-4b86-9f2b-3a3f876f3128",
+    "84286e10-34b2-4c94-abb8-de29e3d795d4"
   ],
   "round_summary": {
     "schema_version": 1,
-    "run_id": "9b424619-d455-426f-af82-1d94bce571ac",
-    "started_at": "2026-12-23T11:01:15.769Z",
-    "completed_at": "2026-12-23T11:01:47.484Z",
-    "execution": "failed",
+    "run_id": "b5aed4ee-9df6-4991-8d70-1bdad074ecd4",
+    "started_at": "2026-12-23T19:02:55.118Z",
+    "completed_at": "2026-12-23T19:03:05.231Z",
+    "execution": "success",
     "delivery": {
       "email": "skipped",
       "whatsapp": "sent"
@@ -519,13 +510,13 @@
         "label": "Enjoei Notebooks",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-23T11:01:18.220Z",
+          "collected_at": "2026-12-23T19:03:05.058Z",
           "execution": "success",
           "issues": [],
           "coverage": {
             "status": "complete",
-            "scheduled": 4,
-            "completed": 4,
+            "scheduled": 20,
+            "completed": 20,
             "incomplete": 0,
             "deferred": 0,
             "pending_descriptions": 0,
@@ -549,17 +540,14 @@
         "label": "Enjoei Tênis 42",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-23T11:01:37.946Z",
-          "execution": "failed",
-          "issues": [
-            "feet of tomorrow: The operation was aborted due to timeout",
-            "feet of tomorrow"
-          ],
+          "collected_at": "2026-12-23T19:02:59.998Z",
+          "execution": "success",
+          "issues": [],
           "coverage": {
             "status": "partial",
-            "scheduled": 4,
-            "completed": 3,
-            "incomplete": 1,
+            "scheduled": 6,
+            "completed": 6,
+            "incomplete": 0,
             "deferred": 0,
             "pending_descriptions": 0,
             "pending_candidates": 5,
@@ -586,16 +574,14 @@
         "label": "Enjoei Calças Zegna 40",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-23T11:01:35.918Z",
-          "execution": "failed",
-          "issues": [
-            "The operation was aborted due to timeout"
-          ],
+          "collected_at": "2026-12-23T19:02:55.682Z",
+          "execution": "success",
+          "issues": [],
           "coverage": {
-            "status": "partial",
+            "status": "complete",
             "scheduled": 1,
-            "completed": 0,
-            "incomplete": 1,
+            "completed": 1,
+            "incomplete": 0,
             "deferred": 0,
             "pending_descriptions": 0,
             "pending_candidates": 0,
@@ -615,7 +601,7 @@
         "label": "Enjoei Jeans Ricardo Almeida 40",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-23T11:01:19.595Z",
+          "collected_at": "2026-12-23T19:02:55.731Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -645,7 +631,7 @@
         "label": "Enjoei Jeans Jacob Cohën 40",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-23T11:01:16.315Z",
+          "collected_at": "2026-12-23T19:02:55.666Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -675,7 +661,7 @@
         "label": "Enjoei Jeans Brunello Cucinelli 40",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-23T11:01:16.326Z",
+          "collected_at": "2026-12-23T19:02:55.636Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -705,16 +691,14 @@
         "label": "Enjoei Jeans Momotaro Jeans 40",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-23T11:01:36.011Z",
-          "execution": "failed",
-          "issues": [
-            "The operation was aborted due to timeout"
-          ],
+          "collected_at": "2026-12-23T19:02:55.624Z",
+          "execution": "success",
+          "issues": [],
           "coverage": {
-            "status": "partial",
+            "status": "complete",
             "scheduled": 1,
-            "completed": 0,
-            "incomplete": 1,
+            "completed": 1,
+            "incomplete": 0,
             "deferred": 0,
             "pending_descriptions": 0,
             "pending_candidates": 0,
@@ -737,7 +721,7 @@
         "label": "Enjoei Jeans Pure Blue Japan (PBJ) 40",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-23T11:01:37.044Z",
+          "collected_at": "2026-12-23T19:02:56.879Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -767,7 +751,7 @@
         "label": "Enjoei Jeans The Strike Gold 40",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-23T11:01:37.581Z",
+          "collected_at": "2026-12-23T19:02:57.471Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -797,7 +781,7 @@
         "label": "Enjoei Jeans Kapital 40",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-23T11:01:38.158Z",
+          "collected_at": "2026-12-23T19:02:58.013Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -827,7 +811,7 @@
         "label": "Enjoei Jeans Fullcount 40",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-23T11:01:38.654Z",
+          "collected_at": "2026-12-23T19:02:58.536Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -857,7 +841,7 @@
         "label": "Enjoei Jeans OrSlow 40",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-23T11:01:39.588Z",
+          "collected_at": "2026-12-23T19:02:59.507Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -887,7 +871,7 @@
         "label": "Lifefactory",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-23T11:01:16.327Z",
+          "collected_at": "2026-12-23T19:02:56.080Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -917,7 +901,7 @@
         "label": "Tela Book3",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-23T11:01:16.872Z",
+          "collected_at": "2026-12-23T19:02:56.659Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -947,7 +931,7 @@
         "label": "Melanger",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-23T11:01:17.346Z",
+          "collected_at": "2026-12-23T19:02:57.246Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -977,7 +961,7 @@
         "label": "OnePlus Buds Pro 3",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-23T11:01:18.739Z",
+          "collected_at": "2026-12-23T19:02:58.809Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -1007,7 +991,7 @@
         "label": "Google Pixel Watch 5",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-23T11:01:19.197Z",
+          "collected_at": "2026-12-23T19:02:59.359Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -1037,16 +1021,14 @@
         "label": "Monitores OLED",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-23T11:01:47.307Z",
-          "execution": "failed",
-          "issues": [
-            "Enjoei:monitor oled: The operation was aborted due to timeout"
-          ],
+          "collected_at": "2026-12-23T19:03:00.540Z",
+          "execution": "success",
+          "issues": [],
           "coverage": {
             "status": "partial",
-            "scheduled": 4,
-            "completed": 3,
-            "incomplete": 1,
+            "scheduled": 1,
+            "completed": 1,
+            "incomplete": 0,
             "deferred": 0,
             "pending_descriptions": 0,
             "pending_candidates": 1,
