@@ -1,7 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T11:01:23.947Z",
+  "updated_at": "2026-12-25T19:01:26.057Z",
   "runs": [
+    {
+      "run_id": "30c7af6b-c3a2-4156-b5a7-0e233cb95168",
+      "completed_at": "2026-12-25T19:01:26.056Z",
+      "outcome": "partial",
+      "partial": true,
+      "duration_ms": 8315,
+      "item_count": 1,
+      "quarantined_item_count": 0,
+      "metadata": {
+        "source": "ci",
+        "monitor_errors": 0,
+        "monitor_failures": [],
+        "pending_notifications": 0
+      }
+    },
     {
       "run_id": "767ad4ba-621b-4973-ab55-01d50c30e367",
       "completed_at": "2026-12-25T11:01:23.946Z",
@@ -1814,21 +1829,6 @@
           "previous_monitor_errors": 1,
           "reason": "Term-level stale coverage is not collector downtime; transport and block errors retained."
         }
-      }
-    },
-    {
-      "run_id": "fd530b93-aef0-4d57-b0d0-87c14f9925c1",
-      "completed_at": "2026-10-29T19:04:11.357Z",
-      "outcome": "partial",
-      "partial": true,
-      "duration_ms": 241033,
-      "item_count": 0,
-      "quarantined_item_count": 0,
-      "metadata": {
-        "source": "local",
-        "monitor_errors": 0,
-        "monitor_failures": [],
-        "pending_notifications": 0
       }
     }
   ]
