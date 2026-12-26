@@ -1,7 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T11:01:46.983Z",
+  "updated_at": "2026-12-26T19:01:35.837Z",
   "runs": [
+    {
+      "run_id": "7e03198c-321f-45eb-b354-d9950a0934d1",
+      "completed_at": "2026-12-26T19:01:35.836Z",
+      "outcome": "partial",
+      "partial": true,
+      "duration_ms": 4918,
+      "item_count": 1,
+      "quarantined_item_count": 0,
+      "metadata": {
+        "source": "ci",
+        "monitor_errors": 0,
+        "monitor_failures": [],
+        "pending_notifications": 0
+      }
+    },
     {
       "run_id": "288e5e52-13af-448d-9bc3-1a12adf07e85",
       "completed_at": "2026-12-26T11:01:46.982Z",
@@ -1800,29 +1815,6 @@
         "monitor_errors": 0,
         "monitor_failures": [],
         "pending_notifications": 0
-      }
-    },
-    {
-      "run_id": "c2494f18-e58a-4530-9596-bcc3d11246be",
-      "completed_at": "2026-10-30T19:04:41.873Z",
-      "outcome": "blocked",
-      "partial": true,
-      "duration_ms": 271860,
-      "item_count": 0,
-      "quarantined_item_count": 0,
-      "metadata": {
-        "source": "local",
-        "monitor_errors": 1,
-        "monitor_failures": [
-          "Monitores OLED: Saiu com código 4: {\"event\":\"olx_access_blocked\",\"id\":\"olx-access-2026-10-30T19-04-31-560Z-a6ad6c4d\",\"at\":\"2026-10-30T19:04:31.560Z\",\"stage\":\"listing\",\"query\":\"odyssey oled g6\",\"url\":\"https://www.olx.com.br/brasil/informatica/monitores?[redacted]\",\"final_url\":\"https://www.olx.com.br/brasil/informatica/monitores?[redacted]\",\"http_status\":403,\"title\":\"Attention Required! | Cloudflare\",\"kind\":\"hard_denial\",\"ray_id\":\"a52cafac187dd838\",\"message\":\"Cloudflare recusou o acesso à OLX; não há verificação interativa (Ray ID: a52cafac187dd838).\"}\n  Aviso: termo \"odyssey oled g6\" em https://www.olx.com.br/brasil/informatica/monitores falhou — Cloudflare recusou o acesso à OLX; não há verificação interativa (Ray ID: a52cafac187dd838).\nOLX bloqueada; demais consultas da fonte interrompidas e anúncios anteriores preservados.\nColeta OLED parcial: 1 consulta(s) incompleta(s), 9 adiada(s).\nOLX:odyssey oled g6: Cloudflare recusou o acesso à OLX; não há verificação interativa (Ray ID: a52c…"
-        ],
-        "pending_notifications": 0,
-        "health_reclassification": {
-          "at": "2026-10-30T22:20:27.107Z",
-          "previous_outcome": "blocked",
-          "previous_monitor_errors": 2,
-          "reason": "Term-level stale coverage is not collector downtime; transport and block errors retained."
-        }
       }
     }
   ]
