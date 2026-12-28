@@ -1,7 +1,23 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T11:01:36.824Z",
+  "updated_at": "2026-12-28T19:01:11.021Z",
   "runs": [
+    {
+      "run_id": "2026-12-28T19-01-10-883Z",
+      "committed_at": "2026-12-28T19:01:10.992Z",
+      "completed_at": "2026-12-28T19:01:10.978Z",
+      "outcome": "success",
+      "partial": false,
+      "duration_ms": 95,
+      "item_count": 0,
+      "quarantined_item_count": 0,
+      "metadata": {
+        "source": "tela-galaxy-book3",
+        "label": "Tela Galaxy Book3",
+        "collected_count": 0,
+        "quarantined_item_count": 0
+      }
+    },
     {
       "run_id": "2026-12-28T11-01-36-697Z",
       "committed_at": "2026-12-28T11:01:36.805Z",
@@ -10,12 +26,12 @@
       "partial": false,
       "duration_ms": 94,
       "item_count": 0,
-      "quarantined_item_count": 0,
       "metadata": {
         "source": "tela-galaxy-book3",
         "label": "Tela Galaxy Book3",
         "collected_count": 0,
-        "quarantined_item_count": 0
+        "quarantined_item_count": 0,
+        "in_progress": false
       }
     },
     {
@@ -1897,22 +1913,6 @@
       "outcome": "success",
       "partial": false,
       "duration_ms": 160,
-      "item_count": 0,
-      "metadata": {
-        "source": "tela-galaxy-book3",
-        "label": "Tela Galaxy Book3",
-        "collected_count": 0,
-        "quarantined_item_count": 0,
-        "in_progress": false
-      }
-    },
-    {
-      "run_id": "2026-11-23T10-02-47-551Z",
-      "committed_at": "2026-11-23T10:02:48.740Z",
-      "completed_at": "2026-11-23T10:02:48.729Z",
-      "outcome": "deferred",
-      "partial": true,
-      "duration_ms": 1178,
       "item_count": 0,
       "metadata": {
         "source": "tela-galaxy-book3",
