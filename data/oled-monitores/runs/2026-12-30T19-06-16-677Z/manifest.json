@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-30T19-06-16-677Z",
+  "committed_at": "2026-12-30T19:06:16.706Z",
+  "snapshot": "runs/2026-12-30T19-06-16-677Z/snapshot.json",
+  "report": "runs/2026-12-30T19-06-16-677Z/report.md",
+  "quarantine": null,
+  "summary": {
+    "schema_version": 1,
+    "collected_at": "2026-12-30T19:06:16.677Z",
+    "execution": "success",
+    "issues": [],
+    "coverage": {
+      "status": "partial",
+      "scheduled": 4,
+      "completed": 4,
+      "incomplete": 0,
+      "deferred": 0,
+      "pending_descriptions": 0,
+      "pending_candidates": 1,
+      "pending_details": 0,
+      "heuristic_stops": [],
+      "heuristic_reasons": {}
+    },
+    "findings": {
+      "new_items": [],
+      "price_changes": [],
+      "active_count": 1,
+      "pending_count": 1,
+      "new_count": 0,
+      "price_count": 0
+    }
+  },
+  "checksums": {
+    "snapshot_sha256": "6f3bc9815bd4ee74dbcee4c2789688a9acdf123b849d6a8d76806a772d4fc9dd",
+    "report_sha256": "ed7f1e7450daf91842b4d912b248621b39a66f0c19f66ad00b023bf78f065028"
+  },
+  "metadata": {
+    "source": "monitores-oled",
+    "collected_count": 2,
+    "quarantined_item_count": 0
+  }
+}

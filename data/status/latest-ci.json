@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T11:01:22.772Z",
+  "generated_at": "2026-12-30T19:06:09.258Z",
   "source": "ci",
   "delivery": {
     "email": "skipped",
@@ -44,7 +44,7 @@
       {
         "source": "enjoei-notebooks",
         "status": "success",
-        "completed_terms": 4,
+        "completed_terms": 20,
         "incomplete_terms": 0,
         "deferred_terms": 0,
         "pending_candidates": 0,
@@ -53,7 +53,7 @@
       {
         "source": "enjoei",
         "status": "partial",
-        "completed_terms": 4,
+        "completed_terms": 6,
         "incomplete_terms": 0,
         "deferred_terms": 0,
         "pending_candidates": 5,
@@ -505,13 +505,14 @@
     "32a1f60d-cd0d-49e5-9e8e-a45eaa5f45d4",
     "a72c8da5-02c6-4998-b36e-a81ae82b8621",
     "ae619260-d3df-4fd0-9d0a-abe175b11867",
-    "7d03836c-9fca-4d04-8e92-2fb3c902804c"
+    "7d03836c-9fca-4d04-8e92-2fb3c902804c",
+    "6d1bee8e-ad4e-40bb-9d4d-594916b32af5"
   ],
   "round_summary": {
     "schema_version": 1,
-    "run_id": "f87d66ae-1fc2-4c5b-9f1a-225df23ed3b5",
-    "started_at": "2026-12-30T11:01:22.772Z",
-    "completed_at": "2026-12-30T11:01:29.717Z",
+    "run_id": "b8d21f35-59b3-4f36-ab1f-b8a899dd55aa",
+    "started_at": "2026-12-30T19:06:09.258Z",
+    "completed_at": "2026-12-30T19:06:20.604Z",
     "execution": "success",
     "delivery": {
       "email": "skipped",
@@ -523,13 +524,13 @@
         "label": "Enjoei Notebooks",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-30T11:01:25.311Z",
+          "collected_at": "2026-12-30T19:06:20.433Z",
           "execution": "success",
           "issues": [],
           "coverage": {
             "status": "complete",
-            "scheduled": 4,
-            "completed": 4,
+            "scheduled": 20,
+            "completed": 20,
             "incomplete": 0,
             "deferred": 0,
             "pending_descriptions": 0,
@@ -553,13 +554,13 @@
         "label": "Enjoei Tênis 42",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-30T11:01:25.339Z",
+          "collected_at": "2026-12-30T19:06:14.959Z",
           "execution": "success",
           "issues": [],
           "coverage": {
             "status": "partial",
-            "scheduled": 4,
-            "completed": 4,
+            "scheduled": 6,
+            "completed": 6,
             "incomplete": 0,
             "deferred": 0,
             "pending_descriptions": 0,
@@ -587,7 +588,7 @@
         "label": "Enjoei Calças Zegna 40",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-30T11:01:23.410Z",
+          "collected_at": "2026-12-30T19:06:09.934Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -614,7 +615,7 @@
         "label": "Enjoei Jeans Ricardo Almeida 40",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-30T11:01:27.936Z",
+          "collected_at": "2026-12-30T19:06:10.952Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -631,11 +632,19 @@
           },
           "findings": {
             "new_items": [],
-            "price_changes": [],
+            "price_changes": [
+              {
+                "id": "enjoei-155352000",
+                "title": "calça jeans ricardo almeida masculina 40",
+                "url": "https://www.enjoei.com.br/p/calca-jeans-ricardo-almeida-masculina-40-155352000",
+                "price_brl": 65,
+                "previous_price_brl": 68
+              }
+            ],
             "active_count": 6,
             "pending_count": 1,
             "new_count": 0,
-            "price_count": 0
+            "price_count": 1
           }
         }
       },
@@ -644,7 +653,7 @@
         "label": "Enjoei Jeans Jacob Cohën 40",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-30T11:01:23.368Z",
+          "collected_at": "2026-12-30T19:06:09.957Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -674,7 +683,7 @@
         "label": "Enjoei Jeans Brunello Cucinelli 40",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-30T11:01:23.396Z",
+          "collected_at": "2026-12-30T19:06:09.997Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -704,7 +713,7 @@
         "label": "Enjoei Jeans Momotaro Jeans 40",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-30T11:01:23.371Z",
+          "collected_at": "2026-12-30T19:06:09.987Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -734,7 +743,7 @@
         "label": "Enjoei Jeans Pure Blue Japan (PBJ) 40",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-30T11:01:24.804Z",
+          "collected_at": "2026-12-30T19:06:11.304Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -764,7 +773,7 @@
         "label": "Enjoei Jeans The Strike Gold 40",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-30T11:01:25.404Z",
+          "collected_at": "2026-12-30T19:06:11.926Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -794,7 +803,7 @@
         "label": "Enjoei Jeans Kapital 40",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-30T11:01:26.097Z",
+          "collected_at": "2026-12-30T19:06:12.492Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -824,7 +833,7 @@
         "label": "Enjoei Jeans Fullcount 40",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-30T11:01:26.697Z",
+          "collected_at": "2026-12-30T19:06:13.061Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -854,7 +863,7 @@
         "label": "Enjoei Jeans OrSlow 40",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-30T11:01:27.806Z",
+          "collected_at": "2026-12-30T19:06:14.155Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -884,7 +893,7 @@
         "label": "Lifefactory",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-30T11:01:23.573Z",
+          "collected_at": "2026-12-30T19:06:10.193Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -914,7 +923,7 @@
         "label": "Tela Book3",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-30T11:01:24.267Z",
+          "collected_at": "2026-12-30T19:06:10.919Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -944,7 +953,7 @@
         "label": "Melanger",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-30T11:01:25.131Z",
+          "collected_at": "2026-12-30T19:06:11.599Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -974,7 +983,7 @@
         "label": "OnePlus Buds Pro 3",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-30T11:01:26.886Z",
+          "collected_at": "2026-12-30T19:06:13.446Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -1004,7 +1013,7 @@
         "label": "Google Pixel Watch 5",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-30T11:01:27.545Z",
+          "collected_at": "2026-12-30T19:06:14.053Z",
           "execution": "success",
           "issues": [],
           "coverage": {
@@ -1034,7 +1043,7 @@
         "label": "Monitores OLED",
         "summary": {
           "schema_version": 1,
-          "collected_at": "2026-12-30T11:01:29.504Z",
+          "collected_at": "2026-12-30T19:06:16.677Z",
           "execution": "success",
           "issues": [],
           "coverage": {
