@@ -1,7 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T19:01:50.457Z",
+  "updated_at": "2026-12-30T11:01:30.457Z",
   "runs": [
+    {
+      "run_id": "f87d66ae-1fc2-4c5b-9f1a-225df23ed3b5",
+      "completed_at": "2026-12-30T11:01:30.455Z",
+      "outcome": "partial",
+      "partial": true,
+      "duration_ms": 7683,
+      "item_count": 0,
+      "quarantined_item_count": 0,
+      "metadata": {
+        "source": "ci",
+        "monitor_errors": 0,
+        "monitor_failures": [],
+        "pending_notifications": 0
+      }
+    },
     {
       "run_id": "e127d657-eab3-4ab8-848b-a0ad38dd491c",
       "completed_at": "2026-12-29T19:01:50.456Z",
@@ -1799,21 +1814,6 @@
         "monitor_failures": [
           "Monitores OLED: Saiu com código 4: {\"event\":\"olx_access_blocked\",\"id\":\"olx-access-2026-11-02T19-04-58-394Z-1674f8d6\",\"at\":\"2026-11-02T19:04:58.394Z\",\"stage\":\"listing\",\"query\":\"monitor cepheus\",\"url\":\"https://www.olx.com.br/brasil/informatica/monitores?[redacted]\",\"final_url\":\"https://www.olx.com.br/brasil/informatica/monitores?[redacted]\",\"http_status\":403,\"title\":\"Attention Required! | Cloudflare\",\"kind\":\"hard_denial\",\"ray_id\":\"a5456873ec67788d\",\"message\":\"Cloudflare recusou o acesso à OLX; não há verificação interativa (Ray ID: a5456873ec67788d).\"}\n  Aviso: termo \"monitor cepheus\" em https://www.olx.com.br/brasil/informatica/monitores falhou — Cloudflare recusou o acesso à OLX; não há verificação interativa (Ray ID: a5456873ec67788d).\nOLX bloqueada; demais consultas da fonte interrompidas e anúncios anteriores preservados.\nColeta OLED parcial: 1 consulta(s) incompleta(s), 9 adiada(s).\nOLX:monitor cepheus: Cloudflare recusou o acesso à OLX; não há verificação interativa (Ray ID: a5456873ec67788d).\nO…"
         ],
-        "pending_notifications": 0
-      }
-    },
-    {
-      "run_id": "6e4135ab-4b81-4ab2-bbeb-c08da5bc46a8",
-      "completed_at": "2026-11-02T11:01:50.925Z",
-      "outcome": "partial",
-      "partial": true,
-      "duration_ms": 12216,
-      "item_count": 0,
-      "quarantined_item_count": 0,
-      "metadata": {
-        "source": "ci",
-        "monitor_errors": 0,
-        "monitor_failures": [],
         "pending_notifications": 0
       }
     }

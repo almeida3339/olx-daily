@@ -1,7 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T19:01:48.943Z",
+  "updated_at": "2026-12-30T11:01:29.646Z",
   "runs": [
+    {
+      "run_id": "2026-12-30T11-01-29-504Z",
+      "committed_at": "2026-12-30T11:01:29.532Z",
+      "completed_at": "2026-12-30T11:01:29.504Z",
+      "outcome": "success",
+      "partial": false,
+      "duration_ms": 1521,
+      "item_count": 19,
+      "quarantined_item_count": 0,
+      "metadata": {
+        "source": "monitores-oled",
+        "collected_count": 2,
+        "quarantined_item_count": 0
+      }
+    },
     {
       "run_id": "2026-12-29T19-01-48-819Z",
       "committed_at": "2026-12-29T19:01:48.843Z",
@@ -10,11 +25,11 @@
       "partial": false,
       "duration_ms": 2144,
       "item_count": 19,
-      "quarantined_item_count": 0,
       "metadata": {
         "source": "monitores-oled",
         "collected_count": 2,
-        "quarantined_item_count": 0
+        "quarantined_item_count": 0,
+        "in_progress": false
       }
     },
     {
@@ -1779,21 +1794,6 @@
       "outcome": "deferred",
       "partial": true,
       "duration_ms": 2038,
-      "item_count": 18,
-      "metadata": {
-        "source": "monitores-oled",
-        "collected_count": 2,
-        "quarantined_item_count": 0,
-        "in_progress": false
-      }
-    },
-    {
-      "run_id": "2026-11-23T19-06-28-276Z",
-      "committed_at": "2026-11-23T19:06:28.296Z",
-      "completed_at": "2026-11-23T19:06:28.276Z",
-      "outcome": "success",
-      "partial": false,
-      "duration_ms": 780,
       "item_count": 18,
       "metadata": {
         "source": "monitores-oled",
