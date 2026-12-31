@@ -1,7 +1,24 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T19:06:11.058Z",
+  "updated_at": "2026-12-31T11:01:18.065Z",
   "runs": [
+    {
+      "run_id": "2026-12-31T11-01-17-986Z",
+      "committed_at": "2026-12-31T11:01:17.993Z",
+      "completed_at": "2026-12-31T11:01:17.986Z",
+      "outcome": "success",
+      "partial": false,
+      "duration_ms": 3411,
+      "item_count": 13,
+      "quarantined_item_count": 0,
+      "metadata": {
+        "source": "enjoei-ricardo-almeida",
+        "collected_count": 5,
+        "pending_count": 1,
+        "failed_term_count": 0,
+        "quarantined_item_count": 0
+      }
+    },
     {
       "run_id": "2026-12-30T19-06-10-952Z",
       "committed_at": "2026-12-30T19:06:10.963Z",
@@ -10,13 +27,13 @@
       "partial": false,
       "duration_ms": 1280,
       "item_count": 13,
-      "quarantined_item_count": 0,
       "metadata": {
         "source": "enjoei-ricardo-almeida",
         "collected_count": 6,
         "pending_count": 1,
         "failed_term_count": 0,
-        "quarantined_item_count": 0
+        "quarantined_item_count": 0,
+        "in_progress": false
       }
     },
     {
@@ -2015,23 +2032,6 @@
       "outcome": "success",
       "partial": false,
       "duration_ms": 360,
-      "item_count": 5,
-      "metadata": {
-        "source": "enjoei-ricardo-almeida",
-        "collected_count": 2,
-        "pending_count": 1,
-        "failed_term_count": 0,
-        "quarantined_item_count": 0,
-        "in_progress": false
-      }
-    },
-    {
-      "run_id": "2026-11-01T19-00-20-048Z",
-      "committed_at": "2026-11-01T19:00:20.055Z",
-      "completed_at": "2026-11-01T19:00:20.048Z",
-      "outcome": "success",
-      "partial": false,
-      "duration_ms": 2748,
       "item_count": 5,
       "metadata": {
         "source": "enjoei-ricardo-almeida",
