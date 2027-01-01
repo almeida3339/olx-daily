@@ -1,7 +1,23 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T19:01:22.320Z",
+  "updated_at": "2027-01-01T11:01:36.376Z",
   "runs": [
+    {
+      "run_id": "2027-01-01T11-01-36-241Z",
+      "committed_at": "2027-01-01T11:01:36.350Z",
+      "completed_at": "2027-01-01T11:01:36.335Z",
+      "outcome": "success",
+      "partial": false,
+      "duration_ms": 94,
+      "item_count": 0,
+      "quarantined_item_count": 0,
+      "metadata": {
+        "source": "google-pixel-watch-5",
+        "label": "Google Pixel Watch 5",
+        "collected_count": 0,
+        "quarantined_item_count": 0
+      }
+    },
     {
       "run_id": "2026-12-31T19-01-22-089Z",
       "committed_at": "2026-12-31T19:01:22.240Z",
@@ -10,12 +26,12 @@
       "partial": false,
       "duration_ms": 119,
       "item_count": 0,
-      "quarantined_item_count": 0,
       "metadata": {
         "source": "google-pixel-watch-5",
         "label": "Google Pixel Watch 5",
         "collected_count": 0,
-        "quarantined_item_count": 0
+        "quarantined_item_count": 0,
+        "in_progress": false
       }
     },
     {
@@ -1897,22 +1913,6 @@
       "outcome": "success",
       "partial": false,
       "duration_ms": 147,
-      "item_count": 0,
-      "metadata": {
-        "source": "google-pixel-watch-5",
-        "label": "Google Pixel Watch 5",
-        "collected_count": 0,
-        "quarantined_item_count": 0,
-        "in_progress": false
-      }
-    },
-    {
-      "run_id": "2026-11-25T09-37-22-775Z",
-      "committed_at": "2026-11-25T09:37:23.659Z",
-      "completed_at": "2026-11-25T09:37:23.646Z",
-      "outcome": "deferred",
-      "partial": true,
-      "duration_ms": 871,
       "item_count": 0,
       "metadata": {
         "source": "google-pixel-watch-5",
